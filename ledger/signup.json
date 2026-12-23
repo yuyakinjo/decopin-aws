@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "signup",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"signup","kind":"custom","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:178db6e1a7af2eeec44a00d40c261e190117f09d9a706c3eb07b7f1a1cb6f1bc","model":"sha256:46e34a6c5f8d6218da31c888530654887ded7939feed9f8a7ca22e6e20141041","code":"sha256:7616180369aa380ffd0fba31e4c0df5723127d013a6b66da141e55a17d649c05","docs":"sha256:8711169fec8bd0648c6b6f52b5320cc504852992b9c1d8ae0671659af0c86192","own":"sha256:1d4a0b4e00b99815e594b172e8fcf1bb31c6bba3166398cab86721bab52f7a4a"},"sources":["awscli/customizations/login/signup.py"],"arguments":[{"name":"remote","type":"boolean","required":false,"positional":false,"default":false},{"name":"redirect-port","type":"integer","required":false,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

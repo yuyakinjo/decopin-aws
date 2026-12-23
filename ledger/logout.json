@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "logout",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"logout","kind":"custom","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:98106f91191abc2fb9b09bd5fff190459829fbc3f9e55f36f4fed3f060d76436","model":"sha256:49b14ad722f8758db3320eb2cafbb85f5ab2f1a29e5faae3d7ab6e49889cd4b4","code":"sha256:7b0434ef22e0e3072f2ca7af9dacfbbbf2dc9bb9039baf1bdd0bd8cc60bb952d","docs":"sha256:c8e583ae0512fac405165802061ca6aea4a82bfa3a737df64dd5381845dc5a93","own":"sha256:e7d4c3e2bc281883008931b0db49e4476e84cc13d53460b5afdbbff540745ce7"},"sources":["awscli/customizations/login/logout.py"],"arguments":[{"name":"all","type":"boolean","required":false,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

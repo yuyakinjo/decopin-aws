@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "workmailmessageflow",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"workmailmessageflow/get-raw-message-content","kind":"model","operation":"GetRawMessageContent","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:5c486c23ed9a9861130c6b355205a5007421180e7d76bf6b949114377c9a23c4","model":"sha256:f6f381bc0188717f6af9a59fe375c30c4570d0eca1d65cbd91e40adaa05cfb1c","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:9212eb275ade89927b0ac9e56e1114e969dbbb0ce987df7b23c10a214dd1a638","own":"sha256:91010ba4aae23b125d9924b0d7068327fa681ea3551f9ce53b190e4915ca74a5"},"sources":[],"arguments":[{"name":"message-id","type":"string","required":true,"positional":false},{"name":"outfile","type":"string","required":true,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"},
+    {"id":"workmailmessageflow/put-raw-message-content","kind":"model","operation":"PutRawMessageContent","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:fc0816be9b9ab3bda296d39f491a71b9c8cd9be9fc39713c8a88b4b1dffb90c8","model":"sha256:5fe1fa4812b04cf2ea49f80a6676ae17f6047c8fcb7823dc3ef1e82d3f630797","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:f3f183e0e0af2e7336070a1c36a47288d12bda1f4047de7ece632ec85ebe2138","own":"sha256:2590adfa99d009df346a587e71ecc77d59ad3018880f465e2a1ddaa9b32ccad0"},"sources":[],"arguments":[{"name":"message-id","type":"string","required":true,"positional":false},{"name":"content","type":"structure","required":true,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

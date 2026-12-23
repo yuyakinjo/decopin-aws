@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "inspector-scan",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"inspector-scan/scan-sbom","kind":"model","operation":"ScanSbom","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:661f3bac58ea00a23a7f233a941357c501ba1ecd803929d6a734ad28017d116b","model":"sha256:cff8e1c68dda84d6cd2929093114ff52e4c3b8890d5507aa61be553773b54d90","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:2638aefac8ee66b2cae6250dabb6be437427f3cc0cfbf92514ddf6832737c522","own":"sha256:2b86df43a082204247e06dc373e1cd1f96883b3ed50dca8d7d37b63f3b254c85"},"sources":[],"arguments":[{"name":"sbom","type":"structure","required":true,"positional":false},{"name":"output-format","type":"string","required":false,"positional":false},{"name":"truncated","type":"boolean","required":false,"positional":false},{"name":"no-truncated","type":"boolean","required":false,"positional":false},{"name":"scan-duplicates","type":"boolean","required":false,"positional":false},{"name":"no-scan-duplicates","type":"boolean","required":false,"positional":false},{"name":"use-vendor-advisories","type":"boolean","required":false,"positional":false},{"name":"no-use-vendor-advisories","type":"boolean","required":false,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.44.7"}
+  ]
+}

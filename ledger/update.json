@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "update",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"update","kind":"custom","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:817fc832f0912e2e55359468ecff68b2727daf4b475e8d54bd4af74de9bbf58d","model":"sha256:3e5d69ed494354bb541ae89e06f637a8321853f4071ace33bb69f79e9f6db265","code":"sha256:a8e7e3540806b14cdf4c03b1d4020da51fa16f63a7bba6fc0b46c41bb26cde1f","docs":"sha256:3a7f8585972dd6c8e0cdddf1b0437fb4c63d8c1ad7b2c0075a57e8677acb4703","own":"sha256:352da3e81dcb6f979881e1a1d73fff28e142fd17172032b126b32f75d92d7840"},"sources":["awscli/customizations/update.py"],"arguments":[{"name":"skip-signature-verification","type":"boolean","required":false,"positional":false,"default":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "connect-contact-lens",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"connect-contact-lens/list-realtime-contact-analysis-segments","kind":"model","operation":"ListRealtimeContactAnalysisSegments","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:f0daeecfef8ba785513873dd5106ad1c424028379f575bf83e82291085e0a217","model":"sha256:2a4b1494f1e26d9c9fd2faf37e9541a6a535d51425bf0279334e5e2146b5fe54","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:e931cc0e94a1a7c01cf4adca052b22f202c6e6acd8f53bd67f7fd5101ab64d9b","own":"sha256:4f75fcfc9527756c6b8340fe6119376f99d1570250de7a996d54440d09fd793f"},"sources":[],"arguments":[{"name":"instance-id","type":"string","required":true,"positional":false},{"name":"contact-id","type":"string","required":true,"positional":false},{"name":"max-results","type":"integer","required":false,"positional":false},{"name":"next-token","type":"string","required":false,"positional":false},{"name":"list-filter","type":"structure","required":false,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

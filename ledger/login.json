@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "login",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"login","kind":"custom","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:178db6e1a7af2eeec44a00d40c261e190117f09d9a706c3eb07b7f1a1cb6f1bc","model":"sha256:46e34a6c5f8d6218da31c888530654887ded7939feed9f8a7ca22e6e20141041","code":"sha256:f0e9d251613c7cd23de3ea2df09faf078efa76da8faf267b1869bc5d7f94d5bb","docs":"sha256:ab88a6a7a19b52c7bc97165bb95bfb3c099fb8289ce0caad46b06654e86d9bfd","own":"sha256:47bbdd8a2a24cb0194bfcaabd60f24accb19be04168e5b8e79ebe883de031738"},"sources":["awscli/customizations/login/login.py"],"arguments":[{"name":"remote","type":"boolean","required":false,"positional":false,"default":false},{"name":"redirect-port","type":"integer","required":false,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

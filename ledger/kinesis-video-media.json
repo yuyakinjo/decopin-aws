@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "kinesis-video-media",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"kinesis-video-media/get-media","kind":"model","operation":"GetMedia","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:6e96f08cf00ea2252577b9df18c55b46e30d0d6a7925019b97cc729971c5bc89","model":"sha256:f30b4fe0e2e3e77770cfa2e9c5ecfadabe6fd8f7f466d6bd66f09e90c06ff12d","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:31584256d5b2318619c30321161f8c18de746cce969f96f8a3ea668a01c46330","own":"sha256:bfd6446684105bba1a5d8b7780bf30877f48774f170c120aef3c6845ec3313b7"},"sources":[],"arguments":[{"name":"stream-name","type":"string","required":false,"positional":false},{"name":"stream-arn","type":"string","required":false,"positional":false},{"name":"start-selector","type":"structure","required":true,"positional":false},{"name":"outfile","type":"string","required":true,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}
