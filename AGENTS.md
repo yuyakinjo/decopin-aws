@@ -2,7 +2,8 @@
 
 日本語で答える。用語と判定の定義は [docs/spec.md](docs/spec.md) にある。
 
-`bun flow` はまだ実装されていない。実装する順番は仕様書の「作る順番」に従う。
+`bun flow` は `sync` と `check` だけ実装されている。残りを実装する順番は仕様書の「作る順番」に従う。
+`next`、`verify`、`status` ができるまで、次の手順は使えない。
 
 ## 1 コマンドを置き換える手順
 
@@ -20,13 +21,18 @@
 | --- | --- |
 | `src/`, `test/`, `cases/manual/` | 変えてよい |
 | `ledger/`, `cases/generated/`, `evidence/` | `bun flow` だけが書く。手で編集しない |
-| `policy/`, `waivers/`, `schemas/`, `harness/`, `.github/`, `docs/spec.md`, `AGENTS.md` | 合格基準。変えるなら置き換えとは別の PR にし、人の承認を得る |
+| `upstream.lock.json` | `bun flow sync` だけが書く |
+| `README.md`, `docs/decisions.md`, `examples/`, `LICENSE`, `NOTICE`, `.gitignore` | 変えてよい |
+| 上記以外の全て (`policy/`, `waivers/`, `schemas/`, `harness/`, `.github/`, `docs/spec.md`, `AGENTS.md`, `package.json` など) | 合格基準。変えるなら置き換えとは別の PR にし、人の承認を得る |
+
+CI の `guard` がこの区分を調べる。混ぜた PR は失敗し、合格基準の PR は人が承認するまで止まる。
 
 ## してはいけないこと
 
 - 比較を通すために、正規化の規則、ケース、判定を緩める。
 - 期待値を手で書く。期待値は常に本物の `aws` の実行結果から得る。
 - 未対応のコマンドを、本物の `aws` を呼んで済ませる。
+- 合格基準の承認を自分で行う。CI やリポジトリの設定を変えて検査を避ける。
 - 自分の手元の認証情報で AWS に接続する。L3 は専用ワークフローだけが行う。
 
 ## 止まって人に聞くとき

@@ -3,8 +3,8 @@
  * 正解は、上流の `.changes/*.json` (変更履歴) と `service-2.json` の差分から人の目で確かめたもの。
  */
 import { beforeAll, expect, setDefaultTimeout, test } from 'bun:test';
-import { diffLedgers, type Change } from '../../harness/ledger/diff.ts';
-import { snapshot, type Snapshot } from '../../harness/ledger/sync.ts';
+import { diffLedgers, type Change } from '../../ledger/diff.ts';
+import { snapshot, type Snapshot } from '../../ledger/sync.ts';
 
 setDefaultTimeout(600_000);
 let before: Snapshot;

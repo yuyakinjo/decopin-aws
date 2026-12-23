@@ -29,4 +29,7 @@ AWS には接続しない。取得したものは `.cache/` に置く。
 | [examples/](examples/) | 各 JSON の例 (値は架空) |
 | [AGENTS.md](AGENTS.md) | LLM エージェントが守る手順 |
 
-aws-cli は Apache License 2.0 で配布されている。このリポジトリは AWS の公式製品ではない。
+## ライセンス
+
+[Apache License 2.0](LICENSE)。台帳は、同じライセンスの aws-cli から作っている ([NOTICE](NOTICE))。
+このリポジトリは AWS の公式製品ではない。

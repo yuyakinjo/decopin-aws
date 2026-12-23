@@ -1,0 +1,10 @@
+decopin-aws
+Copyright 2026 The decopin-aws authors
+
+This product includes information derived from the AWS CLI
+(https://github.com/aws/aws-cli), such as command names, argument names
+and hashes of its source, recorded in the ledger/ directory.
+Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
+Licensed under the Apache License, Version 2.0.
+
+This is not an official AWS product.
