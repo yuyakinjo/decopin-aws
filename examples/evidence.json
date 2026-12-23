@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "command": "dynamodb/list-tables",
+  "offline": {
+    "latest": {
+      "verdict": "match",
+      "at": "2026-12-23T00:00:00Z",
+      "oracle": {
+        "version": "2.44.7",
+        "distribution": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "key": {
+        "own": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+        "shared": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+        "cases": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+        "subject": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+        "harness": "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+        "policy": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "observation": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "cases": [
+        {
+          "id": "minimal",
+          "l1": "match",
+          "l2": "match",
+          "oracle": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "subject": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        }
+      ],
+      "sample": {
+        "case": "minimal",
+        "output": {
+          "stdout": {
+            "TableNames": [
+              "a"
+            ]
+          },
+          "stderr": "",
+          "exitCode": 0
+        }
+      }
+    },
+    "lastPass": {
+      "verdict": "match",
+      "at": "2026-12-23T00:00:00Z",
+      "oracle": {
+        "version": "2.44.7",
+        "distribution": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "key": {
+        "own": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+        "shared": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+        "cases": "sha256:7777777777777777777777777777777777777777777777777777777777777777",
+        "subject": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+        "harness": "sha256:9999999999999999999999999999999999999999999999999999999999999999",
+        "policy": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "observation": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "cases": [
+        {
+          "id": "minimal",
+          "l1": "match",
+          "l2": "match",
+          "oracle": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+          "subject": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        }
+      ],
+      "sample": {
+        "case": "minimal",
+        "output": {
+          "stdout": {
+            "TableNames": [
+              "a"
+            ]
+          },
+          "stderr": "",
+          "exitCode": 0
+        }
+      }
+    }
+  },
+  "live": {
+    "latest": {
+      "verdict": "match",
+      "at": "2026-12-23T00:00:00Z",
+      "oracle": {
+        "version": "2.44.7",
+        "distribution": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "subject": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+      "key": {
+        "own": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+        "cases": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "policy": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "observation": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "region": "us-east-1",
+      "run": "0",
+      "cases": [
+        {
+          "id": "list",
+          "verdict": "match",
+          "emptyOutput": false,
+          "steps": [
+            {
+              "argv": [
+                "dynamodb",
+                "list-tables"
+              ],
+              "oracle": {
+                "stdout": {
+                  "TableNames": [
+                    "<table:1>"
+                  ]
+                },
+                "stderr": "",
+                "exitCode": 0
+              },
+              "subject": {
+                "stdout": {
+                  "TableNames": [
+                    "<table:1>"
+                  ]
+                },
+                "stderr": "",
+                "exitCode": 0
+              }
+            }
+          ]
+        }
+      ],
+      "signature": "ZXhhbXBsZQ=="
+    },
+    "lastPass": {
+      "verdict": "match",
+      "at": "2026-12-23T00:00:00Z",
+      "oracle": {
+        "version": "2.44.7",
+        "distribution": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "subject": "sha256:8888888888888888888888888888888888888888888888888888888888888888",
+      "key": {
+        "own": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+        "cases": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+        "policy": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "observation": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "region": "us-east-1",
+      "run": "0",
+      "cases": [
+        {
+          "id": "list",
+          "verdict": "match",
+          "emptyOutput": false,
+          "steps": [
+            {
+              "argv": [
+                "dynamodb",
+                "list-tables"
+              ],
+              "oracle": {
+                "stdout": {
+                  "TableNames": [
+                    "<table:1>"
+                  ]
+                },
+                "stderr": "",
+                "exitCode": 0
+              },
+              "subject": {
+                "stdout": {
+                  "TableNames": [
+                    "<table:1>"
+                  ]
+                },
+                "stderr": "",
+                "exitCode": 0
+              }
+            }
+          ]
+        }
+      ],
+      "signature": "ZXhhbXBsZQ=="
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "command": "route53domains/register-domain",
+  "own": "sha256:5555555555555555555555555555555555555555555555555555555555555555",
+  "reason": "cost",
+  "detail": "ドメインの登録ごとに料金が発生し、返金されない",
+  "approvedBy": "owner",
+  "approvedAt": "2026-12-23T00:00:00Z",
+  "expiresAt": "2027-12-23T00:00:00Z"
+}

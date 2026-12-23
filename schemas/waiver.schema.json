@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "免除",
+  "description": "L3 を試せないコマンドの免除。人が書く",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "command",
+    "own",
+    "reason",
+    "detail",
+    "approvedBy",
+    "approvedAt",
+    "expiresAt"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "command": {
+      "$ref": "#/$defs/commandId"
+    },
+    "own": {
+      "$ref": "#/$defs/sha256",
+      "description": "承認した時点の own 指紋。変わると無効"
+    },
+    "reason": {
+      "enum": [
+        "cost",
+        "irreversible",
+        "contract-required",
+        "hardware-required",
+        "discontinued"
+      ]
+    },
+    "detail": {
+      "type": "string",
+      "minLength": 10
+    },
+    "approvedBy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "approvedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "expiresAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "commandId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*(/[a-z0-9][a-z0-9-]*)*$"
+    }
+  }
+}

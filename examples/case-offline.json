@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "minimal",
+  "command": "dynamodb/list-tables",
+  "level": "offline",
+  "argv": [
+    "dynamodb",
+    "list-tables"
+  ],
+  "responses": [
+    {
+      "status": 200,
+      "headers": {
+        "content-type": "application/x-amz-json-1.0"
+      },
+      "body": {
+        "TableNames": [
+          "a"
+        ]
+      }
+    }
+  ]
+}

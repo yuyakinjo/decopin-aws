@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "list",
+  "command": "dynamodb/list-tables",
+  "level": "live",
+  "safety": "read",
+  "steps": [
+    {
+      "argv": [
+        "dynamodb",
+        "list-tables"
+      ]
+    }
+  ]
+}

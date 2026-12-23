@@ -1,0 +1,443 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "証拠",
+  "description": "1 コマンド分の比較の記録。live の出力は正規化と秘匿の後の値",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "command",
+    "offline"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "command": {
+      "$ref": "#/$defs/commandId"
+    },
+    "offline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latest",
+        "lastPass"
+      ],
+      "properties": {
+        "latest": {
+          "$ref": "#/$defs/offlineRun"
+        },
+        "lastPass": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/offlineRun"
+                },
+                {
+                  "properties": {
+                    "verdict": {
+                      "const": "match"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "live": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latest",
+        "lastPass"
+      ],
+      "properties": {
+        "latest": {
+          "$ref": "#/$defs/liveRun"
+        },
+        "lastPass": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/liveRun"
+                },
+                {
+                  "properties": {
+                    "verdict": {
+                      "const": "match"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "commandId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*(/[a-z0-9][a-z0-9-]*)*$"
+    },
+    "offlineRun": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "at",
+        "oracle",
+        "key",
+        "observation",
+        "cases",
+        "sample"
+      ],
+      "properties": {
+        "verdict": {
+          "enum": [
+            "match",
+            "mismatch",
+            "inconclusive"
+          ]
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "oracle": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "version",
+            "distribution"
+          ],
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "distribution": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "key": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "own",
+            "shared",
+            "cases",
+            "subject",
+            "harness",
+            "policy"
+          ],
+          "properties": {
+            "own": {
+              "$ref": "#/$defs/sha256"
+            },
+            "shared": {
+              "$ref": "#/$defs/sha256"
+            },
+            "cases": {
+              "$ref": "#/$defs/sha256"
+            },
+            "subject": {
+              "$ref": "#/$defs/sha256"
+            },
+            "harness": {
+              "$ref": "#/$defs/sha256"
+            },
+            "policy": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "observation": {
+          "$ref": "#/$defs/sha256",
+          "description": "oracle の観測結果をまとめたハッシュ"
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "l1",
+              "l2",
+              "oracle",
+              "subject"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "l1": {
+                "enum": [
+                  "match",
+                  "mismatch",
+                  "inconclusive"
+                ]
+              },
+              "l2": {
+                "enum": [
+                  "match",
+                  "mismatch",
+                  "inconclusive"
+                ]
+              },
+              "oracle": {
+                "$ref": "#/$defs/sha256"
+              },
+              "subject": {
+                "$ref": "#/$defs/sha256"
+              },
+              "differences": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "sample": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "case",
+            "output"
+          ],
+          "properties": {
+            "case": {
+              "type": "string",
+              "minLength": 1
+            },
+            "output": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "stdout",
+                "stderr",
+                "exitCode"
+              ],
+              "properties": {
+                "stdout": {
+                  "description": "JSON なら値、それ以外は文字列"
+                },
+                "stderr": {
+                  "type": "string"
+                },
+                "exitCode": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "liveRun": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verdict",
+        "at",
+        "oracle",
+        "subject",
+        "key",
+        "region",
+        "run",
+        "cases",
+        "signature"
+      ],
+      "properties": {
+        "verdict": {
+          "enum": [
+            "match",
+            "mismatch",
+            "inconclusive"
+          ]
+        },
+        "at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "oracle": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "version",
+            "distribution"
+          ],
+          "properties": {
+            "version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "distribution": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "subject": {
+          "$ref": "#/$defs/sha256"
+        },
+        "key": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "own",
+            "cases",
+            "policy",
+            "observation"
+          ],
+          "properties": {
+            "own": {
+              "$ref": "#/$defs/sha256"
+            },
+            "cases": {
+              "$ref": "#/$defs/sha256"
+            },
+            "policy": {
+              "$ref": "#/$defs/sha256"
+            },
+            "observation": {
+              "$ref": "#/$defs/sha256"
+            }
+          }
+        },
+        "region": {
+          "type": "string",
+          "minLength": 1
+        },
+        "run": {
+          "type": "string",
+          "minLength": 1,
+          "description": "GitHub Actions の実行 ID"
+        },
+        "cases": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "verdict",
+              "emptyOutput",
+              "steps"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verdict": {
+                "enum": [
+                  "match",
+                  "mismatch",
+                  "inconclusive"
+                ]
+              },
+              "emptyOutput": {
+                "type": "boolean"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "argv",
+                    "oracle",
+                    "subject"
+                  ],
+                  "properties": {
+                    "argv": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "oracle": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "stdout",
+                        "stderr",
+                        "exitCode"
+                      ],
+                      "properties": {
+                        "stdout": {
+                          "description": "JSON なら値、それ以外は文字列"
+                        },
+                        "stderr": {
+                          "type": "string"
+                        },
+                        "exitCode": {
+                          "type": "integer"
+                        }
+                      }
+                    },
+                    "subject": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "stdout",
+                        "stderr",
+                        "exitCode"
+                      ],
+                      "properties": {
+                        "stdout": {
+                          "description": "JSON なら値、それ以外は文字列"
+                        },
+                        "stderr": {
+                          "type": "string"
+                        },
+                        "exitCode": {
+                          "type": "integer"
+                        }
+                      }
+                    }
+                  }
+                },
+                "minItems": 1
+              },
+              "differences": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          },
+          "minItems": 1
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 1,
+          "description": "signature を除いた本体を RFC 8785 で直列化し、Ed25519 で署名した base64"
+        }
+      }
+    }
+  }
+}

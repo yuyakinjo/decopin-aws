@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "台帳",
+  "description": "1 サービス分のコマンド一覧と指紋。flow sync だけが書く",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "service",
+    "upstream",
+    "shared",
+    "commands"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "service": {
+      "type": "string",
+      "minLength": 1
+    },
+    "upstream": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tag",
+        "commit"
+      ],
+      "properties": {
+        "tag": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "shared": {
+      "$ref": "#/$defs/sha256",
+      "description": "全コマンドに効く上流コードの指紋"
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kind",
+          "readonly",
+          "paginated",
+          "fingerprints",
+          "sources",
+          "arguments",
+          "firstSeen",
+          "lastChanged"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/commandId"
+          },
+          "kind": {
+            "enum": [
+              "model",
+              "model-modified",
+              "waiter",
+              "custom"
+            ]
+          },
+          "operation": {
+            "type": "string",
+            "minLength": 1,
+            "description": "対応する API 操作。custom では省ける"
+          },
+          "protocol": {
+            "type": "string",
+            "minLength": 1
+          },
+          "readonly": {
+            "type": "boolean",
+            "description": "上流が readonly: true と明記しているか"
+          },
+          "paginated": {
+            "type": "boolean"
+          },
+          "fingerprints": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "interface",
+              "model",
+              "code",
+              "docs",
+              "own"
+            ],
+            "properties": {
+              "interface": {
+                "$ref": "#/$defs/sha256"
+              },
+              "model": {
+                "$ref": "#/$defs/sha256"
+              },
+              "code": {
+                "$ref": "#/$defs/sha256"
+              },
+              "docs": {
+                "$ref": "#/$defs/sha256"
+              },
+              "own": {
+                "$ref": "#/$defs/sha256"
+              }
+            }
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "このコマンドだけに効く上流のファイル"
+          },
+          "arguments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "name",
+                "type",
+                "required",
+                "positional"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "type": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "positional": {
+                  "type": "boolean"
+                },
+                "nargs": {
+                  "type": [
+                    "string",
+                    "integer"
+                  ]
+                },
+                "choices": {
+                  "type": "array",
+                  "items": {}
+                },
+                "default": {}
+              }
+            }
+          },
+          "firstSeen": {
+            "type": "string",
+            "minLength": 1,
+            "description": "初めて現れたタグ。追跡を始める前からあれば、最初に取り込んだタグ"
+          },
+          "lastChanged": {
+            "type": "string",
+            "minLength": 1,
+            "description": "own が最後に変わったタグ"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "commandId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*(/[a-z0-9][a-z0-9-]*)*$"
+    }
+  }
+}
