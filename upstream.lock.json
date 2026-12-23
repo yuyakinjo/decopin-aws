@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "tag": "2.44.7",
+  "commit": "90d75044976e161aeddef84d1fb0e71b1265a7af",
+  "distributions": [
+    {
+      "platform": "linux-x86_64",
+      "url": "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.7.zip",
+      "sha256": "sha256:814ff4b326b77832924082ce5b23a562795d56972db977a6fe0a64ff683c7129"
+    },
+    {
+      "platform": "linux-aarch64",
+      "url": "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.7.zip",
+      "sha256": "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
+    }
+  ],
+  "ledger": "sha256:2e4f85d2d13d25f9e3e9d262156f6f43f47dac01bb99093d3a2c800d86a3cc9b"
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "bcm-recommended-actions",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"bcm-recommended-actions/list-recommended-actions","kind":"model","operation":"ListRecommendedActions","protocol":"json","readonly":false,"paginated":true,"fingerprints":{"interface":"sha256:c526c11f30c67cea0950a73e816ff06b9c381671c8c48d119ccdb164f872926b","model":"sha256:17838faf19aa2098d442aa214357690201fc3626e38b5316b6f0d12a8b3fe012","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:3af3ad18ba8eba92531bf99a4999cc2dce725da87b9bf975893c5c68b7a3e518","own":"sha256:e361065382b0ac7c60d8770b10cab024cb27553986b2f40b43fea0ccced84530"},"sources":[],"arguments":[{"name":"filter","type":"structure","required":false,"positional":false},{"name":"max-results","type":"integer","required":false,"positional":false},{"name":"next-token","type":"string","required":false,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"starting-token","type":"string","required":false,"positional":false},{"name":"page-size","type":"integer","required":false,"positional":false},{"name":"max-items","type":"integer","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

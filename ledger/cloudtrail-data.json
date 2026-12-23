@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudtrail-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"cloudtrail-data/put-audit-events","kind":"model","operation":"PutAuditEvents","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:e38196d5aa2708d8598d7e2388f962053f3180d3709395fe27cf58ebd8d4fbba","model":"sha256:548ee8e24c97c1393c6b525d6c97be699d137f41f0b2ad0d6534456620b9021e","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:6ec4025d1478aecb3ebab6af5c23816c57e214119ab58616fcbc1ea1edb4f461","own":"sha256:e70157ea8dff81004449822dd30d39554076ba1c493a586a9f0bfa0dd3e1761e"},"sources":[],"arguments":[{"name":"audit-events","type":"list","required":true,"positional":false,"nargs":"*"},{"name":"channel-arn","type":"string","required":true,"positional":false},{"name":"external-id","type":"string","required":false,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

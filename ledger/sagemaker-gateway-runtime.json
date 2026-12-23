@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-gateway-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"sagemaker-gateway-runtime/invoke-global-inference-gateway","kind":"model","operation":"InvokeGlobalInferenceGateway","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:a3b0e4fa9569e2d97dd92e86a283349edd57b24d962ae87ba38037b11214ee6b","model":"sha256:17a03e7ec92318121685a3d4b7bf5a6922eefe73e43db219df925ee52f0af023","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:cdf7bb285fcca3e1b2c30d5406141476165c5e5d1aff00570aee520f6b9176d0","own":"sha256:e637ef11986e6b01b1e36e808240943ee2cb8208e01ff1c818e1349269fba4d6"},"sources":[],"arguments":[{"name":"gateway-id","type":"string","required":true,"positional":false},{"name":"accept","type":"string","required":false,"positional":false},{"name":"content-type","type":"string","required":true,"positional":false},{"name":"customer-identity-token","type":"string","required":false,"positional":false},{"name":"body","type":"blob","required":true,"positional":false},{"name":"outfile","type":"string","required":true,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

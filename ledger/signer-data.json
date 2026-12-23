@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "signer-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"signer-data/get-revocation-status","kind":"model","operation":"GetRevocationStatus","protocol":"rest-json","readonly":true,"paginated":false,"fingerprints":{"interface":"sha256:25ea4a6bbdd93689f980b4d27237eb469f43cda633379109c3a3aa04d0a120b2","model":"sha256:92881166cba653101675c51b3c1baf1f474bd50f8d9d13e490714f6a08ac27dd","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:16eb2a2cfb61333cfca7764fb3b4ba9bb4284490949b271b61b00f1f2c28972d","own":"sha256:59cca2f44d1b73018d2f4363aad581d37dd6a7195c74ff8d62b3b58816150c53"},"sources":[],"arguments":[{"name":"signature-timestamp","type":"timestamp","required":true,"positional":false},{"name":"platform-id","type":"string","required":true,"positional":false},{"name":"profile-version-arn","type":"string","required":true,"positional":false},{"name":"job-arn","type":"string","required":true,"positional":false},{"name":"certificate-hashes","type":"list","required":true,"positional":false,"nargs":"*"},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

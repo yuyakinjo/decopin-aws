@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "cli-dev",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"cli-dev/wizard-dev","kind":"custom","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:0add65e87a9f0212ce77ab1c33e6a782e9fea5d1d396aea32d25a61a8459803e","model":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","code":"sha256:8f70a43462ee336e029563251a273d99f53321af993ed05a12d187d4119d23c6","docs":"sha256:03544673ee275d84e89553ad48f2572940f0e3fb228893386a87b2dbfb05dc3b","own":"sha256:9076096b814d20a5122f00a5a229837a170054e6761745eef83f308e443d3bc7"},"sources":["awscli/customizations/wizard/devcommands.py"],"arguments":[{"name":"run-wizard","type":"string","required":false,"positional":false}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

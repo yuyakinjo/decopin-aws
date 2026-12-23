@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "eks-auth",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"eks-auth/assume-role-for-pod-identity","kind":"model","operation":"AssumeRoleForPodIdentity","protocol":"rest-json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:1ca0e892426eace37859edfa16654ae39eed27bd4d1f9826eb7d9cee49eeecc6","model":"sha256:0d8fcef1d154e2f5cd742cf7ae1e468209346bcae308fa160a60b59af4e0f6de","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:e6db2b67c824fdcce5b221ac2b951f4163e85f43f71d37f8bd7fdc3388731473","own":"sha256:f2bf24190395f3c815e33432b3160a4ed3b3a3b92592d283d43f797d10e5e090"},"sources":[],"arguments":[{"name":"cluster-name","type":"string","required":true,"positional":false},{"name":"token","type":"string","required":true,"positional":false},{"name":"eks-node-name","type":"string","required":false,"positional":false},{"name":"instance-id","type":"string","required":false,"positional":false},{"name":"zone","type":"string","required":false,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.43.7","lastChanged":"2.43.7"}
+  ]
+}

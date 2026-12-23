@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "coda-access",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "shared": "sha256:dc29ed88d7e4190d7577987486bbde90ed06221d290393eb09fec3b32ba10350",
+  "commands": [
+    {"id":"coda-access/issue-grant-context","kind":"model","operation":"IssueGrantContext","protocol":"json","readonly":false,"paginated":false,"fingerprints":{"interface":"sha256:578437a66cfddffb3028c671e6147c5284c9d234c7eac793d0ca09ddf59c5b7d","model":"sha256:c245d34713e6816e49534d75c38af540356526080c19f8b06b84cc537aabb468","code":"sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945","docs":"sha256:c3a0315efa47183af4a8d5d2620b74b248d45f566a61ed789cf7c803c9490936","own":"sha256:ad740ae64aca4af40df986ec5ecd853c142c74277dbb8b86e9ee2121faf5e4ff"},"sources":[],"arguments":[{"name":"access-group-arn","type":"string","required":true,"positional":false},{"name":"capability-grant-arn","type":"string","required":true,"positional":false},{"name":"cli-input-json","type":"string","required":false,"positional":false},{"name":"cli-input-yaml","type":"string","required":false,"positional":false},{"name":"generate-cli-skeleton","type":"string","required":false,"positional":false,"nargs":"?","choices":["input","output","yaml-input"]}],"firstSeen":"2.44.7","lastChanged":"2.44.7"}
+  ]
+}
