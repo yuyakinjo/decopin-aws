@@ -17,9 +17,11 @@ import {
 } from './endpoints.ts';
 import { CliError, ClientError, Unsupported } from './errors.ts';
 import { rejectProxy, send, TransportError, type HttpOptions } from './http.ts';
-import { resolveAuthPreference, type OperationModel, type ServiceModel } from './model.ts';
+import { resolveAuthPreference, resolveAuthType, type OperationModel, type ServiceModel } from './model.ts';
 import type { ParseOptions, Protocol, WireRequest, WireResponse } from './protocols/protocol.ts';
+import { adjustParameters, adjustRequest, rejectOperation } from './customizations.ts';
 import { jsonProtocol } from './protocols/json.ts';
+import { restJsonProtocol } from './protocols/rest-json.ts';
 import { isDict, percentEncode, truthy, type Dict, type Value } from './python.ts';
 import { hostHeader, sign, type Credentials } from './sigv4.ts';
 import { validate } from './validate.ts';
@@ -37,9 +39,9 @@ export interface ClientOptions {
   stub?: (operation: OperationModel) => Dict;
 }
 
-/** botocore が選ぶ順。json 以外はまだ無い */
-const PROTOCOLS: Record<string, Protocol> = { json: jsonProtocol };
+const PROTOCOLS: Record<string, Protocol> = { json: jsonProtocol, 'rest-json': restJsonProtocol };
 
+/** botocore が選ぶ順に探す。未対応の方式なら null */
 export function selectProtocol(service: ServiceModel): Protocol | null {
   const { protocols, protocol } = service.metadata;
   const name = ['json', 'rest-json', 'rest-xml', 'smithy-rpc-v2-cbor', 'query', 'ec2'].find((p) =>
@@ -56,7 +58,7 @@ export function joinUrl(endpoint: string, request: Pick<WireRequest, 'path' | 'q
   else if (base.path.endsWith('/') && request.path.startsWith('/')) path = base.path.slice(0, -1) + request.path;
   else path = base.path + request.path;
   const url = `${base.scheme}://${request.hostPrefix ?? ''}${base.authority}${path}${base.query ? `?${base.query}` : ''}`;
-  if (request.query.length === 0) return url;
+  if (request.query === null) return url;
   const query = request.query.map(([key, value]) => `${percentEncode(key)}=${percentEncode(value)}`).join('&');
   return `${url}${url.includes('?') ? '&' : '?'}${query}`;
 }
@@ -188,13 +190,16 @@ export class Client {
     return mode;
   }
 
-  async call(name: string, input: Dict): Promise<Dict> {
+  /** save には、ファイルへ書く本文を渡す。出力先の引数を持つ操作だけが使う */
+  async call(name: string, input: Dict, save?: (body: AsyncIterable<Uint8Array>) => Promise<void>): Promise<Dict> {
     const operation = this.service.operation(name);
+    rejectOperation(operation);
     if (operation.data.endpointdiscovery?.required && this.endpointUrl === null) {
       throw new Unsupported('接続先の探索 (endpoint discovery) が必要な操作');
     }
     const params: Dict = new Map(input);
     for (const member of operation.idempotencyMembers) if (!params.has(member)) params.set(member, crypto.randomUUID());
+    adjustParameters(operation, params);
 
     const endpoint = this.resolveEndpoint(operation, params);
     if (operation.input) validate(params, operation.input);
@@ -204,6 +209,7 @@ export class Client {
     request.headers.set('User-Agent', this.options.userAgent);
     if (operation.data.endpointoperation)
       request.headers.set('x-amz-api-version', this.service.metadata.apiVersion ?? '');
+    adjustRequest(operation, request);
     this.compress(request, operation);
     if (this.options.stub) {
       // 上流は、作り物の応答も出力の型で検査する
@@ -218,6 +224,7 @@ export class Client {
     const { response, parsed, error } = await this.sendWithRetries(operation, url, request, signer);
     if (error) throw error;
     if (response!.status >= 300) throw this.clientError(operation, parsed!);
+    if (response!.stream) await save!(response!.stream);
     return parsed!;
   }
 
@@ -264,23 +271,42 @@ export class Client {
     let region = this.legacy.signingRegion;
     let service = this.legacy.signingName ?? this.service.signingName;
     if (schemes) {
-      const scheme = schemes
-        .map((s) => ({ ...s, name: s.name.replace(/^sig/, '') }))
-        .find((s) => ['v4', 'v4a', 'bearer', 'none'].includes(s.name));
+      const named = schemes.map((s) => ({ ...s, name: s.name.replace(/^sig/, '') }));
+      const preferred =
+        preference &&
+        resolveAuthPreference(
+          preference.split(','),
+          schemes.map((s) => s.name),
+        );
+      const scheme = named.find((s) =>
+        preferred ? s.name === preferred : ['v4', 'v4a', 'bearer', 'none'].includes(s.name),
+      );
       if (!scheme)
         throw new CliError(`Signature version(s) are not supported: ${schemes.map((s) => s.name).join(', ')}`);
       type = scheme.name;
       region = scheme.signingRegionSet?.join(',') ?? scheme.signingRegion ?? region;
       service = scheme.signingName ?? service;
     }
-    if (!this.options.signed || type === 'none') return null;
+    if (!this.options.signed) return null;
+    type ||= this.serviceAuthType(preference, service);
+    if (type === 'none') return null;
     if (type === 'v4a') throw new Unsupported('SigV4a の署名');
     if (type === 'bearer') throw new Unsupported('Bearer トークンの認証');
+    if (type !== 'v4' && type !== 'v4-unsigned-body') throw new Unsupported(`${type} の署名`);
     const { credentials } = this.options;
     if (!credentials) throw noCredentials();
     const signPayload = !(operation.data.unsignedPayload || type === 'v4-unsigned-body');
     return (method: string, url: string, headers: Map<string, string>, body: Uint8Array) =>
       sign({ method, url, headers, body }, credentials, { region, service, signPayload }, new Date());
+  }
+
+  /** 操作にも接続先の規則にも指定が無いときの、サービスの署名の種類 */
+  private serviceAuthType(preference: string | null, signingName: string): string {
+    const { auth, signatureVersion } = this.service.metadata;
+    if (!auth?.length) return signatureVersion ?? 'v4';
+    const token = signingName === 'bedrock' && this.settings.env.AWS_BEARER_TOKEN_BEDROCK !== undefined;
+    if (token && auth.includes('smithy.api#httpBearerAuth')) return 'bearer';
+    return preference ? resolveAuthPreference(preference.split(','), auth) : resolveAuthType(auth);
   }
 
   private async sendWithRetries(
@@ -338,7 +364,7 @@ export class Client {
   ): Promise<Attempt> {
     let response: WireResponse;
     try {
-      response = await send(request, this.options.http);
+      response = await send(request, this.options.http, operation.streamingOutput !== null);
     } catch (error) {
       if (!(error instanceof TransportError)) throw error;
       return { response: null, parsed: null, error };

@@ -11,11 +11,14 @@ export interface Case {
   args: string[];
   replies?: Reply[];
   env?: Record<string, string>;
+  /** 応答の保存先。同時に動かすので、ケースごとに別の名前にする */
+  saves?: string;
 }
-const c = (line: string | string[], replies?: Reply[], env?: Record<string, string>): Case => ({
+const c = (line: string | string[], replies?: Reply[], env?: Record<string, string>, saves?: string): Case => ({
   args: Array.isArray(line) ? line : line.split(' ').filter(Boolean),
   replies,
   env,
+  saves,
 });
 const T = { body: { TableNames: ['a', 'b', '日本語'], LastEvaluatedTableName: 'n1' } };
 const T2 = { body: { TableNames: ['c', 'd'] } };
@@ -65,6 +68,15 @@ const LOGS = [
   },
   { body: { events: [], nextForwardToken: 'f1', nextBackwardToken: 'b1' } },
 ];
+const LAMBDA_1 = {
+  body: {
+    Functions: [{ FunctionName: 'a', Runtime: 'x', CodeSize: 5, LastModified: '2024-01-02T03:04:05.000+0000' }],
+    NextMarker: 'm/1=',
+  },
+};
+const LAMBDA_2 = {
+  body: { Functions: [{ FunctionName: 'b', Environment: { Variables: { K: 'v' } } }], NextMarker: null },
+};
 export const CASES: Case[] = [
   // 出力とページング
   c('dynamodb list-tables', [T, T2]),
@@ -459,13 +471,304 @@ export const CASES: Case[] = [
   c('dynamodb list-tables --generate-cli-skeleton output --output text', []),
   c('dynamodb describe-table --generate-cli-skeleton bogus', []),
   c('kms decrypt --ciphertext-blob AA== --generate-cli-skeleton output', []),
+  // rest-json: URL、ヘッダー、本文への振り分け
+  c('lambda list-functions', [LAMBDA_1, LAMBDA_2]),
+  c('lambda list-functions --max-items 1 --output text', [LAMBDA_1, LAMBDA_2]),
+  c('lambda list-functions --output table --no-paginate --function-version ALL', [LAMBDA_1]),
+  c('lambda list-functions --page-size 1 --query Functions[].FunctionName', [LAMBDA_1, LAMBDA_2]),
+  c(
+    [
+      'lambda',
+      'get-policy',
+      '--function-name',
+      'arn:aws:lambda:us-west-2:1:function:a b/日本',
+      '--qualifier',
+      'a&b=c d',
+    ],
+    [{ body: { Policy: '{"a":1}', RevisionId: 'r' } }],
+  ),
+  c('lambda add-permission --function-name f --statement-id s --action a --principal p --qualifier 1', [
+    { status: 201, body: { Statement: 's' } },
+  ]),
+  c('lambda add-permission --function-name f --statement-id s --action a --principal p --no-invoked-via-function-url', [
+    { status: 201, body: {} },
+  ]),
+  c('lambda delete-function --function-name f', [{ status: 204, body: '' }]),
+  c('lambda tag-resource --resource arn:x --tags a=1,b=2', [{ status: 204, body: '' }]),
+  c(['lambda', 'get-policy', '--function-name', ''], [{}]),
+  c(['lambda', 'get-policy'], [{}]),
+  c('lambda get-policy --generate-cli-skeleton', []),
+  c('lambda get-policy --function-name f --generate-cli-skeleton output', []),
+  c('iot list-things --use-prefix-attribute-value --attribute-name a', [
+    { body: { things: [{ thingName: 't', attributes: { a: 'b' }, version: 1 }] } },
+  ]),
+  c('iot list-things --no-use-prefix-attribute-value', [{ body: { things: [] } }]),
+  c('wickr untag-resource --arn a --tag-keys', [{ body: '' }]),
+  c('wickr untag-resource --arn a --tag-keys b c&d', [{ body: '' }]),
+  c('iot attach-policy --policy-name p+q --target arn:t', [{ body: '' }]),
+  c(
+    ['iot', 'create-thing', '--thing-name', 't', '--attribute-payload', 'attributes={a=b},merge=true'],
+    [{ body: { thingName: 't', thingId: null } }],
+  ),
+  c('eks list-clusters --include all more', [
+    { body: { clusters: ['a'], nextToken: 'n' } },
+    { body: { clusters: ['b'] } },
+  ]),
+  c('eks list-tags-for-resource --resource-arn arn:aws:eks:us-west-2:1:cluster/a', [
+    { body: { tags: { b: '1', a: '2' } } },
+  ]),
+  c('efs describe-file-systems', [
+    {
+      body: {
+        FileSystems: [
+          { OwnerId: '1', CreationTime: 1.7e9, SizeInBytes: { Value: 6144, Timestamp: 1.7e9 }, Encrypted: true },
+        ],
+      },
+    },
+  ]),
+  c('pinpoint create-app --create-application-request Name=a,tags={k=v}', [
+    { status: 201, body: { Id: 'i', Name: 'a', Arn: 'x' } },
+  ]),
+  c('pinpoint get-app --application-id a/b', [{ body: { Id: 'i', Name: 'a' } }]),
+  c('xray get-service-graph --start-time 2024-01-02T03:04:05.678Z --end-time 1700000000', [
+    { body: { StartTime: 1.7e9, EndTime: 1700000000.5, Services: [] } },
+  ]),
+  c('s3tables list-table-buckets --prefix a', [
+    { body: { tableBuckets: [{ arn: 'a', name: 'n', createdAt: '2024-01-02T03:04:05.123456Z' }] } },
+  ]),
+  c('cloudsearchdomain upload-documents --content-type application/json --documents bin.dat', [{ body: { adds: 1 } }]),
+  c(
+    'cloudsearchdomain upload-documents --content-type application/json --documents bin.dat --endpoint-url http://127.0.0.1:1',
+    [],
+    { AWS_MAX_ATTEMPTS: '1' },
+  ),
+  c('apigateway get-rest-apis', [
+    { body: { item: [{ id: 'a' }], position: 'p' } },
+    { body: { items: [{ id: 'b', createdDate: 1.7e9 }] } },
+  ]),
+  c('apigateway update-rest-api --rest-api-id a --patch-operations op=replace,path=/name,value=x', [
+    { body: { id: 'a', createdDate: 1.7e9, minimumCompressionSize: 1.0, disableExecuteApiEndpoint: false } },
+  ]),
+  c('glacier list-vaults --account-id -', [
+    { body: { VaultList: [{ VaultName: 'v', SizeInBytes: 3 }], Marker: null } },
+  ]),
+  c('glacier list-vaults --account-id 123', [{ body: { VaultList: [] } }]),
+  c(
+    [
+      'glacier',
+      'initiate-job',
+      '--account-id',
+      '-',
+      '--vault-name',
+      'v',
+      '--job-parameters',
+      '{"Type":"inventory-retrieval"}',
+    ],
+    [{ status: 202, headers: { Location: '/x', 'x-amz-job-id': 'j' }, body: '' }],
+  ),
+  c('glacier upload-archive --account-id - --vault-name v --body bin.dat --archive-description d', [
+    { status: 201, headers: { 'x-amz-archive-id': 'i' }, body: '' },
+  ]),
+  c('glacier upload-archive --account-id - --vault-name v', [{ status: 201, body: '' }]),
+  c('glacier upload-archive --account-id - --vault-name v --body none.dat', [{ status: 201, body: '' }]),
+  c(
+    ['iot-data', 'publish', '--topic', 'a/b c', '--qos', '1', '--payload', 'aGk=', '--user-properties', '[{"a":"é"}]'],
+    [{ body: '' }],
+  ),
+  c('iot-data publish --topic t --payload fileb://bin.dat --retain', [{ body: '' }]),
+  c('iot-data publish --topic t --user-properties {x', [{ body: '' }]),
+  c('iot-data publish --topic t', [{ body: '' }]),
+  c(
+    [
+      'dataexchange',
+      'send-api-asset',
+      ...['--asset-id', 'a', '--data-set-id', 'd', '--revision-id', 'r', '--body', 'あ', '--method', 'POST'],
+      ...['--query-string-parameters', 'k=v,z=1 2', '--request-headers', 'h1=v1,h2=v2'],
+    ],
+    [{ headers: { 'x-Custom': 'c' }, body: '{"plain":"text"}' }],
+  ),
+  c('athena start-query-execution --query-string select --client-request-token 0123456789012345678901234567890123', [
+    { body: { QueryExecutionId: 'q' } },
+  ]),
+  c('mediastore-data list-items --max-results 1', [
+    { body: { Items: [{ Name: 'n', LastModified: 1.7e9, ContentLength: '12' }] } },
+  ]),
+  c('mediastore-data put-object --path a//b/c --body bin.dat --content-type text/plain', [{ body: { ETag: 'e' } }]),
+  c(
+    'ebs put-snapshot-block --snapshot-id s --block-index 0 --block-data bin.dat --data-length 4 --checksum c --checksum-algorithm SHA256',
+    [{ status: 201, headers: { 'x-amz-Checksum': 'c' }, body: '' }],
+  ),
+  // rest-json: 応答の値を宣言の型にそろえる
+  c('apigateway update-rest-api --rest-api-id a', [
+    { body: { minimumCompressionSize: '12', disableExecuteApiEndpoint: 'false', name: 5, tags: null, warnings: [] } },
+  ]),
+  c('apigateway update-rest-api --rest-api-id a', [{ body: { minimumCompressionSize: 'x' } }]),
+  c('apigateway update-rest-api --rest-api-id a', [{ body: { minimumCompressionSize: 1.5 } }]),
+  c('xray get-trace-summaries --start-time 1 --end-time 2 --sampling', [
+    {
+      body: { TraceSummaries: [{ Id: 'a', Duration: 1, ResponseTime: 0.10000000000000001 }], TracesProcessedCount: 1 },
+    },
+  ]),
+  // rest-json: 応答の保存
+  c(
+    'lambda invoke --function-name f out-1',
+    [{ headers: { 'X-Amz-Executed-Version': '$LATEST', 'X-Amz-Log-Result': 'bG9n' }, body: '{"ok":true}' }],
+    undefined,
+    'out-1',
+  ),
+  c(
+    [
+      'lambda',
+      'invoke',
+      '--function-name',
+      'f',
+      '--payload',
+      '{"a":"日本"}',
+      '--cli-binary-format',
+      'raw-in-base64-out',
+      '--log-type',
+      'Tail',
+      'out-2',
+    ],
+    [{ headers: { 'X-Amz-Function-Error': 'Unhandled' }, body: '{"errorMessage":"x"}' }],
+    undefined,
+    'out-2',
+  ),
+  c(
+    'lambda invoke --function-name f --invocation-type Event out-3 --output text',
+    [{ status: 202, body: '' }],
+    undefined,
+    'out-3',
+  ),
+  c('lambda invoke --function-name f none/out-4', [{ body: 'x' }], undefined, 'none/out-4'),
+  c(
+    'lambda invoke --function-name f out-5',
+    [
+      {
+        status: 404,
+        body: { Message: 'no', Type: 'User' },
+        headers: { 'x-amzn-ErrorType': 'ResourceNotFoundException:http://x/' },
+      },
+    ],
+    undefined,
+    'out-5',
+  ),
+  c('lambda invoke --function-name f', [{ body: 'x' }]),
+  c('lambda invoke out-6', [{ body: 'x' }], undefined, 'out-6'),
+  c('lambda invoke --function-name f out-7 extra', [{ body: 'x' }], undefined, 'out-7'),
+  c('lambda invoke --function-name f out-8 --query StatusCode', [{ body: 'x' }], undefined, 'out-8'),
+  c('lambda invoke --function-name f --payload a out-9', [{ body: 'x' }], undefined, 'out-9'),
+  c(
+    'polly synthesize-speech --output-format mp3 --text hi --voice-id Joanna out-10',
+    [
+      {
+        headers: { 'content-type': 'audio/mpeg', 'x-amzn-RequestCharacters': '2' },
+        body: new Uint8Array([0, 255, 1, 254]),
+      },
+    ],
+    undefined,
+    'out-10',
+  ),
+  c('iot-data get-thing-shadow --thing-name t out-11', [{ body: '{"state":{}}' }], undefined, 'out-11'),
+  c(
+    'mediastore-data get-object --path /a/b out-12',
+    [{ headers: { 'last-modified': 'Tue, 02 Jan 2024 03:04:05 GMT', etag: 'e', 'content-type': 'a/b' }, body: 'abc' }],
+    undefined,
+    'out-12',
+  ),
+  c(
+    'mediastore-data get-object --path a --range bytes=0-1 out-13',
+    [{ status: 206, headers: { 'content-range': 'bytes 0-1/3', 'last-modified': 'zzz' }, body: 'ab' }],
+    undefined,
+    'out-13',
+  ),
+  c(
+    'apigateway get-export --rest-api-id a --stage-name s --export-type swagger --parameters extensions=integrations,b=c out-14',
+    [{ headers: { 'content-disposition': 'attachment' }, body: '{}' }],
+    undefined,
+    'out-14',
+  ),
+  c(
+    'glacier get-job-output --account-id - --vault-name v --job-id j out-15',
+    [{ headers: { 'x-amz-sha256-tree-hash': 'h' }, body: 'abc' }],
+    undefined,
+    'out-15',
+  ),
+  c(
+    'bedrock-runtime invoke-model --model-id a:b/c --body e30= out-16',
+    [{ headers: { 'content-type': 'application/json' }, body: '{"r":1}' }],
+    undefined,
+    'out-16',
+  ),
+  c(
+    'appconfigdata get-latest-configuration --configuration-token t out-17',
+    [{ headers: { 'next-poll-configuration-token': 'n', 'next-poll-interval-in-seconds': '30' }, body: '' }],
+    undefined,
+    'out-17',
+  ),
+  c(
+    'appconfigdata get-latest-configuration --configuration-token t out-18',
+    [{ headers: { 'next-poll-interval-in-seconds': 'x' }, body: 'abc' }],
+    undefined,
+    'out-18',
+  ),
+  c(
+    [
+      'lex-runtime',
+      'post-content',
+      ...[
+        '--bot-name',
+        'b',
+        '--bot-alias',
+        '$LATEST',
+        '--user-id',
+        'user',
+        '--content-type',
+        'text/plain; charset=utf-8',
+      ],
+      ...['--session-attributes', '{"a":"1","b":"é"}', '--input-stream', 'bin.dat', 'out-19'],
+    ],
+    [{ headers: { 'x-amz-lex-slots': 'eyJhIjoxfQ==', 'x-amz-lex-dialog-state': 'Failed' }, body: 'abc' }],
+    undefined,
+    'out-19',
+  ),
+  c(
+    'lex-runtime put-session --bot-name b --bot-alias a --user-id user --session-attributes k=v out-20',
+    [{ headers: { 'x-amz-lex-slots': 'not-base64' }, body: 'abc' }],
+    undefined,
+    'out-20',
+  ),
+  c('codecatalyst get-user-details', [{ body: { userId: 'u' } }]),
+  c('s3tables put-rows --table-arn a --payload aGk= --payload-format JSON', [{ body: { acceptedRows: 1 } }]),
+  c('partnercentral-channel list-relationships --catalog c --program-management-account-identifier pma-1234567890123', [
+    { body: { items: [] } },
+  ]),
+  // rest-json: エラー
+  c('eks list-clusters', [
+    { status: 403, headers: { 'x-amzn-errortype': 'AccessDeniedException' }, body: { message: 'no' } },
+  ]),
+  c('eks list-clusters', [{ status: 400, body: { code: 'BadCode', message: 'm' } }]),
+  c('eks list-clusters', [{ status: 400, body: { Code: 'BadCode', Message: 'M' } }]),
+  c('eks list-clusters', [{ status: 404, body: { __type: 'a#TypeOnly', message: 'm', clusterName: 'c' } }]),
+  c('eks list-clusters', [{ status: 400, body: 'null' }]),
+  c('eks list-clusters', [{ status: 400, body: '[1]' }]),
+  c('eks list-clusters', [{ status: 400, body: '' }]),
+  c('eks list-clusters', [{ status: 400, body: 'plain' }]),
+  c('eks list-clusters', [{ status: 503, headers: { 'content-type': 'text/html' }, body: '<html>busy</html>' }], {
+    AWS_MAX_ATTEMPTS: '1',
+  }),
+  c('eks list-clusters', [{ body: 'plain' }]),
+  c('eks list-clusters', [{ body: 'null' }]),
+  c('eks list-clusters', [{ status: 500, body: {} }, { status: 429, body: {} }, { body: { clusters: [] } }]),
 ];
 
 /** まだ合わないもの。合うようになったら、この一覧から消すまでテストが失敗する */
 export const KNOWN_DIFFERENCES: Record<string, string> = {
   'ecs run-task': '上流が引数を足しているコマンド (model-modified) は未対応',
   'ecs update-service': '上流が引数を足しているコマンド (model-modified) は未対応',
-  'athena start-query-execution': 'rest-json 方式は未対応',
+  'codecatalyst get-user-details': 'Bearer トークンの認証は未対応',
+  'partnercentral-channel list-relationships': 'SigV4a の署名は未対応',
+  's3tables put-rows': '本文のチェックサムが必要な操作は未対応',
   'dynamodb list-tables --output table --color on':
     'ページの取得中に失敗したとき、上流は標準エラー出力にも色を戻す制御文字を付ける',
 };

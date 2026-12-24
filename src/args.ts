@@ -45,6 +45,7 @@ export type Argument = Common &
     | { kind: 'page'; key: 'StartingToken' | 'PageSize' | 'MaxItems'; type: string }
     | { kind: 'cli-input' }
     | { kind: 'skeleton' }
+    | { kind: 'outfile' }
   );
 
 const list = (value: string | string[]): string[] => (Array.isArray(value) ? value : [value]);
@@ -76,7 +77,7 @@ export class ArgumentTable {
       ? [...list(paginator.input_token), ...(paginator.limit_key ? [paginator.limit_key] : [])]
       : [];
     // 出力先の引数を持つ操作には付かない
-    const generated = !this.arguments.has('outfile');
+    const generated = operation.streamingOutput === null;
     if (generated) {
       add({ ...common, kind: 'cli-input', name: 'cli-input-json' });
       add({ ...common, kind: 'cli-input', name: 'cli-input-yaml' });
@@ -97,6 +98,7 @@ export class ArgumentTable {
       page('max-items', 'MaxItems', limit);
     }
     if (generated) add({ ...common, kind: 'skeleton', name: 'generate-cli-skeleton' });
+    else add({ ...common, kind: 'outfile', name: 'outfile', required: true });
   }
 
   /** 設定ファイルに値がある引数は、必須でなくなる */
@@ -106,6 +108,7 @@ export class ArgumentTable {
 
   /** `--cli-input-json` などがあれば、必須の引数は無くてよい */
   relaxRequired(args: string[]): void {
+    if (this.operation.streamingOutput !== null) return;
     const skeleton = args.indexOf('--generate-cli-skeleton');
     const relaxed =
       args.includes('--cli-input-json') ||
@@ -131,6 +134,9 @@ export class ArgumentTable {
           break;
         case 'page':
           out.push({ ...base, type: argument.type === 'string' ? undefined : INTEGER });
+          break;
+        case 'outfile':
+          out.push({ ...base, flag: null });
           break;
         case 'skeleton':
           out.push({ ...base, nargs: '?', constant: 'input', choices: SKELETONS });
@@ -163,6 +169,9 @@ export class ArgumentTable {
     return false;
   }
 
+  /** 応答の本文を書くファイル */
+  outfile: string | null = null;
+
   /** API の入力。warn には標準エラー出力へ出す文を渡す */
   parameters(values: Map<string, Value>, warn: (text: string) => void): Dict {
     const params: Dict = new Map();
@@ -176,7 +185,8 @@ export class ArgumentTable {
         }
         const config = (params.get('PaginationConfig') as Dict | undefined) ?? new Map();
         params.set('PaginationConfig', config.set(argument.key, value));
-      } else if (argument.kind === 'member') {
+      } else if (argument.kind === 'outfile') this.outfile = str(value);
+      else if (argument.kind === 'member') {
         params.set(argument.member, argument.shape.type === 'boolean' ? value : this.unpack(argument, value));
       }
     }
@@ -243,7 +253,7 @@ export class ArgumentTable {
   }
 
   private unpackValue(shape: Shape, value: Value, flag: string): Value {
-    if (shape.isDocument) return parseJson(value, flag);
+    if (shape.isDocument || shape.isJsonHeader) return parseJson(value, flag);
     if (SCALARS.has(shape.type)) return this.unpackScalar(shape, value, flag);
     if (shape.type !== 'list') {
       if (typeof value === 'string' && firstCharacter(value) === '{') return parseJson(value, flag);

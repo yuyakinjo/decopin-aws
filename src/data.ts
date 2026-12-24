@@ -27,8 +27,14 @@ export function upstreamDirectory(): string {
 
 const dataDirectory = () => join(upstreamDirectory(), 'awscli/botocore/data');
 
-/** コマンドの名前と、データの置き場所の名前が違うもの (awscli の customizations/rename.py など) */
-const DATA_NAMES: Record<string, string> = { configservice: 'config', deploy: 'codedeploy' };
+/** コマンドの名前と、データの置き場所の名前が違うもの (awscli の handlers_registry.py の RENAME) */
+const DATA_NAMES: Record<string, string> = {
+  'agent-toolkit': 'agenttoolkit',
+  'amplifygen3-api': 'amplifygen3',
+  configservice: 'config',
+  deploy: 'codedeploy',
+  eventsv2: 'eventbridgev2',
+};
 
 export const dataName = (command: string): string => DATA_NAMES[command] ?? command;
 
