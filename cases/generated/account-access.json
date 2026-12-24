@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "account-access",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"account-access/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:77612a608665fb1f187fe06b9e23a342a66ecc1994e22cfae30f92fbac0d1762","gaps":[]},
+    {"id":"account-access/create-entitlement","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9670de3b07a14df1018a27635a633aae2ead20b91a2f8f6918f4f6872a977a22","gaps":[]},
+    {"id":"account-access/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2ab026847fc918042d1cf239d340fbc312b7e6f0bf1521f1e305c666d8a8009f","gaps":[]},
+    {"id":"account-access/delete-entitlement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d426bcc5b69517e592a194d2f13cd33a42e3de28ab8fc993b3e418e3530a2355","gaps":[]},
+    {"id":"account-access/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea081dd852a5e571f1784ffde0bc9889138deb0ff3d7867ce8bc9b1c51d8407b","gaps":[]},
+    {"id":"account-access/get-entitlement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d58f581aa56482d62bf10b59bd80e9d566d451af2871e61aeff435a465255120","gaps":[]},
+    {"id":"account-access/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8257178cb40d8bbed194ec5a325e6555b950cd6ce6f41865ad1c26ffa44bd48f","gaps":[]},
+    {"id":"account-access/list-entitlements","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:535b31eb8597c7ed1d04f36dcd7739cf759464b245d57ebe126c1c2132bb7108","gaps":[]},
+    {"id":"account-access/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:930d459153c5815346bb17bb7ef0807f4c6d62aea9aab7da9678c3df687eac76","gaps":[]},
+    {"id":"account-access/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:686a3775ada11518335067ea2dfeccd7ca1f43b26cf33454627d7cde68a55df0","gaps":[]},
+    {"id":"account-access/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b19aa637eb5d2050efdb1f8a559fe376e35549c36e9d9050a12082870fdaa3c7","gaps":[]},
+    {"id":"account-access/wait/application-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:5f84b75e6b88aafe7dcf9d3fa0928d117e78a4ea74d5b8e2e11c5a537a94ff43","gaps":[]}
+  ]
+}

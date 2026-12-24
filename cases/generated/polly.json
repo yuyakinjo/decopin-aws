@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "polly",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"polly/create-voice","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9ba194ab2408997072924adfdfc9b7919bbe3aa22df4fadf87553859e71979a1","gaps":[]},
+    {"id":"polly/delete-lexicon","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04aff57bd36dd4b60bf9ce103cfddac78d23d8edd0b644f628793cc54f9852bd","gaps":[]},
+    {"id":"polly/delete-voice","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:06d38582119ac40fcc04b072a461f49c5320fb5d461b423eb9a42d24ffd25577","gaps":[]},
+    {"id":"polly/describe-voices","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:ad48be4e29f624e7681fc44e2a032dccc153ff35cd0438bb20695bb626cf1850","gaps":[]},
+    {"id":"polly/get-lexicon","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3268adcd247d839d7926f02b43704a7db28d63784f57a591b5202327bbc59ed3","gaps":[]},
+    {"id":"polly/get-speech-synthesis-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e6b38711dc62ff31055fa68a0cb67682b9f7611a97d33f81f32a259853860585","gaps":[]},
+    {"id":"polly/get-voice","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c8bd72290b784d8773e2f4ebf9ce033fb4632e30cb308ae0f8ad7f134e80ac8","gaps":[]},
+    {"id":"polly/list-lexicons","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:136c681ad1b4a41d4582b0294bbcf637d61d6ddcf8a98868f42d85892f7a9a56","gaps":[]},
+    {"id":"polly/list-speech-synthesis-tasks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:77fdc78f8e95f76a367afa8bf46ad0e3c75ec8b1f105ed03f2561e26b8b821cb","gaps":[]},
+    {"id":"polly/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8ac5e3892419773b4de6e997b6552dbf5ca4e100b718fbe4128744175c834767","gaps":[]},
+    {"id":"polly/put-lexicon","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:33ceb0bb69ec14af32f82b0977bc36a4202f24c34c7befc6e22818574207221a","gaps":[]},
+    {"id":"polly/start-speech-synthesis-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:09d24dc3abd5305442118d777d6a896804e1d111f9736a1c2c04309dc48e0fd1","gaps":[]},
+    {"id":"polly/synthesize-speech","cases":["required","full","error","missing"],"digest":"sha256:d945625b7b6516e944aaeb6038398b2ad5eea20de813c1f724c6b10bfbb5926f","gaps":[]},
+    {"id":"polly/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b23c74ba26109fbf0571dbc5df13f80777069864bb71ac4ec575e6e96c4b6eed","gaps":[]},
+    {"id":"polly/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6fb229ab2ce127d31bb334a51e2253ba0a8b8cf0644e216bbc665d2496002dc9","gaps":[]},
+    {"id":"polly/wait/voice-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:30ef0be48888b7f7020be779cb5838ec72b6073cff3e4f19d31d8f55b7f0a0b3","gaps":[]}
+  ]
+}

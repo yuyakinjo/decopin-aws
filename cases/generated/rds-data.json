@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "rds-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"rds-data/batch-execute-statement","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","output-9","output-10","output-11","output-12","output-13","output-14","output-15","output-16","output-17","output-18","output-19","output-20","output-21","output-22","output-23","output-24","output-25","output-26","output-27","output-28","error","missing","type","skeleton"],"digest":"sha256:162609fb23c52fde786119a23c84b6abd70cdfa6336d5c05e5ba2203348e0918","gaps":[]},
+    {"id":"rds-data/begin-transaction","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ca79d40f4d029ee6e27b6f922bdee230a25b637a722b08af95d28eee97bc3056","gaps":[]},
+    {"id":"rds-data/commit-transaction","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:df37c775ecb4fe15a9a76c5570f1af5436d3116c2b3eddc2b9d4aee1ca234705","gaps":[]},
+    {"id":"rds-data/execute-sql","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:77acd85e5fe8a74a869c65b0727add046df183a5d7f65a6dce561d9397a78795","gaps":[]},
+    {"id":"rds-data/execute-statement","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","output-9","output-10","output-11","output-12","output-13","output-14","error","missing","type","skeleton"],"digest":"sha256:31c385be9ec4a9ef0f7add7fcf852e0eb33e39e11f2df7dd8e1afec81cab222b","gaps":[]},
+    {"id":"rds-data/rollback-transaction","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0b68fcd7bcd48733b950e5b551f71d015f45451c0636c34d3254d32bdcf68132","gaps":[]}
+  ]
+}

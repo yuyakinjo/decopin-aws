@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "opensearchmemory",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"opensearchmemory/batch-get-event","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:9e43ecaaddd7b9595e19e03f8bd937fc3f6fdcf07d32e81eeb958b942add4b31","gaps":[]},
+    {"id":"opensearchmemory/create-event","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:38d44e8a16e8222fe7bcd0152ebcc9afaa44254e1186b29a0577506e6b75e8f7","gaps":[]},
+    {"id":"opensearchmemory/create-memory","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:88084b9e0ee8e3fa4d362baf4f5f762f4eb11e0ac3e4b6bb2475bd97f13613cf","gaps":[]},
+    {"id":"opensearchmemory/create-space","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:14bfaa95b4c27e6b739a48d36138673e6eb078fa8309a34579568fc995a37ea6","gaps":[]},
+    {"id":"opensearchmemory/delete-event","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13332ff31f11cdf82f3fd649b8d534f2daebeba021e501343950db8def4c0212","gaps":[]},
+    {"id":"opensearchmemory/delete-memory","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8531b83a9fc9b878c39bebf6742b2a011d7bfb59daa03659ce2ea191464035c4","gaps":[]},
+    {"id":"opensearchmemory/delete-space","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:da7f981ad26de91ddaca7f6c50d514d45ee729b5ed7b5d1f28bd1f0b4fab8c22","gaps":[]},
+    {"id":"opensearchmemory/get-event","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:5411b9bdbae55bc3639f3cbdfb7848b90eb557698156348b4565aa4a43f77b4d","gaps":[]},
+    {"id":"opensearchmemory/get-memory","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:223ae7a1f7beaacd29af35d7dc71c4aa99c159a871c8232b146d813551136cfa","gaps":[]},
+    {"id":"opensearchmemory/get-space","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:750bdc9c1b96279a35ba17fc94ea5b01aebcad1002971b10c2f62743e3387599","gaps":[]},
+    {"id":"opensearchmemory/list-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:a10b43e41dd917c34a9ce3bf5082095d5f771818e7e6cee4dd66eb484fa22281","gaps":[]},
+    {"id":"opensearchmemory/list-memories","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:a03303645e77e0b2fb17d84692c5a475c9a63208a2941334f0574d1f09a32d75","gaps":[]},
+    {"id":"opensearchmemory/list-spaces","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:5c94a6752316a16919e2a1786b42444859d8c9851a8545d8ef7c57c670d199ea","gaps":[]},
+    {"id":"opensearchmemory/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:377fb3f95e8c911800edb347a55dd4ab6f798eaccf461a16cded901e06b253d2","gaps":[]},
+    {"id":"opensearchmemory/search-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:300c7ed5c43f03e30a835a3e87bda05d6f704dfcee328422ba0c5933d3b6eb06","gaps":[]},
+    {"id":"opensearchmemory/search-memories","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:6fc504963c04311ae388edf54b2196bc967f6a92d00e5d79921578003c3e0e5c","gaps":[]},
+    {"id":"opensearchmemory/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:497fedeaf6105037b60e96eb3d41b340e46a0236e97bb20dd8a2cd3641a11d54","gaps":[]},
+    {"id":"opensearchmemory/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:486913127cd93b453abb0aaad551280b338e0bcda6ebe68a1bec55bbf577177e","gaps":[]},
+    {"id":"opensearchmemory/update-memory","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d4347e5dafafcea4bbcb8909221322dbd5a4fc098f0efeebec8337a136b8574f","gaps":[]},
+    {"id":"opensearchmemory/update-space","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cd0e33f8ad83effae706ba6704c477b3c6ee6a64066c6539fae815ab45c473b9","gaps":[]},
+    {"id":"opensearchmemory/wait/space-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:3c2e793f59658f4a347ff26acc88ea306170ea7e20c526c06166260fb33ea613","gaps":[]},
+    {"id":"opensearchmemory/wait/space-deleted","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:51260193e04e1664bc7fe8d9173a20c86a060803f35d86ba975465f4ad7701b3","gaps":[]}
+  ]
+}

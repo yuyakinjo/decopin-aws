@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "lambda-microvms",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"lambda-microvms/create-microvm-auth-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:690f7dc8bb8c3617fbe31475adf6077df5eba5354aafa502297ec56e77c3a436","gaps":[]},
+    {"id":"lambda-microvms/create-microvm-image","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ff756f5a2437091c4474529fd9ab4cc5ff5736bac0dc737c2ccbfb7a3719d766","gaps":[]},
+    {"id":"lambda-microvms/create-microvm-shell-auth-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bd07909f099c7feafadebb598f188006ddd16559024af479d6452a9ba0892b78","gaps":[]},
+    {"id":"lambda-microvms/delete-microvm-image","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f79e46c32fea3910b5bd6d9df0180999a8e7b2f7b6ca0d17af32155481a77f87","gaps":[]},
+    {"id":"lambda-microvms/delete-microvm-image-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e2f86e419a8e2973dd0b0155435295faed81799eb64587ddd7a50e4cb58ac1a5","gaps":[]},
+    {"id":"lambda-microvms/get-microvm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fa6dca69bcddc7c8e4390696e805db872ecb47cc9b94dd3a6665e9aa8264182d","gaps":[]},
+    {"id":"lambda-microvms/get-microvm-image","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:96b956983f48c38a2fc808046488305b1b68f03f63dd6f534c5e13a18ccb7cb3","gaps":[]},
+    {"id":"lambda-microvms/get-microvm-image-build","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:35cfc8dfe5bac935df9be1e913aaf63b75839042af5795662afd72fd70c8d8a9","gaps":[]},
+    {"id":"lambda-microvms/get-microvm-image-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7b0b3ad881b8507f1cda8b8995e0d86da7cc95af0a48785bf805456494035968","gaps":[]},
+    {"id":"lambda-microvms/list-managed-microvm-image-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:18cbe95fa8bdf028fd96a6f1b34cad2cdc4eceabe5810e89a32ba8af46edce1a","gaps":[]},
+    {"id":"lambda-microvms/list-managed-microvm-images","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:bbe306b814be19d5f0e4ae4614398a4536e511a91113b3b1e5458b3f26560a2f","gaps":[]},
+    {"id":"lambda-microvms/list-microvm-image-builds","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:dba95cb3a6cc4d02f968381b972aed3f94b39d37e57ea399714a5c3f62bff9f9","gaps":[]},
+    {"id":"lambda-microvms/list-microvm-image-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b030366b9790176728fd0f3819a7addff219cc5f2ffa6b83eda6a2e339d74b63","gaps":[]},
+    {"id":"lambda-microvms/list-microvm-images","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:a04a8d4b81d0eff98dc2dd9991e605eef00f866ba2a115957a171a439cef3f95","gaps":[]},
+    {"id":"lambda-microvms/list-microvms","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:47a69d830407d6aa3372cef115ddb02c6aac58ecaefdbb12c1ee30650c70f0cd","gaps":[]},
+    {"id":"lambda-microvms/list-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3363ca2046c8452b6205612710e43b238d4cc7ef5c9fa223ed7af024eb59180c","gaps":[]},
+    {"id":"lambda-microvms/resume-microvm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7060a354e7adafe632fb872ca2a12fdb320e9a0fb02a75b5d1d7e6d0ec92d262","gaps":[]},
+    {"id":"lambda-microvms/run-microvm","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:edc3a476b98cb9ca4f667f3ac2178ede04d2242fa3592fef8060ffaf4afc92ab","gaps":[]},
+    {"id":"lambda-microvms/suspend-microvm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1aa229b307fcbc3f804f6d494904d0c18a248cc7716d064c43a42dd08ec6485d","gaps":[]},
+    {"id":"lambda-microvms/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c77c9dfd077aa4a762bec2502c191e5de275dff899074c04ecf258d387f8c35e","gaps":[]},
+    {"id":"lambda-microvms/terminate-microvm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dc7affc6f21cf138a3c2a58edbcf34e443f43b4d27e9c2039c03a709be516e8e","gaps":[]},
+    {"id":"lambda-microvms/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e9c9d714fcad6398fd1171837d298e8d0d2449120675c51744836147e980d9ab","gaps":[]},
+    {"id":"lambda-microvms/update-microvm-image","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a30e2b1864bf75235a39969779557fb3a050a06a626e80a263f82c1177d479a2","gaps":[]},
+    {"id":"lambda-microvms/update-microvm-image-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a86ed72d5b21c61b9e114cdee784ff9341996503d7470ae765eee8e07afba8ee","gaps":[]}
+  ]
+}

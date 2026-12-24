@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "signin",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"signin/batch-revoke-sessions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c94f5009c86db43912fdcab0a0920c190ddeda089571c0073e2666abd3e94e67","gaps":[]},
+    {"id":"signin/create-bearer-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b4bae201a5ec4abf91cffbaea8c1db01fd6ffc4a14f21eef866316c351f0b1ca","gaps":[]},
+    {"id":"signin/create-o-auth2-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ffedef66026c9fa168fadb8b345fee02fac5b0886d86797b56e4fba5d93ece03","gaps":[]},
+    {"id":"signin/create-oauth2-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e36c6c3f02bef9a1171b0c47a7ee4e03edd89ff7f43d6cd93be6725f2be69c0a","gaps":[]},
+    {"id":"signin/create-oauth2-token-with-iam","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f5b28118b9472a399dde7e80ed833df972f86c8815916d29307c0e47a4c29635","gaps":[]},
+    {"id":"signin/create-oauth2-token-with-token-exchange","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7642dfce6fa82052f872cbe8ba32eb39c3e1ae9a93050e9ee7786c58c8649f62","gaps":[]},
+    {"id":"signin/delete-console-authorization-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:0224dcfeabe46452a5778b4dd99f39081ceb6be98c6adb2436590ea12a9c3f0a","gaps":[]},
+    {"id":"signin/delete-resource-permission-statement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7bf5c3ee966179eb1b6c5f8a8472a1e53e2ab26f16514a6a4204891f8f7f0604","gaps":[]},
+    {"id":"signin/get-console-authorization-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:01050cb64c23842991a463a6f9a221543e46f37004d1c6cf7933d6e162d2da1e","gaps":[]},
+    {"id":"signin/get-resource-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ace370420a50ffb80c47fbdbf0f189ae86914d453372fb7486480c5d01fccc7c","gaps":[]},
+    {"id":"signin/get-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e172a95380854e0fc5ee143002d6ec2ecac857e0c255018901118ed17eeb0504","gaps":[]},
+    {"id":"signin/introspect-oauth2-token-with-iam","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7cce099c4f10f16df1ba8b3b5973ec6100875a7eba915169c8d4d1b389c706a0","gaps":[]},
+    {"id":"signin/list-resource-permission-statements","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:fb38a3e27d002b4d776642c8478d5d3d59208293bbdbb9749f79538880375de3","gaps":[]},
+    {"id":"signin/list-sessions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d9802dc4232104f66c6ba6554cd91a21c8cc89e0f5eac4be10460dcb46e503b1","gaps":[]},
+    {"id":"signin/put-console-authorization-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ffb8553cd168a90dde6879c9d10ec8150c2b075fe140d2f0b27e1b06acfdbc4b","gaps":[]},
+    {"id":"signin/put-resource-permission-statement","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:99a976c42c53f7fac0e7b37c9a2391a71bee9b4f8047aec3de1243759fe72691","gaps":[]},
+    {"id":"signin/revoke-oauth2-token-with-iam","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13c79bf1d719a7c11fb07846d3585ee569cbbd96433d6148a5cd4272bdbcbf5d","gaps":[]}
+  ]
+}

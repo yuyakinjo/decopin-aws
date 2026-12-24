@@ -1,3 +1,5 @@
+import type { Form } from '../cases/generate.ts';
+
 export type Kind = 'model' | 'model-modified' | 'waiter' | 'custom';
 
 export interface Argument {
@@ -59,6 +61,8 @@ export interface UpstreamLock extends Upstream {
   distributions: { platform: string; url: string; sha256: string }[];
   /** 台帳全体のハッシュ。手での編集を `flow check` で見つけるために置く。 */
   ledger: string;
+  /** 生成ケースの目録全体のハッシュ。 */
+  cases: string;
 }
 
 /** extract.py の出力。ハッシュには `sha256:` が付かない。 */
@@ -70,4 +74,6 @@ export interface Extracted {
   /** グループも含む、コマンド表の全ての節。 */
   nodes: [path: string, args: Argument[]][];
   files: Record<string, string>;
+  /** 独自コマンド以外の、引数の書き方と型。ケースの生成にだけ使う。 */
+  forms: Record<string, Form>;
 }

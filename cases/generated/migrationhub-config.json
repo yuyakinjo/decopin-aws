@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "migrationhub-config",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"migrationhub-config/create-home-region-control","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b9606399712a50abbe45169c19b6ba7779a507b9436c9080b07c3a653050b8e1","gaps":[]},
+    {"id":"migrationhub-config/delete-home-region-control","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:855a2a1b24b10565dd317034cdc748915c71fad55e3f6e3683c6c33c4ad7e30f","gaps":[]},
+    {"id":"migrationhub-config/describe-home-region-controls","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:14e25cea5e0e65d5eb84698a032bdbcf3ae4ffd2f8e84afb28c62c2ade138603","gaps":[]},
+    {"id":"migrationhub-config/get-home-region","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8dbeba2abb64b0e69a7bf311cbd5c85fe06cf3d595488d0a79a0f6ed91682500","gaps":[]}
+  ]
+}

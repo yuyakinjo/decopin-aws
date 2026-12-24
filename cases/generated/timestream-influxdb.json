@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "timestream-influxdb",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"timestream-influxdb/create-db-backup","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:86c77c1ab47f23c79840b4812ef0813174d8617f3b3437bca4e77b34e0b33597","gaps":[]},
+    {"id":"timestream-influxdb/create-db-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5b6a8de3ff0612ad2af2b9013470ea845ba7578620992be0001bc572e6e1c285","gaps":[]},
+    {"id":"timestream-influxdb/create-db-instance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:670721806814d969c031422d55b500c75efd3d79d31fd3ce63883554ba07a344","gaps":[]},
+    {"id":"timestream-influxdb/create-db-parameter-group","cases":["required","full","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:3a0c2cba50a1f0cd994e40c194ea778f8c2be1a82b8a692e7c04a5809ba316d6","gaps":[]},
+    {"id":"timestream-influxdb/delete-db-backup","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:32528fd2054e8d090d3d6d894ec3dc798b2f432bd95355c4e491b890f473c107","gaps":[]},
+    {"id":"timestream-influxdb/delete-db-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8e20ac8f2a5496a7c50e387713c2365d84195c3e3de4ec6649ee449541c1c21f","gaps":[]},
+    {"id":"timestream-influxdb/delete-db-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6dcc989a93f2195a459e8ed14b19dd4cdb60ffd1a788762d480f73a38f0e9a41","gaps":[]},
+    {"id":"timestream-influxdb/get-db-backup","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:21c1a0315b77b3a07783e899ef65a28115a0ff7715fd377fb495101247dd2344","gaps":[]},
+    {"id":"timestream-influxdb/get-db-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:86d71fea6f1debf4c545a33f74be062d4387e9f9b98847bf74885250a3181ec0","gaps":[]},
+    {"id":"timestream-influxdb/get-db-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f40f9637c14d1ba1ccb41a01cb0430163d1c9150ebdef273441b4e30b2755960","gaps":[]},
+    {"id":"timestream-influxdb/get-db-parameter-group","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:72a07929dbae135ea1aee5715e655be48464184b0fc5a461d3c65fe74169e156","gaps":[]},
+    {"id":"timestream-influxdb/list-db-backups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:cb928029668d30b3437bfede957ec458bf14ae51748c2f73e9af482534ae0818","gaps":[]},
+    {"id":"timestream-influxdb/list-db-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:fcc97a0107854e42e1d6be04712be06b6ea3761785979f645f5a30371b1c2ac9","gaps":[]},
+    {"id":"timestream-influxdb/list-db-instances","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:338376bb2fbd9b09a7889f6b0028f1640df1255e7b0e42dd1c418c1ed35f02b5","gaps":[]},
+    {"id":"timestream-influxdb/list-db-instances-for-cluster","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:12ae86e873ae2d52a4d1cce8806c8382af2301bd2f5b58e32f8aa5948a6a25ea","gaps":[]},
+    {"id":"timestream-influxdb/list-db-parameter-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:26ee9e2698f91a97d5fc08323a633b2c086aaaf5ec430d31dc4fbdfd78420fc4","gaps":[]},
+    {"id":"timestream-influxdb/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:172ff30d2e5d035e8dd7df3307d181181bc12186b9af20ce6502c06e51f19307","gaps":[]},
+    {"id":"timestream-influxdb/reboot-db-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0b739b21a7c8b686b2a3ca59db938b85004679e5baca76b897f901312429b4fc","gaps":[]},
+    {"id":"timestream-influxdb/reboot-db-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:baa663abae6ba897da281dc34d5155c4812706ca59764e64e6d05ea795a92537","gaps":[]},
+    {"id":"timestream-influxdb/restore-from-db-backup","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:35bffddc6c4bf60a2b71a1d73646988ffbebb6702975ce2dea02dd24e6f747c1","gaps":[]},
+    {"id":"timestream-influxdb/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:26e8092fb570421c71af6494035e33103eff2eb1ddd352cfd7dde58cfe8c4127","gaps":[]},
+    {"id":"timestream-influxdb/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e07011a1c7e5318304ccae8f7100b360238958bd920b169cfbed5ee99e66b003","gaps":[]},
+    {"id":"timestream-influxdb/update-db-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b59803d15d0225db2f63b59b71315fa042c8781a61a6fddef9a9e2a90019a10a","gaps":[]},
+    {"id":"timestream-influxdb/update-db-instance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f09be54a80569e62df815f0603eb90b73ecf4ef787e9a967d672b0756cdf10ee","gaps":[]}
+  ]
+}

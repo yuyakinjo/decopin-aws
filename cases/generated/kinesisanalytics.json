@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "kinesisanalytics",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"kinesisanalytics/add-application-cloud-watch-logging-option","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:34a508171baa400d17b615da770055d55da8efbeb86a8e7651286b8e5a191611","gaps":[]},
+    {"id":"kinesisanalytics/add-application-input","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f8e3a957debed6f1a1509359b81a2d2620c8a692f352eb301e6be3ecf727d9a1","gaps":[]},
+    {"id":"kinesisanalytics/add-application-input-processing-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:947a638f7e6b3d04c77a12e0af9c8904ec287f26f74b8ea9829e384b477b868f","gaps":[]},
+    {"id":"kinesisanalytics/add-application-output","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b6a0f45cb35b8840fb65e86caf0ac68e82f702d2cb362f3f91cad686b4c574af","gaps":[]},
+    {"id":"kinesisanalytics/add-application-reference-data-source","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a0d7fcf2a6bda8113557719de47594a8e216ffbb3078933b13becbfb6b8c445f","gaps":[]},
+    {"id":"kinesisanalytics/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1d74e83068054b6fa293177246277bf295e2308dc088a67f9452154509ba4f74","gaps":[]},
+    {"id":"kinesisanalytics/delete-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:225e0e74c5e506549b9bf8b74d1a9b40d1147a18b6916d119d9734aabe715477","gaps":[]},
+    {"id":"kinesisanalytics/delete-application-cloud-watch-logging-option","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6ef7f6e1a74c3661e88a9622bd8658f07dcbdac1bd99642c1c7b0e653ec0d1f3","gaps":[]},
+    {"id":"kinesisanalytics/delete-application-input-processing-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fcc0fcf7c0def61b684a954ef5d81cd2772210e40894cb8a3642c3f0d1677e7b","gaps":[]},
+    {"id":"kinesisanalytics/delete-application-output","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2b1aa3457bd56fe1147f6560244c76bde82d9079651153e79518e436de4f5b6a","gaps":[]},
+    {"id":"kinesisanalytics/delete-application-reference-data-source","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bc8069f4140aeac402b44d18af71316ba9e82c152bd49cd9e155281c35c6fddd","gaps":[]},
+    {"id":"kinesisanalytics/describe-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f49d6578ed5df7b3fd848044f09c9bee2a3b9a2fd023bae61b00c60ad5ca816b","gaps":[]},
+    {"id":"kinesisanalytics/discover-input-schema","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:ccfb2d0c387457eec1e43180400ece56f2571a788baadec4ed9b3af844cdb3e5","gaps":[]},
+    {"id":"kinesisanalytics/list-applications","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:308ed84da43829ad0cbddc22443be2ebe0109b74eb5dbe075a0ffbc257458045","gaps":[]},
+    {"id":"kinesisanalytics/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e32a9c44aee82c56df940d165333a6135d5d00389b53152f4f4fecb336b46a08","gaps":[]},
+    {"id":"kinesisanalytics/start-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5fda2a29a93540ec9e705a9853a223803e577b022800423b9c242534a6d63859","gaps":[]},
+    {"id":"kinesisanalytics/stop-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:001aeb9a928cc334812fbbe5f11258de757876cc806dcd51a3b51512b9165e45","gaps":[]},
+    {"id":"kinesisanalytics/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2173864425977a29a9caf249db65e31b794cd458225e8bba4dd492d00c721dfd","gaps":[]},
+    {"id":"kinesisanalytics/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5d1ad24409607557d9d9de87f61be62c2f8a914260a09168067df9f4897007b4","gaps":[]},
+    {"id":"kinesisanalytics/update-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:05708198d98f12f7d8a40744b3dc18ebcd9e97ed56c422190f26878352a95f35","gaps":[]}
+  ]
+}

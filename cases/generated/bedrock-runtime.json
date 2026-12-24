@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "service": "bedrock-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"bedrock-runtime/apply-guardrail","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e5864ab80c4800d659ce809c3a4719a6f2b6979d8cc88d11b4e619075b0ecca9","gaps":[]},
+    {"id":"bedrock-runtime/converse","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","output-9","output-10","output-11","output-12","output-13","output-14","output-15","output-16","output-17","output-18","output-19","output-20","output-21","output-22","output-23","output-24","output-25","output-26","output-27","output-28","output-29","output-30","output-31","output-32","output-33","output-34","output-35","output-36","output-37","output-38","output-39","output-40","output-41","output-42","output-43","output-44","output-45","output-46","output-47","output-48","output-49","output-50","output-51","output-52","output-53","error","missing","type","skeleton"],"digest":"sha256:2d2f2ffeb3d6d7d6e1375b10a09d6748491b4f3177a3994302bfb3638b41c094","gaps":[]},
+    {"id":"bedrock-runtime/count-tokens","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:88aa85c17e64ec3ee8a4fd788130a9906774ec9f6ec455f57454ce6e620a7231","gaps":[]},
+    {"id":"bedrock-runtime/get-async-invoke","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:acc903cc1afb5394d2bb0e7bf0803da4d0e60699afc6051e9125a71bde90f62d","gaps":[]},
+    {"id":"bedrock-runtime/invoke-guardrail-checks","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:200764cf7fd62243f8e15229fe9c57608c0dea8da224e121894ccea21bae94be","gaps":[]},
+    {"id":"bedrock-runtime/invoke-model","cases":["required","full","error","missing"],"digest":"sha256:68511c56bb5953b1d1d45be073be83f515fc291e826e79eb3b06960c3f0db5d7","gaps":[]},
+    {"id":"bedrock-runtime/list-async-invokes","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8ed0b15b7a2420a209dcf4b060d616141c2fd474d1152aeddf3a4e7c8e5653a7","gaps":[]},
+    {"id":"bedrock-runtime/start-async-invoke","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4360a4a4848494448ceab0522c9317ea57e3058348a75b8ca0286605bfecc902","gaps":[]}
+  ]
+}

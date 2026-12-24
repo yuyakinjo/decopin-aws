@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "service": "sdb",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sdb/batch-delete-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b34e211625b525ad503c98a4fa30e102d836fb9f691fee11bb9236595675675d","gaps":[]},
+    {"id":"sdb/batch-put-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:062ba1207b691cbbeafc5c0fe56ab711a8da494b6ff64a06dc0fc22db2abc599","gaps":[]},
+    {"id":"sdb/create-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d45f1ae32402756510bb3f926f9ab5e23747f521394bac2d4e75883f49d74972","gaps":[]},
+    {"id":"sdb/delete-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:947fe36d112c6a1b24f85d5138cc07addca6d0d8097e0a17e4aa7ff3578a4690","gaps":[]},
+    {"id":"sdb/delete-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5634f6a0b389c40b858301089190a6a63d098137549a86ad7f6ffc5e358677b4","gaps":[]},
+    {"id":"sdb/domain-metadata","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4966695d26a760bbb8124b3364c05bb63f28db44b7c29f50ec6ed33b3c33a194","gaps":[]},
+    {"id":"sdb/get-attributes","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:19296464e28120ace9c73b3dcc434f391d32317ffd01ed954f6a282ea940669c","gaps":[]},
+    {"id":"sdb/list-domains","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:bebefc89e71de6f7e7cbb9180523731ce138304697733dbba2be94ec7d5d280d","gaps":[]},
+    {"id":"sdb/put-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8d92af680d1fd0fb1330776f44f6ce1de4524943338670b91ea45bafdefee61b","gaps":[]},
+    {"id":"sdb/select","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:d09bb22a5b19cdc7de143bd13cd29a68ccbc6e10ad5217a64eccb55391fad82c","gaps":[]}
+  ]
+}

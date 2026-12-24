@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudcontrol",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudcontrol/cancel-resource-request","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fc9139224f5f4fc430abcc3fd341dfa53dc979679b0fbae095b444647a11cc47","gaps":[]},
+    {"id":"cloudcontrol/create-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:24024783178fa6fe538f50431830b72334627a819f476eb70d503983aedb5a78","gaps":[]},
+    {"id":"cloudcontrol/delete-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bab30bdb3a3c9b6e494849a65cbaa25faa5320c20c3914b3eae995e2ba50152f","gaps":[]},
+    {"id":"cloudcontrol/get-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:71d001537008f75d82524acb137162d02e36c16da9bdba4382e7ea95cea49a3b","gaps":[]},
+    {"id":"cloudcontrol/get-resource-request-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9b4cab7d020b7116611bffc8dce796bb8cdffac8ae888172d89bde591fe33f91","gaps":[]},
+    {"id":"cloudcontrol/list-resource-requests","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2c95aefc7b8960ac8d5741dc0c5308cdaa050b0c9a6033a071dd717ec4187eb2","gaps":[]},
+    {"id":"cloudcontrol/list-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7d992d9a0cb5eca434bc4e5b573475a771390fa2ca0dcb22e1404c59cee74077","gaps":[]},
+    {"id":"cloudcontrol/update-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8960260dd7f0160d5d088f32809cb09da08a3b6b15453840c480d1c0dbbc4e5c","gaps":[]},
+    {"id":"cloudcontrol/wait/resource-request-success","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:5c94703ac74792c08ecdf2dc5dfd3ee97f068dfd207783204827066d9ac0d34b","gaps":[]}
+  ]
+}

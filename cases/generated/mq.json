@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "mq",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mq/create-broker","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5553b36bac34097ce0e4b658366aa7367532e01302bcaef60bc974857016fc28","gaps":[]},
+    {"id":"mq/create-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:df942ed18bdb4684409b883ff5c94de91b7bf7c5695aed288f429811ab383a99","gaps":[]},
+    {"id":"mq/create-tags","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6b03f51c8e9172751ebf1f51e4ee7e176f3e19c590eef7fee37b2b6472509545","gaps":[]},
+    {"id":"mq/create-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b403bc69b75bd415e5f07341c93ca0f9c53b5eaa71b0a3778741fbc101bef774","gaps":[]},
+    {"id":"mq/delete-broker","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:953cbaefbf7ccdd324c1c1198be2117f50208f35315aa92f7a7afd384355d356","gaps":[]},
+    {"id":"mq/delete-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d11270f9d20898fe01d74675506522992647c493b12d07711f024383b140e548","gaps":[]},
+    {"id":"mq/delete-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c0e383e3ef6d2aa8ff49b47cabbb1fa70f5ea304e2f7c86e05dd8ef59f88c5c6","gaps":[]},
+    {"id":"mq/delete-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f30d6428c638c92115e21510c23a3aa0452a459d750c690df1e00e2d1270c176","gaps":[]},
+    {"id":"mq/describe-broker","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0e7e8dde1f37bd834e200d999b8f0e8a0de78eda11eb53dc7b67ed29b7606a6b","gaps":[]},
+    {"id":"mq/describe-broker-engine-types","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:93842b72ac9d29f8666093027b4c1c381e84a3a913508f96cbd756a86c7f2b35","gaps":[]},
+    {"id":"mq/describe-broker-instance-options","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:91c14a9604f24740990d8d10b9baefb52cdc3a7ffc8af05dfe37fdfefb4e50d4","gaps":[]},
+    {"id":"mq/describe-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:349d8182bbe9e184b7f7781dd4be4e038fe7a469342fb3ca250085bf1caf6db0","gaps":[]},
+    {"id":"mq/describe-configuration-revision","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2c24c80b2f9687226df4480835a0bd3e68cb7d9b32876d361eb9ee98aed8c2ad","gaps":[]},
+    {"id":"mq/describe-shared-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e6c1eff6bf101eef01f8a8d03b29237dec437592e99f7752cfd531687f8f67c1","gaps":[]},
+    {"id":"mq/describe-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:83c0294eb6535646dfed04bc3a174f7e793fb4b93ee3b90b9bca0e2ad45ab78b","gaps":[]},
+    {"id":"mq/list-brokers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:477a58fe0864dbb2b5a9c858b1502b72bbdb5b25a0aced55b8b9736befc30137","gaps":[]},
+    {"id":"mq/list-configuration-revisions","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ba0e6691009cea779b1f5233bb1c036635a915a71ef356a64d73aeae7038fb06","gaps":[]},
+    {"id":"mq/list-configurations","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:c13bc7786a475533a5881d96a81a4347374cba3ece701f983c25ced2bbeb3f03","gaps":[]},
+    {"id":"mq/list-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:edc2d40c5f470f13564d91be1912d89725fa53da9bcf94599d54b4775bf4d3a9","gaps":[]},
+    {"id":"mq/list-users","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e24583fe479a92518c554c8c498bfe16e199ff537689f625178834b0230babc9","gaps":[]},
+    {"id":"mq/promote","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8f58f5766cdf7df3ff88b2527f5f9f0c1c65b64e992d32674af56ee55c5a125e","gaps":[]},
+    {"id":"mq/reboot-broker","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:08eba55357fd1cab6670fb0a0015531f4c5ac3160731a4a80a0fc2df22faf4eb","gaps":[]},
+    {"id":"mq/update-broker","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3b98ac6a273b7afad6fbf678e41aaf0c80a3f9094767782114c5d39d13fbae1f","gaps":[]},
+    {"id":"mq/update-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:81bdfe16f80dc6dd6df3a70c05178a180cbd71ed856af37fa784a39ee319215f","gaps":[]},
+    {"id":"mq/update-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5d759e67302d1ac0d2442cc78268e793e80cf36f0786a228d3f94a7375d0e22d","gaps":[]}
+  ]
+}

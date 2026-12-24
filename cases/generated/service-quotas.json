@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "service-quotas",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"service-quotas/associate-service-quota-template","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:2cd888eecdfeaa2a9951a5a0146780601a8e2d2c994b2146c4e3c15eca5f1822","gaps":[]},
+    {"id":"service-quotas/create-support-case","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13b44f3ad66058bdae5063185e7e98025f6f309b1e705e7520e9274c98925069","gaps":[]},
+    {"id":"service-quotas/delete-service-quota-increase-request-from-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4f3e00724cb126a0a0a32bdfc0259b64a2e413872fd906945e23fc8526db43f2","gaps":[]},
+    {"id":"service-quotas/disassociate-service-quota-template","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:5382bd0b6f3dd8112109fd4bc165dc6dc93b308f813932ccf3893b5886821961","gaps":[]},
+    {"id":"service-quotas/get-association-for-service-quota-template","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ec449ca70b4ea242038e928f2c836d0785104f704e6aa1cae23ffbe280a6566f","gaps":[]},
+    {"id":"service-quotas/get-auto-management-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:6f967ba7b50316f744585cd04763166d3bfb390ce86844744323a124a5ff7b8b","gaps":[]},
+    {"id":"service-quotas/get-aws-default-service-quota","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f5d30bddb8744578b28e540fdb7803937306127767aedb195617703654686696","gaps":[]},
+    {"id":"service-quotas/get-quota-utilization-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:db60a70849a67ea3d9d77599039d7401c49ff889fafe770199ade3f1fb32874b","gaps":[]},
+    {"id":"service-quotas/get-requested-service-quota-change","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f6c08e6f7046b2497186ee50d86fe40d0a583899d89b042b808b364945ae560c","gaps":[]},
+    {"id":"service-quotas/get-service-quota","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:94c9683a5e1ace8c71dd93b56247273dde137e99d329b1092907743ab454d23a","gaps":[]},
+    {"id":"service-quotas/get-service-quota-increase-request-from-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:daed58195c81596cf2cb6dae6edcce3d3206b39ebb3116e42d3001f08da6c5d1","gaps":[]},
+    {"id":"service-quotas/list-aws-default-service-quotas","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:667d870b0ea4cf7e012d211b34325aec57cc4e7f7f5754abc66c2bc8299de962","gaps":[]},
+    {"id":"service-quotas/list-requested-service-quota-change-history","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0ebfc1de6243ac4214d84c2a8913e2fa50c761b22b481c797b54d56581220d78","gaps":[]},
+    {"id":"service-quotas/list-requested-service-quota-change-history-by-quota","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:952a56d95fecd88b95bca88d4004c9ab68fdd9fc1829974ee4533f558187fd87","gaps":[]},
+    {"id":"service-quotas/list-service-quota-increase-requests-in-template","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:5e71cc866957f57fcdfe7300a37e81efda58a03a64cf4fbbc9f9d29c898db082","gaps":[]},
+    {"id":"service-quotas/list-service-quotas","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c5c6725b53c5315e0a01f9a270e1f79e763382fe9b2844b5613820e627634aa5","gaps":[]},
+    {"id":"service-quotas/list-services","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ec5a7f9e0fe3fcc452f73024856f27af7fc6fcf3391a5ae988bf995cf5360de8","gaps":[]},
+    {"id":"service-quotas/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d7998c11a16f868c5abdbe09d3e38582daa3bf9e35ecd3dde02299a30e9d6ff3","gaps":[]},
+    {"id":"service-quotas/put-service-quota-increase-request-into-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d8717bf9a36a490f4a5ffbb1eff330d0336c7120d2b38793ed076c8192967a6c","gaps":[]},
+    {"id":"service-quotas/request-service-quota-increase","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dd06b12f7d921fdedaf2c0af6d9b0d2a452fdbedbf2b2e708dcd6783710c0400","gaps":[]},
+    {"id":"service-quotas/start-auto-management","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bc66830668cc8d22d338eb243364def34e9b0e4c400ce6d15bd54c19697ac7c4","gaps":[]},
+    {"id":"service-quotas/start-quota-utilization-report","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:e3abcd6573e3291ff238158199119a875d686694a379b1fb83f48ef1c1d3fd6f","gaps":[]},
+    {"id":"service-quotas/stop-auto-management","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:704178e673397687542dccc91765abfa07f5cbea1823ba1e4e61948f63ce12c3","gaps":[]},
+    {"id":"service-quotas/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5fca77ca6732c6bf6d0711ebd999caaba6d45c61efa2d1b43f60b8714d14d279","gaps":[]},
+    {"id":"service-quotas/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1e6346de4cd29874971be437fd6f77f2f82aee6ce105a497d68cd24fb2a74bb7","gaps":[]},
+    {"id":"service-quotas/update-auto-management","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:e06e53f77f801526c1a24ed8652e6f88f8310ba1461880bdb89b6afc358f55d9","gaps":[]}
+  ]
+}

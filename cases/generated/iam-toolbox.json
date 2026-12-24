@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "iam-toolbox",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"iam-toolbox/get-request-authorization-details","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:99791d36803da073c520bc4100eb415258adc7e8f60cd0719ea36340114a53c9","gaps":[]},
+    {"id":"iam-toolbox/get-request-authorization-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a9f91a8893f24329cbf4a1298e7bbd2489e866ebe14994b418f8f743241ded8f","gaps":[]},
+    {"id":"iam-toolbox/test-request-authorization-policies","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c3e87614a416e18f26f1b202339634107600742c1b9115a803a990bf047814ad","gaps":[]}
+  ]
+}

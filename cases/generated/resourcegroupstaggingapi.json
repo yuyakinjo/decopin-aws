@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "resourcegroupstaggingapi",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"resourcegroupstaggingapi/describe-report-creation","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:a1c6115ac135ce1cf5f20d512c2bacfec5432793c74dd4934c41ced573d7b5f3","gaps":[]},
+    {"id":"resourcegroupstaggingapi/get-compliance-summary","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:79a06f1c6c18a39e7900fd51b617b3858b4724c3a24ef2ebbdb45f345156e986","gaps":[]},
+    {"id":"resourcegroupstaggingapi/get-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:86d7942c5660b5a2754de6274a0b3bb76cdf47b751a6689f61093752c0023a63","gaps":[]},
+    {"id":"resourcegroupstaggingapi/get-tag-keys","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:9461154fc4f739ccdd40b0dc47f507da7d5991766aa09f34e405cfbfd66b481a","gaps":[]},
+    {"id":"resourcegroupstaggingapi/get-tag-values","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:edc1d0c07a1b2c595e66dd2cf178b80fcc29b557a1b813d49711e51a3d08ae98","gaps":[]},
+    {"id":"resourcegroupstaggingapi/list-required-tags","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:26982eb517e460b69bb2652cea23646519ff4bb76eb704cdf2c5d07958ecaf37","gaps":[]},
+    {"id":"resourcegroupstaggingapi/start-report-creation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5b9000bc6cac50c119be699a50faa5246b46286aad9ada2e111c202c80c9255c","gaps":[]},
+    {"id":"resourcegroupstaggingapi/tag-resources","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e0b6ceba571ac64b14e8fe675eed34c44ff5c7225e2de790b6c6011cdefa5beb","gaps":[]},
+    {"id":"resourcegroupstaggingapi/untag-resources","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5fd6db3202baaa85188b616e5ef0342bbda45500a941c7e071224d51d0b73c9f","gaps":[]}
+  ]
+}

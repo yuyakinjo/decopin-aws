@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "payment-cryptography-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"payment-cryptography-data/decrypt-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:17c75a86321a2238cda7b128ac1dd3d2849043cb76f8aef1ae7ecbd0e673a908","gaps":[]},
+    {"id":"payment-cryptography-data/encrypt-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b833664bec6af2f05d922baec06125dbde716aa251f566db384af0d19a05eef1","gaps":[]},
+    {"id":"payment-cryptography-data/generate-as2805-kek-validation","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f174c378c2d5496408c4096511b036e61c0a866b8ab3481ea81207bcfbcc7178","gaps":[]},
+    {"id":"payment-cryptography-data/generate-auth-request-cryptogram","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3ec5343cc3ddfd3f39791187d658aaa367740e7043c479562ffec4e335e96bd8","gaps":[]},
+    {"id":"payment-cryptography-data/generate-card-validation-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2e457468c0cc42451facdcac33c9614eb708452c6ca3a7f59985a2f2bc85c6a4","gaps":[]},
+    {"id":"payment-cryptography-data/generate-mac","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a1d766c559ea0fd6d1f92f7aceda51e1877f404bdfdfc15c28365f4ce14e3931","gaps":[]},
+    {"id":"payment-cryptography-data/generate-mac-emv-pin-change","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b98fdf8b62f0339fb526bc364d610397207cd4ec27306e52257157ea3606da51","gaps":[]},
+    {"id":"payment-cryptography-data/generate-pin-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:109f345857f64436e063d32a7aa60a4de1fe24c7786cf6eb33c6113daecc3c76","gaps":[]},
+    {"id":"payment-cryptography-data/re-encrypt-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:07cd714085614a0b6ca3489462913dd180ec59cf0d59622691fea53cce51a274","gaps":[]},
+    {"id":"payment-cryptography-data/translate-key-material","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b94b35f64947f8c3f1862cdee5d8d272692f056e46c327f950e68908fffe0ab7","gaps":[]},
+    {"id":"payment-cryptography-data/translate-pin-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:78c3efbe02a8f1cf94b210cbf82c86fc6d7c88f6e8f64e32ec51e126d858121e","gaps":[]},
+    {"id":"payment-cryptography-data/verify-auth-request-cryptogram","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d43108fd85f9c19e732b2625af085f7334e53bdb1da6d8af5e45775ba78860e9","gaps":[]},
+    {"id":"payment-cryptography-data/verify-card-validation-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:30daff0adf52f517a66e1d960012af871e2bf1380aaeb80486fd25da6b145f67","gaps":[]},
+    {"id":"payment-cryptography-data/verify-mac","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:417d5e37d214a9a04c7c3d96ba67c11634abc35505e7746876ae443472ce0793","gaps":[]},
+    {"id":"payment-cryptography-data/verify-pin-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:57ccf28b8c1bc3b45ac99f6838eb137243d38bd8b2a92486c139662e6ea44bc9","gaps":[]}
+  ]
+}

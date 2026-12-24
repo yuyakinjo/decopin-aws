@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "service": "connectparticipant",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"connectparticipant/cancel-participant-authentication","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:84ea3d8c3989cf6519eb122ed864ce266d538fdb1e99d9e08bf37b6fbe0c6a6c","gaps":[]},
+    {"id":"connectparticipant/complete-attachment-upload","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0194077a87f9dde6a8342b98ecdae3685bbe4175a1df4a1d93c863ec5fa24c4d","gaps":[]},
+    {"id":"connectparticipant/create-participant-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e680c2859b43786d381d112d64613b1ae8cb5a3d01a65cffd7d284cabdbebf25","gaps":[]},
+    {"id":"connectparticipant/describe-view","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:735bc336ad4be93aa3566122a010ae2a6f2e1c01ed6a95c848dd7658b2d210df","gaps":[]},
+    {"id":"connectparticipant/disconnect-participant","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a7b928e92745259f639830392ad30215f88057989266b5daf738869709c4dbb4","gaps":[]},
+    {"id":"connectparticipant/get-attachment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a517153c3dee8a19cec1eb1a7378af3e25c01779627a73f480b0cfe891cf25c0","gaps":[]},
+    {"id":"connectparticipant/get-authentication-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:370023754dbf8e23764d0511daa234ec499aca3dfdec2e8bfa08e3219e50a4dc","gaps":[]},
+    {"id":"connectparticipant/get-transcript","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:81a7bdc2592451808da8b5ea8af1b0cb43bf8bcf6cb4fa5d40bb9445b791ef64","gaps":[]},
+    {"id":"connectparticipant/send-event","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:acd3edf06a8f7a0b9bba12bdb595540d1f6b7098105781b67c4ecf65d4eaf2ea","gaps":[]},
+    {"id":"connectparticipant/send-message","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5d79f098415a4bca615597ef70246adb6418fedcdd9f51b4332174d541c886bd","gaps":[]},
+    {"id":"connectparticipant/start-attachment-upload","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e8da8b0b9c47f2103b865b43bb5bbc03b78332f122248c0b34fc8a6af55f34b2","gaps":[]}
+  ]
+}

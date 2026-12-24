@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "synthetics",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"synthetics/associate-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9795e1b4373efb64b05fe0055ea997ab39335012d4dbe07a03f630e77d24560f","gaps":[]},
+    {"id":"synthetics/create-canary","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1f5d9a4242e31f7295d67e18f145c9db96388ed0adac0f41fe2e244c966b0e70","gaps":[]},
+    {"id":"synthetics/create-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ab2fdda3370b2548454504897f487d099b211d6ff7b946029007470144ec60e8","gaps":[]},
+    {"id":"synthetics/delete-canary","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5f1f026b94fcef27a41376f33b247a98818e79acc15f6df3b8264886b703100c","gaps":[]},
+    {"id":"synthetics/delete-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:966cf41832815ac11850a85941dff1284dd199b85ff6ad35111016c1abbd4802","gaps":[]},
+    {"id":"synthetics/describe-canaries","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:372c9f5328c631f19762e6756e02be8909f184d931032fea926f701c4246a74c","gaps":[]},
+    {"id":"synthetics/describe-canaries-last-run","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:dd05a3624798774179aab9a7a8fe01d5cd83d2485208fa00f43fb72286ef1ba6","gaps":[]},
+    {"id":"synthetics/describe-runtime-versions","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:3e1d5e4be1ca95876e57946e8332f61e77d6ae2162fd51c6c79a095271a7e95f","gaps":[]},
+    {"id":"synthetics/disassociate-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:818c95bfb718b4a8e397135e6e877113d1aa02c1d43fe461897aa1d6179c56af","gaps":[]},
+    {"id":"synthetics/get-canary","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4efbe1e050f50e0340e43898d9714a01832b4814a8d55afafe8c28402100ca19","gaps":[]},
+    {"id":"synthetics/get-canary-runs","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f9f6b9701f623ae58f6edf0392a740eba13b650c303d6995ea0183e46ddb220e","gaps":[]},
+    {"id":"synthetics/get-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bba301cb6e16bf95b570778b85aec72fff39c733715ee6e895e45b841be2757d","gaps":[]},
+    {"id":"synthetics/list-associated-groups","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:268f15d8e4888f2b0140a259e0d521fe840d29aef5024af4e078e516780fddc0","gaps":[]},
+    {"id":"synthetics/list-group-resources","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1dae3582aad1aacbbf86513cd714c527d6a54a6379871d1826c348ffd87332b0","gaps":[]},
+    {"id":"synthetics/list-groups","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:e19dee7af1ce262a1a01ba94ef09da7cea178a447f4dbaf05b79696cfec1b703","gaps":[]},
+    {"id":"synthetics/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1bb901fc637c77102b678156dce06e3d01807a314672661bbc2df975010f3227","gaps":[]},
+    {"id":"synthetics/start-canary","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:01ded16e93ee222ddadac9780f09f674913785755120786ba35c5aae70cc2a6c","gaps":[]},
+    {"id":"synthetics/start-canary-dry-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2413f87a7e63a778c3cfa42d1d6e8e194db54f5386f33955267893396cbe968e","gaps":[]},
+    {"id":"synthetics/stop-canary","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1c366f8363d5f1c6b4cffd088083d9eac7cd22192eccb53f594724ae650336ae","gaps":[]},
+    {"id":"synthetics/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e0a008f3a27ac9afb19bdd24416a9ff4d1f2cce49adac7c55f0e75a4809eed72","gaps":[]},
+    {"id":"synthetics/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:96001acba54f445343f9a0b01999f170b23f4b5e037ee0a7cc7ddde646b7d327","gaps":[]},
+    {"id":"synthetics/update-canary","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:45e3fed36b28e005ae149ffac50875e28ffc22e3b7cc08dee72706f501bf3414","gaps":[]}
+  ]
+}

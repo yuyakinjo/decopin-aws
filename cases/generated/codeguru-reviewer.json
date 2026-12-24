@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "codeguru-reviewer",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"codeguru-reviewer/associate-repository","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a9d501b278340a48238d8cecd8dd85dfaf02fe673aabfcb03fd785b9b8e13ae","gaps":[]},
+    {"id":"codeguru-reviewer/create-code-review","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0267fbdf5378707d89f690f52be6d8b1ac6daf45e87ae1689303febbff0b3aab","gaps":[]},
+    {"id":"codeguru-reviewer/describe-code-review","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e8919eb38e07c7d456ea0080b9496a5447647f78527177bf21f3049f068ff005","gaps":[]},
+    {"id":"codeguru-reviewer/describe-recommendation-feedback","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3a297b187d0e28563338c0fac7bc56087f8d177be33f6beeceb3412468a7fab0","gaps":[]},
+    {"id":"codeguru-reviewer/describe-repository-association","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:59d92a8641f1e20377e5e7c782038bebc3469eb666a324b6481ff82aa62f2ac0","gaps":[]},
+    {"id":"codeguru-reviewer/disassociate-repository","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:16ead3c21c33e607c658d4e4b09f5d40d0dcae089068ad3de1e8caad2d548b83","gaps":[]},
+    {"id":"codeguru-reviewer/list-code-reviews","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6381225612333db0d65c3a0ef1bff376f8b9f34fa8018410f390849a7becb8ea","gaps":[]},
+    {"id":"codeguru-reviewer/list-recommendation-feedback","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f9da7908d648a4119202f5c9db8fbdcd14b2e07abf3c54156173356f5b301dcb","gaps":[]},
+    {"id":"codeguru-reviewer/list-recommendations","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b689d1293ca7d97e6c2f926fdee1de10e5e9c7fefb631b9fc1ecf47da2d4f731","gaps":[]},
+    {"id":"codeguru-reviewer/list-repository-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d2d4bf22c968b492c50c7284f801491655e32161a33fc5dedfd3002a0039775a","gaps":[]},
+    {"id":"codeguru-reviewer/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e36a71dad46b3774369d75bb9458fff15b89dabe4c5dee5cd5b95d3f095bade5","gaps":[]},
+    {"id":"codeguru-reviewer/put-recommendation-feedback","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8a95d18f8dd24468fcb0b6a42a63910bc575989d966ddf3fe4ca2f19794e6d9b","gaps":[]},
+    {"id":"codeguru-reviewer/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c5426a658b5f43ec64c4a7488ab817755d65aaee9aa260e64df26b2d48a2f9fc","gaps":[]},
+    {"id":"codeguru-reviewer/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:59abedb79e6447feb206be5380fd214c87df01bce706ef9819e4cf2e75581a83","gaps":[]},
+    {"id":"codeguru-reviewer/wait/code-review-completed","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:1fbf784338aecb132c0fa7c7d603932de78ed9858b45fe3867a8a90ae8eeb801","gaps":[]},
+    {"id":"codeguru-reviewer/wait/repository-association-succeeded","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:314d949a2a22e0315bd3a621c894c3c57f251c2068ff9e80883d6393ace78995","gaps":[]}
+  ]
+}

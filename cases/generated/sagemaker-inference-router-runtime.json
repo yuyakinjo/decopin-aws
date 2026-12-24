@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-inference-router-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemaker-inference-router-runtime/invoke-inference-router","cases":["required","full","error","missing"],"digest":"sha256:d37ad9b6eade281ba126d61dce2a72afd5efbe640b972165dc2428bd951a1f85","gaps":[]},
+    {"id":"sagemaker-inference-router-runtime/invoke-inference-router-async","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ba97d4ab2178e62f9aa7ad30b65e8e4c1e8c607a4d6d689227d088182953ca6f","gaps":[]}
+  ]
+}

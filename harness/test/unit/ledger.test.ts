@@ -22,7 +22,7 @@ const command = (id: string, more: Partial<Extracted['commands'][number]> = {}):
   ({ id, kind: 'model', readonly: false, paginated: false, sources: [], arguments: [arg('name')],
     model: h('1'), code: h('2'), docs: h('3'), ...more });
 const raw = (...commands: Extracted['commands']): Extracted =>
-  ({ shared: h('9'), sharedFiles: [], commands, nodes: [], files: {} });
+  ({ shared: h('9'), sharedFiles: [], commands, nodes: [], files: {}, forms: {} });
 const up = (tag: string) => ({ tag, commit: 'a'.repeat(40) });
 
 describe('台帳の差分', () => {

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplace-entitlement",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplace-entitlement/get-entitlements","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:02d58cf5b7212eb21b3c9ba63cebb8a3f1cb7bb7177aa4e2d75bd730219e67c0","gaps":[]}
+  ]
+}

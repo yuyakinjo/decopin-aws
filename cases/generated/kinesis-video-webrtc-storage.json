@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "kinesis-video-webrtc-storage",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"kinesis-video-webrtc-storage/join-storage-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f32f09c0448761d23676397a888ba2a18743d94f11ab9238cc71a4e460f84eef","gaps":[]},
+    {"id":"kinesis-video-webrtc-storage/join-storage-session-as-viewer","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:286963f8d2d7ce47be8c9600c8b35a1f8c47e8323c9a35c67b01bb67c5eeaec5","gaps":[]}
+  ]
+}

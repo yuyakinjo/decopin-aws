@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "mediastore-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mediastore-data/delete-object","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:76db722187cd7e23c2b45797657dd30a5531c3f6ed163d1dd3215ae7604b766d","gaps":[]},
+    {"id":"mediastore-data/describe-object","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:39ef410aacd34c19653533aa5709c003c60a61d615fabc1bd96abef9d68023fc","gaps":[]},
+    {"id":"mediastore-data/get-object","cases":["required","full","error","missing"],"digest":"sha256:ae662f9972061e404bdd42f06ee6893fc127717408dd9b6b00893c4ef56a56dc","gaps":[]},
+    {"id":"mediastore-data/list-items","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f9056280be850a0ac855dda7475c6bd1f70e5d54b081ebf15963904808a544a8","gaps":[]},
+    {"id":"mediastore-data/put-object","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6342dbd83bdd5c1b881760b66c89b22da8f7d53ae9630cb2dae8808d0dcf5afc","gaps":[]}
+  ]
+}

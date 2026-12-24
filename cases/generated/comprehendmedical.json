@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "comprehendmedical",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"comprehendmedical/describe-entities-detection-v2-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9b2c014550836af36ccc8df7268a8b28eaabb8aebde0618608dede7dc881c011","gaps":[]},
+    {"id":"comprehendmedical/describe-icd10-cm-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6e937a59b0c3c24d8567b06a3de8807a5cad6b33947767c39264710129b8b72c","gaps":[]},
+    {"id":"comprehendmedical/describe-phi-detection-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2823302333f5691c504593cb2ea9c20fbfe2b1a4bcc80b8004aceb9a4ab610d5","gaps":[]},
+    {"id":"comprehendmedical/describe-rx-norm-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e95eef6de74d7af86f859545d9c03f92f31d5572366db0983630378af7f9695a","gaps":[]},
+    {"id":"comprehendmedical/describe-snomedct-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:25566bc53a90c42d54a582aeb88fa631f089f1e76aa7f1b34be2d40b3f396f99","gaps":[]},
+    {"id":"comprehendmedical/detect-entities","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:100e69a4667eb07770f5fe5717a2b9a486145a937d137bfc4ceb07601a6fc97b","gaps":[]},
+    {"id":"comprehendmedical/detect-entities-v2","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1131f6f3e317f3b56d59da4166db06f1cc65255a97e590a99f799ce624ac0e10","gaps":[]},
+    {"id":"comprehendmedical/detect-phi","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:637d592ca6733027f6f87921c37d1d252c14b794c8af24688a405dd124e0ea26","gaps":[]},
+    {"id":"comprehendmedical/infer-icd10-cm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1eb80faae1a96698b956274691593c255a29d6c2c5d0f3043f10888d4bc95e62","gaps":[]},
+    {"id":"comprehendmedical/infer-rx-norm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:89a860cd4fbdfb4f733b84aaa08704a055bee5b724fc50a0c3d0b8e39550beac","gaps":[]},
+    {"id":"comprehendmedical/infer-snomedct","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b1ecda24268fced59c94417912706b417c4a5b233b0c7bbce144192f2601fbba","gaps":[]},
+    {"id":"comprehendmedical/list-entities-detection-v2-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:9414cc03bc66d0af0254dd420574a77c625bb4d80b5fca88e09583e7a846b1bf","gaps":[]},
+    {"id":"comprehendmedical/list-icd10-cm-inference-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:914ce1d91286c6128db60eab7be986b709cb949773a03dc2ea65fda0dfd9339a","gaps":[]},
+    {"id":"comprehendmedical/list-phi-detection-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:0b5e07f0befafbab580b96ebc3971ff96c7febcee1c0da5df88d78154bcb73c0","gaps":[]},
+    {"id":"comprehendmedical/list-rx-norm-inference-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:212dc46ae875d6d681de3e06b48aad698eafa6d1ef32fe25465aa5998f240390","gaps":[]},
+    {"id":"comprehendmedical/list-snomedct-inference-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:b62f5610425d0befd972417b3cb4622135f1951279b756e535b551060e374c18","gaps":[]},
+    {"id":"comprehendmedical/start-entities-detection-v2-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:efcc788624e9e16b7fcd71ed6930ccd9392c56a05afe5f4de039a9bd85fc42d9","gaps":[]},
+    {"id":"comprehendmedical/start-icd10-cm-inference-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cdb1a804e82a5091ee3cd0ec584f995094f5ac99c918f147d7c2ac019e96480a","gaps":[]},
+    {"id":"comprehendmedical/start-phi-detection-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d292f0e995db1f135fec2ecfdb9060d4ae56796a2dbeabd46c2b0c1bf312f8e7","gaps":[]},
+    {"id":"comprehendmedical/start-rx-norm-inference-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:86ad18229d997b9ecf89f0e6718221ed11146e12a390b3249ac7c9a9507be731","gaps":[]},
+    {"id":"comprehendmedical/start-snomedct-inference-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:337ce47db84e9b95c8adb18a4e7a721d6ee18d6d841a0d587b8ad780084148e9","gaps":[]},
+    {"id":"comprehendmedical/stop-entities-detection-v2-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d509bcc1a6d6b487f8bc4902fedede188f95a1f851b9a7c2f1b73981d5d1b5e1","gaps":[]},
+    {"id":"comprehendmedical/stop-icd10-cm-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:43ee2f6fb4175b8ee12ddb2e493a48eafc84b48ea08eb1cef08fbe93a5377609","gaps":[]},
+    {"id":"comprehendmedical/stop-phi-detection-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9c979c3ec67b7684461c4002fe692ba24c6521656d2dea46663da46e946d2d5a","gaps":[]},
+    {"id":"comprehendmedical/stop-rx-norm-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0c2ffa22b1a02f4bfc5190eaada6cbc02723dcf3cac4af4f39002b4754c0b40e","gaps":[]},
+    {"id":"comprehendmedical/stop-snomedct-inference-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5fa9b8eb953439d422aff807f0d74880aa8597fb7b94149d3f2a08daa3f4e271","gaps":[]}
+  ]
+}

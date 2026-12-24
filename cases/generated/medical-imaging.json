@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "service": "medical-imaging",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"medical-imaging/copy-image-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1ec130050ef52ca7153775aaefa55b77318e346f6c2bd8cb6a4aeffcb42192d5","gaps":[]},
+    {"id":"medical-imaging/create-datastore","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:52f795241f009c33e9abbfc2916dbdd90458f7da4816d09a28ab7c1b937a7198","gaps":[]},
+    {"id":"medical-imaging/delete-datastore","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c0b43681f4658e95b6083abb7b86888fe2af0666ab3952430c8d7ca022c10aad","gaps":[]},
+    {"id":"medical-imaging/delete-image-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b2011540c7e3c069c11c2eb41d72bb3009304acb39a7c2a491647b29dd2f3774","gaps":[]},
+    {"id":"medical-imaging/get-datastore","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:38422f3b6153cf88cba56fa449becc3b8f43de5590c6a2138d19ca5a0c9bf54f","gaps":[]},
+    {"id":"medical-imaging/get-dicom-import-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:af81a3762e45a04fa1177251870c8a3712a2620cc23536690cc8f32e3600c4f5","gaps":[]},
+    {"id":"medical-imaging/get-image-frame","cases":["required","full","error","missing","type"],"digest":"sha256:3de04bfc584ae1ec6af111ee747425743a860f7d367fbb78a799d7be24a616ec","gaps":[]},
+    {"id":"medical-imaging/get-image-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:62e7005ac7560f4b520de6b3d0c3631771cfa43bf5468af17416c179e3a6c599","gaps":[]},
+    {"id":"medical-imaging/get-image-set-metadata","cases":["required","full","error","missing"],"digest":"sha256:b686660d65c95f9ddf5e7eae14583bd652f2cc34b5189f016cb75b0574501ae8","gaps":[]},
+    {"id":"medical-imaging/list-datastores","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8b16df0b44416aa5bf0f4214d5e22243787a529fe61144531a5286b7e28e533f","gaps":[]},
+    {"id":"medical-imaging/list-dicom-import-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:717e1f7affa3ca93d9970e1586413b33d6f6f3ffbd49612e4230f9da04a26063","gaps":[]},
+    {"id":"medical-imaging/list-image-set-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e94841904caf2fafd5ad1537f09c792ad45f1eebd1d243abe3f68d264249849e","gaps":[]},
+    {"id":"medical-imaging/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4a25644f6c543785c625120e0b67e8bf3141184c19ff6edcd7945949d9df008d","gaps":[]},
+    {"id":"medical-imaging/search-image-sets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:503eb5df29ca0050aa2a8c299b63c6df072a5cd8301714060b60a6f091e4a78f","gaps":[]},
+    {"id":"medical-imaging/start-dicom-import-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:de1d4475f19202b0c8b3b803ac5fe190f2d7837ae8e4d59b66219c034d689140","gaps":[]},
+    {"id":"medical-imaging/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6b37ecda12e24c56f6c38efeacb6a5c72e68528a60667acfa42e522261256bf9","gaps":[]},
+    {"id":"medical-imaging/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d35f14cfdec93d4e20e31ad7df323cebfe2d2dd640029d23d217be5cc54cd20","gaps":[]},
+    {"id":"medical-imaging/update-image-set-metadata","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b777eff5e6f1967c2786e9fc8eb8f318fa9b432cc3189b36499a47baf20292fb","gaps":[]}
+  ]
+}

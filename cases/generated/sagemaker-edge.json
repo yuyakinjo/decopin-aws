@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-edge",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemaker-edge/get-deployments","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aa0097438d715ab1feb204bb22941c21d9000bcc00f1b79260ef348d5ae715f4","gaps":[]},
+    {"id":"sagemaker-edge/get-device-registration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:923db23140534757de4aecf2f225dabc3ca794969d14587ccea46a64a3061d13","gaps":[]},
+    {"id":"sagemaker-edge/send-heartbeat","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:df476a830eede83ff25b77f8caa5ec2893d41f4f1d86f63587196ae5a95f3e1b","gaps":[]}
+  ]
+}

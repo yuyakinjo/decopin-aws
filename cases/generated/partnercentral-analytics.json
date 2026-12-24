@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "service": "partnercentral-analytics",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"partnercentral-analytics/create-data-subscription","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8a193dee7e8483e0461edca4e069f6ae6778e12e1ce26a14798a9615dfe55e57","gaps":[]},
+    {"id":"partnercentral-analytics/delete-data-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:af74a5eed2f25b333a6fcac5ea47b24f4e53eb36b4e644110b804958d3b9716c","gaps":[]},
+    {"id":"partnercentral-analytics/get-data-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:923cf7a7af5738d11a502038a2d2dd5118d67e3d8fe789e6408c97191558c156","gaps":[]},
+    {"id":"partnercentral-analytics/list-data-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:0b9f47d1218845040c27152dee04d8ce9d4cdefbfcb7e2f4e06d9cd5dccb952b","gaps":[]},
+    {"id":"partnercentral-analytics/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:db9fdb1abf808d295dbd48bfcb491206f91258ce9758b4a1fa2ed6b3f08dd679","gaps":[]},
+    {"id":"partnercentral-analytics/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1fe7582ed24ef2366b9cc5bd4af6d6f78c13809a70d97249551c0ca54b693cc1","gaps":[]},
+    {"id":"partnercentral-analytics/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:87dfd623af0ecec02ed36cce28f888aaf37c18a481235cba2caae9fc1c52d636","gaps":[]}
+  ]
+}

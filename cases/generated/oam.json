@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "oam",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"oam/create-link","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:568ea105f2ca0b3014b371e6cc5a94be2782ae37e8303542295def54c5ec50e6","gaps":[]},
+    {"id":"oam/create-sink","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c393c5de86a1d7c3f37b264c6ffaa821140969eedc32aae273860e17a2870e45","gaps":[]},
+    {"id":"oam/delete-link","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:34fe3fb9d2c25f06cc2b15affd6582a5fde6ca27d4587690c2d6d15157397917","gaps":[]},
+    {"id":"oam/delete-sink","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7a6ca5329c9b827442436ace6831f574f572d1f1caa71922a7d2587d08b29136","gaps":[]},
+    {"id":"oam/get-link","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6fa11a95d54b2207a0a4f6eebfeb1692f7371d7aa7cca2d3976654698810701e","gaps":[]},
+    {"id":"oam/get-sink","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c90d95b41709e57a825f7fd7d4f225cac3e378561187a885faa0ac5f8700993d","gaps":[]},
+    {"id":"oam/get-sink-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:78131576e56c43329e02ad9682fc3a8155562a50350adeaad4b945bab09e9317","gaps":[]},
+    {"id":"oam/list-attached-links","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4060b96189d39e21f5518c69e8b74d237cf137c868a6c04785eb00a1714056ca","gaps":[]},
+    {"id":"oam/list-links","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2256ef9f6e9962a4480a36f411125994356ade74a177a9c37a45783c8dd7cc7a","gaps":[]},
+    {"id":"oam/list-sinks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:92e5783d753ceefe8214ac2dd7d350d07d5fd1a81382222934221154711abaad","gaps":[]},
+    {"id":"oam/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d3032ff20b29e9449953786eafa8efe1433d660c72ed53b0d43e8ffed59a06a4","gaps":[]},
+    {"id":"oam/put-sink-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fe0acaef1177f1866b1321705ae57479e12ab308aae79fefa8381665b0ea0230","gaps":[]},
+    {"id":"oam/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c91ad0c570dacbcd7a4fc809399b1e754b3d79ef765ed6303def98e2dc9b692b","gaps":[]},
+    {"id":"oam/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ef3ab05841460831d96bc5f1e255d35c7f16dd82f8e04f1e0c309545ba0802c3","gaps":[]},
+    {"id":"oam/update-link","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ede66b6901b1630f6a13a032bb37a45fcf8ef5ccfa847028ea412b991a9eb53c","gaps":[]}
+  ]
+}

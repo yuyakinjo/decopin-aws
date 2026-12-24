@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "service": "support-app",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"support-app/create-slack-channel-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e362aa7a2479cae8bc9b33ad1260dccfd900d646fefe93ddb70f66972fd014bd","gaps":[]},
+    {"id":"support-app/delete-account-alias","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:0573d8f4f521f44954b25046699b249dd3a83409a30208f01c6434c3e4e74785","gaps":[]},
+    {"id":"support-app/delete-slack-channel-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2bce6efe65efbfa110ff1f04ec97bc6f6254a819c6cfdd319106db5e8674c24c","gaps":[]},
+    {"id":"support-app/delete-slack-workspace-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9430b83ef7aa6592d6a6a72d9b904eaa06fbc6c3e12f3e19943f3a8864c28245","gaps":[]},
+    {"id":"support-app/get-account-alias","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:9e2e95a73b83e9d2cbbe074aa60ff0e085edeb890eff8a124e04996c2ffb665b","gaps":[]},
+    {"id":"support-app/list-slack-channel-configurations","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:cd2b02ecf0fee79fea52cdacab68794337e3e44416d7d5526ca64efd7790a981","gaps":[]},
+    {"id":"support-app/list-slack-workspace-configurations","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:6aead770c9a0cc32d772cc31d240f05aa3eda3ddd9a3e12c1a3755721fb74f39","gaps":[]},
+    {"id":"support-app/put-account-alias","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f521951ebb943e7e101af8fba6abaf2f29c7b1603be033bf06294f15405e91c2","gaps":[]},
+    {"id":"support-app/register-slack-workspace-for-organization","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f2acd2fad6c38e36063599cd9e195ce3b754b38675ce7b252fb7f8cbae93c639","gaps":[]},
+    {"id":"support-app/update-slack-channel-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1962777c26da6b33b63eed4eac32078a5660e8439681ebf888b91dba38f0e912","gaps":[]}
+  ]
+}

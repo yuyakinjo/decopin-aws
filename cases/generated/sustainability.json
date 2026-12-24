@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "sustainability",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sustainability/get-estimated-carbon-emissions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:824a1885c901790b811fbcaa54054399ba3844c5722a9bfc51d99d7bef9a189c","gaps":[]},
+    {"id":"sustainability/get-estimated-carbon-emissions-dimension-values","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c7639d484bda30ac419d448b88c1f6c0f0ecbafe72d4b3bc00a8058e250d4a38","gaps":[]},
+    {"id":"sustainability/get-estimated-water-allocation","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:190422db2d0347dcedb0d01fda57fd7865e93677ee699a4a783d772e7c6c3f2c","gaps":[]},
+    {"id":"sustainability/get-estimated-water-allocation-dimension-values","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:6502b0ca2f2ca4b37050c1aff25d2be4231bc3160d8ab6459c0a3ffa47e78b7b","gaps":[]}
+  ]
+}

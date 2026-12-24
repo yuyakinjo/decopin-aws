@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "migration-hub-refactor-spaces",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"migration-hub-refactor-spaces/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6aad29cdfad06216f1139d2b54e870d0d82c3f0e9796682c90d0d1d4b177d505","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/create-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:01b8bb47e14dbcfa2bb6338b7e57977bfd48e2e15bd27b21e0e82886d7d738d7","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/create-route","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e2bb7a7e29b0df3a8d8e9510b1f1ead522ee7dd64a5f91a8fbaf8bfac155c2dd","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/create-service","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9a7a416c54776df263855252d8067c7b51742af5cfdc3b70d6d6c1bd9e3fa1b7","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:956e5674e5f4c6bbe262b1724cdb8a7a196e7c5543d90d58beb9a9191984e2b2","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/delete-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f1f2983aec721ed3bae4062b907e6a2fe324f0c74c0dde9f249b06fa24ec653c","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/delete-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a776062e9af6849cd5067cd9a24d993c23d8b991b1509b65ef7c34bab1b722ae","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/delete-route","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fa020aa5733966059cc3c41beee219335e04bef27164b5bb2252a1730a6bd927","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/delete-service","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d4d0ff0b91ad4565554c9810b13076ebc159c84308a7f74e002bd5d28d62c6c4","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:141d5f5812ccd36419655e119310e464235061667ce2fb0de379ad1962a2e9d4","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/get-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e9481a4992d323fcc494e5725bac413c191dcff87f8e8d2c2b21cfa464d620f9","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b62da65b09e549c33a5dcf2f49ce8b036f3072e18c05fc79e6d6865712a138a1","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/get-route","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ddd4d23a87063a7882d2712ca3811e24ffcb5e88ea68ac506a54d738a3b6d801","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/get-service","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1ff65d344905edf9dbc57eeef8554e9ff1d3cb1cdc0a715ced4b6ff9205d0834","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:35b8414500a3f56fe4a8dfa0bbefbbf9130772d58d67b4f28fbe5d5cd03cd41c","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-environment-vpcs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4976773f8854b360e734dd8c6d59e7f3be553fe316bb92e1e8d03d2ee3bc41c6","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0866c1731cb1615a233b87ba48c80280a70df7342d629810138ac24cb223bcdb","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-routes","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:f5f1ba1bfa40d3e24609cf96854d33ca5a9ca478c707763fa40dcded1f06a789","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-services","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c0051bdd2b21e84acb7fc40f460d686c9bbd47109a78fc80b2b9329337c07466","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:466b478c1c7fecc13ebf61cb0fd84965f42416cfd33f8eced6ccfa31518ab7e7","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/put-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ee43b269a2eeac6023b8ffca1626d8a4cdae7a7dd65c34d1bd61b8c413945d63","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:53f8458143e026c7774f97d759fc6367076efc714416657377bd10acdad2c485","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b62065f8d92e8350a136829e99a29edacde2fb11771af47c1fef86bf94a4682a","gaps":[]},
+    {"id":"migration-hub-refactor-spaces/update-route","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a3f66c50e398ad8a4dda282cd051bcfedecf2002095375cd597854f223d05481","gaps":[]}
+  ]
+}

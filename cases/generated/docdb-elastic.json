@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "docdb-elastic",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"docdb-elastic/apply-pending-maintenance-action","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9235b3ef207ced324fe019f510311198f3665e00ccebfd3111e7d5551a463b92","gaps":[]},
+    {"id":"docdb-elastic/copy-cluster-snapshot","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c1a8190c76a573a359815a172ce02019138d99449f4ae3c01d141549f4f9421b","gaps":[]},
+    {"id":"docdb-elastic/create-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:126ea3fab9ed0c8e2c7e9c5f5bfc4d1c4f7043e116fd293bf8e5e5baeb947b3a","gaps":[]},
+    {"id":"docdb-elastic/create-cluster-snapshot","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f0effd5779e81bcab4a1d57a9ff9a4922f787afafc1bf7a49f8d9b75138f329e","gaps":[]},
+    {"id":"docdb-elastic/delete-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5892db33e24bc33212b4e23f115fe5ab0c19db60c616d63c1c70396503347d36","gaps":[]},
+    {"id":"docdb-elastic/delete-cluster-snapshot","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b9960628487d43ba680905c9f01cddd05e94ab2cb8d4e8ff701d6441cee97eda","gaps":[]},
+    {"id":"docdb-elastic/get-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:84ab71234c7eb8579545633b82c4e36c5152db2575f68732a681a0d2752d407f","gaps":[]},
+    {"id":"docdb-elastic/get-cluster-snapshot","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1cb33d98a1f66dcafcf3013740b63475d19248cffccc3e0ddf5dda3af5bdfeda","gaps":[]},
+    {"id":"docdb-elastic/get-pending-maintenance-action","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c687ad654eb575ef5c1b266332fb9d7a6a3843a645928bc320368a9b6e86b2c7","gaps":[]},
+    {"id":"docdb-elastic/list-cluster-snapshots","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:361ab5edf55a092f3e9b6e0ca186e626bf584afad79ab5f73d69b2c8445be3f5","gaps":[]},
+    {"id":"docdb-elastic/list-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:27012e7dc496f9314a2fe1b3e7f8e95ce2e169500455e982f64cd74ce82d0346","gaps":[]},
+    {"id":"docdb-elastic/list-pending-maintenance-actions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:92ef6c6bd8a827a87264f0c94503b57deac95642d2c2bdbe49a9d76aa5a96962","gaps":[]},
+    {"id":"docdb-elastic/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:125d249f9ede94d5c61191aaa030da920878942d0736837c2b9cf1e1a05d3998","gaps":[]},
+    {"id":"docdb-elastic/restore-cluster-from-snapshot","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3fdec18b864cfaa0e695bf1344b0c931a5cfdcdde43ed25c36c28fb0fb462a93","gaps":[]},
+    {"id":"docdb-elastic/start-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c2fb40651f662fc4e33b044a60d0f271bd2d8c8d334d4c1133b8ff688e2d7a7e","gaps":[]},
+    {"id":"docdb-elastic/stop-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4a747058399f0b3dc7cc0a169049497f46531512b28461be7fa36051e1ec36a7","gaps":[]},
+    {"id":"docdb-elastic/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2feead3b29e6ba992856276c28ddabeab89944f457ac0d5968b64ac94f4f7189","gaps":[]},
+    {"id":"docdb-elastic/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a0df80a3a66a6df72af365b65bcfe70da5abc9fd5e669af93a8866c64a87b846","gaps":[]},
+    {"id":"docdb-elastic/update-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6770939149ba19ed93dd6464fd670b4e466157575d4bd1e62f1c42d75977b182","gaps":[]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "emr-serverless",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"emr-serverless/cancel-job-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fc10b5a6b49d6111f610ee98ebe0235ca6b5a0deb20453a320784e8cf2347fc7","gaps":[]},
+    {"id":"emr-serverless/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0b6f18d9c20da47bed67217507283422f930e097a8ab6cc1f13fc14dcdf894c3","gaps":[]},
+    {"id":"emr-serverless/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fdc54960f73faf792b6731b3c96e395a2d912ed4edc176b79546cdf698665389","gaps":[]},
+    {"id":"emr-serverless/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a978410bba42ba0eee55db2d247a62a7f3ab6ea488cd57f78183b5aa7235ea88","gaps":[]},
+    {"id":"emr-serverless/get-dashboard-for-job-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ef8ce48f45b5b507ba570a6603cfa3adb2e8cd0b8ccdc7bafda9e064eaaed69e","gaps":[]},
+    {"id":"emr-serverless/get-job-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c538d655dcea8fa260e99056617049742698406495f17eb5620993da38393e97","gaps":[]},
+    {"id":"emr-serverless/get-resource-dashboard","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:84b6a2f2e41aec0ace6b813175eb36165ca0f9fd7a57d6bc181a0ddf00ae357e","gaps":[]},
+    {"id":"emr-serverless/get-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a2693c125db311a8477232eb0f2cb20453c4193a12c06efb50b65128878faced","gaps":[]},
+    {"id":"emr-serverless/get-session-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a48c576e304150e27edff7c052912ae15c25b3ee24ce09125cb7b07dfed9864d","gaps":[]},
+    {"id":"emr-serverless/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:653c34811b3531aa52976b37ff7b7e2e0e02a2ee7519015c2e923c9c5e8f1250","gaps":[]},
+    {"id":"emr-serverless/list-job-run-attempts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:78e4456c91cce865019006dd67e064e244fb2c98117f7dc395b8df1c9db73522","gaps":[]},
+    {"id":"emr-serverless/list-job-runs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e185936835af974c3d8421a44be11dde0db0227972ae548517b4b5c46119f732","gaps":[]},
+    {"id":"emr-serverless/list-sessions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:96854b07ee6d9edc7370800979e1a72b24e623655cbf11ed7f847e0a7b53e313","gaps":[]},
+    {"id":"emr-serverless/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8b34602714d418f8a9c7aeb095305ade379470bece65ad21e39e8af4a7562ec0","gaps":[]},
+    {"id":"emr-serverless/start-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a061a7f7a2e871a99a2ff75350d1ce2136110336017a8f0cfd3123f6e4e78846","gaps":[]},
+    {"id":"emr-serverless/start-job-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eaa07b6ff622db6df931163a8d9fd64d50f337668788ad4052c138457d373034","gaps":[]},
+    {"id":"emr-serverless/start-session","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:236d328e40335e596e655dd0c7a2b89976eb7be2815ef7e366dd5586fe5d14b7","gaps":[]},
+    {"id":"emr-serverless/stop-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0ec662921a1adb158666368aa380c9e221ecbb90ccbb48619302e8a70230c5ec","gaps":[]},
+    {"id":"emr-serverless/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4ac2824efc18135c0d26718bfc490a8803dc18144c4f21b6481d68dd3002afba","gaps":[]},
+    {"id":"emr-serverless/terminate-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5694e828fc5cd009d07826d07c064a286279b09ec3cd06c3614e0755d3630133","gaps":[]},
+    {"id":"emr-serverless/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:96ba90b5ac07f415dda6b948b3f099b3b8a3c5bd3abc74610814b16250f0cf62","gaps":[]},
+    {"id":"emr-serverless/update-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a24f97f063d4535e479f02be4bf8271bf1286dd4f2502897446e099577f7166b","gaps":[]}
+  ]
+}

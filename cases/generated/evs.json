@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "evs",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"evs/associate-eip-to-vlan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:753b3d6572931182f73dc5c6751a76355cfe943b390b7c381534471ece13da72","gaps":[]},
+    {"id":"evs/create-entitlement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9310f817676b52ebac1bf0e2807bda014c9714943b9577e407dabc0c7a7b61e4","gaps":[]},
+    {"id":"evs/create-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:72c1f0c9d256cc4ea1182fb0908395703989b54c14fb2c5984e6f2fa12c33e0e","gaps":[]},
+    {"id":"evs/create-environment-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a07413ba887df8350eea015322d07e56b00e5505d03fe679c4cc5cb6d5c7b756","gaps":[]},
+    {"id":"evs/create-environment-host","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6774b9931b37bba9c6381ef0d26fbbd2d1a8006e90fb228308868fae376fb123","gaps":[]},
+    {"id":"evs/delete-entitlement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8703beaab69e31ddeef901ac3425a615942673ed621fbb6ae3eab2bbe24ee434","gaps":[]},
+    {"id":"evs/delete-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6487b93d26f17235340bccd779124d0c848d96094f47c1c08a6a0776977916c8","gaps":[]},
+    {"id":"evs/delete-environment-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bbc3d172e758965c28c29081f121a1c5da12b11ad27edbccdd7fe4261af881a4","gaps":[]},
+    {"id":"evs/delete-environment-host","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6d46dc54a37ff0e8ca874b9002f0f003c57be3eed69ec7847be1fb9ab0f21a82","gaps":[]},
+    {"id":"evs/disassociate-eip-from-vlan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e0eff52794bfd3d3d07df8a023a0e0c988a206ca80cd7369b81066f47fd1eabb","gaps":[]},
+    {"id":"evs/get-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:936651122c84bc69a3ed8c6328a3f3d8358537b658695978e7ffb34436386ca8","gaps":[]},
+    {"id":"evs/get-depot-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:74eb7e540144f5632326718b5f99019a704b565cea94ba8527736ddaccc8198a","gaps":[]},
+    {"id":"evs/get-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6710dc48a40f058d8acc6a70647e6f0eccb49bea7c6b90a4224d81b90860112d","gaps":[]},
+    {"id":"evs/get-versions","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:3afc85a2d440998c11ffab1428c94566a393d9463ea4dd87951656e52e115a84","gaps":[]},
+    {"id":"evs/list-environment-connectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:f7c17a32c1576872c629aa9d65c4efa2ba1b07a03c515f19d681e02cff05bd4a","gaps":[]},
+    {"id":"evs/list-environment-hosts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:cc8e6b4ca3b30ded4619eaff6758addcc764db372bc495bdb15decf77ea28af3","gaps":[]},
+    {"id":"evs/list-environment-vlans","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4ea40ac6c13880e4f3858a3a5287469ab1d04255bdc2b5140b41258282a28bfc","gaps":[]},
+    {"id":"evs/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:cadf0bde048121f0c486318b3a7efc9a6f7c8e07cf49d868d6211ac7f9f69a73","gaps":[]},
+    {"id":"evs/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a83ce9a190ee4d65d1dfda1cfd0e6f0e6b6b76c86192daf571e821ba2680f4de","gaps":[]},
+    {"id":"evs/list-vm-entitlements","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7d5dc879ea7e36e8846258803233d9c645e0eabc2e90e0e93391c948d08c00ba","gaps":[]},
+    {"id":"evs/put-account-settings","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5cece7f4c1d557b38808813632b5afe9bd5000d54d265377a3cc6447ab3d52a8","gaps":[]},
+    {"id":"evs/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fc31a0f58c3f5a1ab844fef7860e8e9450b1ddc3fde103490efd121ea46b0eb3","gaps":[]},
+    {"id":"evs/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:93b820fb9e511e5a7082142975c53dc05bbbe23038dff59c88ba1e9add48ccbc","gaps":[]},
+    {"id":"evs/update-environment-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bb533739fc53315cd2f1f51b3e625040b9cd0bee3277e6af10b5ee884cb9000b","gaps":[]}
+  ]
+}

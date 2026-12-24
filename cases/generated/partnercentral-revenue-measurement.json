@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "partnercentral-revenue-measurement",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"partnercentral-revenue-measurement/create-marketplace-revenue-share","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c236eda7b6943594fc76db8eb41b09f947a7a01bb033f31fe9e2102aff8c5cee","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/create-marketplace-revenue-share-allocation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9224d1819ef84c01d9874708cd317d2a2f890410da3d98f49112ea5586b8a5aa","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/create-revenue-attribution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5f1031be9900dd0a1d50845d37bc48130d3b16fe5da8a121273e790759a94014","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/get-marketplace-revenue-share","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27a94b18d73741ccd09999638e49e90a888f7227a93966467e731f69a7f22011","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/get-marketplace-revenue-share-allocation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5f6c9ca8e32ba52386abd1344ebc89f4db83fb8a53feff5e43da4d3be92272fc","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/get-revenue-attribution","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f867f0ec2d3bf6be24982592e5da24470e86f7b733fb6dac52decea1a828a5a6","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/get-revenue-attribution-allocation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cf1eaf58d95a2b7d67a1d1c2b1fa45f2be82b7690f6eee1f1131c75bdc58bc8c","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/get-revenue-attribution-allocations-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:917af5d6f948ffafb5e82f8ed73837044e0e8123671afa0d9c8ef86f0c527d9a","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/list-marketplace-revenue-share-allocations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:0e0e538a7840b64bacaacbc97dcdfae37907aafb175933f330c3d003987b85f3","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/list-marketplace-revenue-shares","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:baef27e000c427e40d8654e9950b6933fb924afceaf72c2ada0c976e21161d20","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/list-revenue-attribution-allocations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ad91ae3de0a93f9a6b052d7056d6ea4018ab88d4cce8eb80e9ca04aaa82ec11c","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/list-revenue-attributions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9a12fc900c99f1ea6b968b5917d131a021a95a991cadc14e351fd0c93502ba55","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6ebadd87fb84b79a93aea60a3c40308980f31a4ed4bd9ba3c64f0f546ecea8c7","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/start-revenue-attribution-allocations-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:94e9cbbf0d24a011b3aa66631a37dd9ee0aa41dd771ddeacd9e27d81437e5bd6","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:46f807881baccf3bede45879a2ee4c26e5e15b13554ca0c40e6e74fe9348faeb","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f581d80e54161a04e0682ddee0cab3c0e679e91fbb67b69fda967b0af96505c1","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/update-marketplace-revenue-share","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:418f5e78f06a7c286ec38354610bf8014ed9f50e5e0e1165a685a3df748203f1","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/update-marketplace-revenue-share-allocation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:475db6ac7488cd4287bb2a131e2110c20f937304506fbc63f7df93945fc7ede4","gaps":[]},
+    {"id":"partnercentral-revenue-measurement/update-revenue-attribution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:743cf7e9817bd8e40cfb0da63d74bd57634813a8e377e109ce8fe327e4f7b7e8","gaps":[]}
+  ]
+}

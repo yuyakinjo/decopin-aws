@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "identitystore",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"identitystore/create-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:71296c9d7b764c2fe12cd3a4baacef32137d6a8c137245622ada3270e16d6c6f","gaps":[]},
+    {"id":"identitystore/create-group-membership","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c7b0a9d83a2ff2064ab22a621fdc66becc4822530eacaee77f49ec2a6ecbc925","gaps":[]},
+    {"id":"identitystore/create-user","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:802ec693df68aa9b059b657c2620597b4e8934d85189da0bca69e91cfede2511","gaps":[]},
+    {"id":"identitystore/delete-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7e85a0d5dedaf7eaec5a3ae980afbd23aa5addc437ab612639dd6e4f8458b626","gaps":[]},
+    {"id":"identitystore/delete-group-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c1ae65c20db951673ac12cd4010e45441b26b2fbbd94dd891ce658f4b50397e","gaps":[]},
+    {"id":"identitystore/delete-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:825898873e49dcce6dcff10690d913139d1975cf054ac84fe814876dd91e8829","gaps":[]},
+    {"id":"identitystore/describe-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d2a0cc5cb75dd2e66b23a6b8da485b5e05bc5659006cb913bac1cb74e35fcb82","gaps":[]},
+    {"id":"identitystore/describe-group-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6bcc75a03578a18da6b7c2b48899eaf4f788c17d5bdd0f491ae4fc6020a6fd8d","gaps":[]},
+    {"id":"identitystore/describe-identity-store","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:89ed71f690dde048ae1bcac5cbf9297ab54b0b61f7e5e05526f15ccd6890ae91","gaps":[]},
+    {"id":"identitystore/describe-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e5f9f0fea6b2e1a3ec3f1f11ec99bfec0f67c2de57ce6cde17a927abe6f38a5e","gaps":[]},
+    {"id":"identitystore/get-group-id","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2f810950c9d1ab28e434f22211599907c71f5bb6ae9295328d16e3ef3a62aa65","gaps":[]},
+    {"id":"identitystore/get-group-membership-id","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:469158cee599f7c61b3036cd0f1afabc10f987d999689298b496049cf8283f7b","gaps":[]},
+    {"id":"identitystore/get-user-id","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5aaf79630e11bb1e2bccb6b1f14d2391331493a9f1ac130f964f5dc224de9eed","gaps":[]},
+    {"id":"identitystore/is-member-in-groups","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6a51859de6257cdbb1f04a56503b100fc533c3496fb03bc41b600d020ee2ecd9","gaps":[]},
+    {"id":"identitystore/list-group-memberships","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9f75ed29e4cf5345ea5adda92ee1d9383ff933ea474bc83f865dd47e66cd7eb6","gaps":[]},
+    {"id":"identitystore/list-group-memberships-for-member","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:5846b1595d942584cf06cb98b0b8f434efbd17689ffd0004ed76837806c44f38","gaps":[]},
+    {"id":"identitystore/list-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:80bed1b03044596c4a9e78b3a2c0d1c62b72f72edbd5c6d7559c07988768ee69","gaps":[]},
+    {"id":"identitystore/list-identity-stores","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:cba07fe505ec77b8ff69938a86ec32ea1244655c97d3cff9f34585f543bc4c01","gaps":[]},
+    {"id":"identitystore/list-users","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c6012797aa9ca8e50997fb59848afb3d0f75b0144fcab4e703f90cdd7918c22a","gaps":[]},
+    {"id":"identitystore/update-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:05c9e8bcddeb69947c323e0e9f0f87eff4e77823e30bdb6a6e5b79fe10c84729","gaps":[]},
+    {"id":"identitystore/update-identity-store","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:efec3ed326abc1466de7e99b9871bb190ed37e57e0658c40a8769d429a317912","gaps":[]},
+    {"id":"identitystore/update-user","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2a6111ae8ee8ca0fb8c298c2b7132e1a1b1db2ccf491134c0520791e61015010","gaps":[]}
+  ]
+}

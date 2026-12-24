@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "timestream-write",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"timestream-write/create-batch-load-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:14c4c4a2ec350203090ac83217e3e53bab6e836777f1a9bbe6ff87ee2ebcdd8a","gaps":[]},
+    {"id":"timestream-write/create-database","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:246f6f4c06100ce19d81578900e123a96003f05153f914dd07b6dfa406411d75","gaps":[]},
+    {"id":"timestream-write/create-table","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:67b3db66c8d44f12fb0be2237dfe7602527baf5a7d6f337f49d87da259446497","gaps":[]},
+    {"id":"timestream-write/delete-database","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7b81d14591b5ef82196d06771363ce402513490781ea9f2d28ea71e41194ee08","gaps":[]},
+    {"id":"timestream-write/delete-table","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:72f79f5d0bdd721423cba528cb5558c1b4e23a5d3b615677e36bbbdc10bf1341","gaps":[]},
+    {"id":"timestream-write/describe-batch-load-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1c984f63db690306901b8db3d3cdcd0c2bce1a378d20908358feac2abc2c6637","gaps":[]},
+    {"id":"timestream-write/describe-database","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:298085e3d1eafc811a337a0cc744b784130b8226b3d6bbdde228064c73e4a208","gaps":[]},
+    {"id":"timestream-write/describe-endpoints","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:4d5b06655b55d88154419da22b9130f0e2e7d61fc7f91f95451112a9e236f1c6","gaps":[]},
+    {"id":"timestream-write/describe-table","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f29bbcca0189dde5302b3dc3e70dbfb32ac5d30c09b95296d0da7bc25d74119f","gaps":[]},
+    {"id":"timestream-write/list-batch-load-tasks","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:76c0daf4afd2fab765b85423a225b2498877ce749aa598e3ca011acb68775ffe","gaps":[]},
+    {"id":"timestream-write/list-databases","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:9b919a99706751b2feb8e1d3356a84167a0def7fe403113b238a526e1a31fc22","gaps":[]},
+    {"id":"timestream-write/list-tables","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:7535a91b804c45f7e09140269aebf902e3eb8fab2ccfa885b9489f5e51e8f823","gaps":[]},
+    {"id":"timestream-write/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d6007f5a2a403847085b787fcc97c887c977445f7317275e817d6aaad85661da","gaps":[]},
+    {"id":"timestream-write/resume-batch-load-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c87dffb4a61c2d0840a5e634f63456b04415225ec8702e530721121e0452bd1e","gaps":[]},
+    {"id":"timestream-write/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9a6e6bea510574ded1fadff8b3970b8fe24b0cc2435b8ba8efcee2d2fec09eba","gaps":[]},
+    {"id":"timestream-write/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:85082ffd94d326bdf34f24c31a7466f6ec41bd640ec52bca592c7c07528a8538","gaps":[]},
+    {"id":"timestream-write/update-database","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e3e30feb714e1d18f1ca224f1645d45a628053ba24beeb85677b4e07139cd30","gaps":[]},
+    {"id":"timestream-write/update-table","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bd767828a87d99e71a01a2ce9db1df2a95d326b1f423ff3083a8e1c7f01d2322","gaps":[]},
+    {"id":"timestream-write/write-records","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:63557adfbfd1d4da926e4d763347acdde318b146f4b8d0e18d3a6ce987f6c68b","gaps":[]}
+  ]
+}

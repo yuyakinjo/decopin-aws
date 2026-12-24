@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "connectcampaigns",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"connectcampaigns/create-campaign","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:680b15e9e64a48af1cd7d5912eb11e496ac1acb17e0021b442409f0e056fbe67","gaps":[]},
+    {"id":"connectcampaigns/delete-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fdb8df0bab1d6d2b1efa46dbf962edd14c634f9cf86afdd28b32eb3e4057ef80","gaps":[]},
+    {"id":"connectcampaigns/delete-connect-instance-config","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2afafd485067e94bebad6ed38ae1eb3261762a33cd848ffff6e514fa5c2fb753","gaps":[]},
+    {"id":"connectcampaigns/delete-instance-onboarding-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fd7ae5f182c722b48317ad5f9959c3c8bdbb96adb19c5f0bfa0c92d306ad0a08","gaps":[]},
+    {"id":"connectcampaigns/describe-campaign","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:e0a5212d69568f4792866342ab81d43e2cde2d478d79e105ff3483284dfabae5","gaps":[]},
+    {"id":"connectcampaigns/get-campaign-state","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5c59e4931c5f7cccc6d91d12d232d64fc71f438417412cf71151903dff221c69","gaps":[]},
+    {"id":"connectcampaigns/get-campaign-state-batch","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1e9ff687c06a2ccc550c2cfc8c861487ffff7e0a10e721af3e4f0490f72528ee","gaps":[]},
+    {"id":"connectcampaigns/get-connect-instance-config","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:66401700262eb70121184e25782a7f57d75ed8513f8e1568bdbc6d5729ced433","gaps":[]},
+    {"id":"connectcampaigns/get-instance-onboarding-job-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d39b6fc3a48dd68b4b3d23e9130d74780e82b3069f8079817074c517f543b34a","gaps":[]},
+    {"id":"connectcampaigns/list-campaigns","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6bbfe91388fbc0ccc53a0f8195afbbc0533cb8c302b05035b46f9f7050578c39","gaps":[]},
+    {"id":"connectcampaigns/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:675ab95ed7f5d0fa5efbb9c25a612b0e4cd863faf77cfd806bcd46db9888c813","gaps":[]},
+    {"id":"connectcampaigns/pause-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:46c531b52da36976118396dd6733e3a3e202eb416c6231a2d57ad1d4281576f4","gaps":[]},
+    {"id":"connectcampaigns/put-dial-request-batch","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3828b41c121d6472c24766d787753fb8b175f2edd96794c316adc2127036c11a","gaps":[]},
+    {"id":"connectcampaigns/resume-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9bd0ebe7b99a4ce9785aa2b1a56651685b801cfab123d3650ab8b530b06db8e6","gaps":[]},
+    {"id":"connectcampaigns/start-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed6ebaa6f115dfe34fe1886aab102ce5572a1c58715b343b9e748df738a9ef15","gaps":[]},
+    {"id":"connectcampaigns/start-instance-onboarding-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b47d9d20dbee0a41c933866bededcb235993fc057656325597f825c91cb73902","gaps":[]},
+    {"id":"connectcampaigns/stop-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f452948e268043647ccb85661ce1f86df4d58cc6c59e044e85234b449b607f8c","gaps":[]},
+    {"id":"connectcampaigns/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:11ae0315d82d209c538ca7305261f8a1cea165c863f5b9fb9bb805ccc09eafa9","gaps":[]},
+    {"id":"connectcampaigns/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b577984dca8e70cf7d79e7c963502a8bbe5c4ffdf7db547189203a225427fa4e","gaps":[]},
+    {"id":"connectcampaigns/update-campaign-dialer-config","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:49b97ca08f3f929079393ac6272f55957c6d5a2393d6bc2750df8bf402dd4f65","gaps":[]},
+    {"id":"connectcampaigns/update-campaign-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:713ebaad5e774c4ba4a7ded64367cc47df02d886e2223e8b0541dccb7376f920","gaps":[]},
+    {"id":"connectcampaigns/update-campaign-outbound-call-config","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6c1c97a3c70ff7a2d9d0e0ae3937b8674742d949a092d009df7fcb06b2392d5f","gaps":[]}
+  ]
+}

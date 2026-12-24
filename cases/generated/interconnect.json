@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "service": "interconnect",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"interconnect/accept-connection-proposal","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:659767862270eea5dfc613662584e1869d65fbe79f7661ae22d50b3e3a5d5bbc","gaps":[]},
+    {"id":"interconnect/create-connection","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b051a49aaa5467e58639fa2a35cdb81f8c4bed22c05a56d5f0b9be0ca4f9f509","gaps":[]},
+    {"id":"interconnect/delete-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:099573393d89dd339152b3c234c7bada1d8b54509e9f8268c2fe93e80998dd94","gaps":[]},
+    {"id":"interconnect/describe-connection-proposal","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7b5b2b6f56a49f25d06d097f849a4fda107a31c939ed4d7615eba5065903f12e","gaps":[]},
+    {"id":"interconnect/get-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b67279d459b7587b898a59cd404f1dcef839a487b570983e517f5a0085495e36","gaps":[]},
+    {"id":"interconnect/get-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4a69c96ee0d376f5700ae89eaececc9b2c3a27c8545ff81852f7346eceea1d40","gaps":[]},
+    {"id":"interconnect/get-partner-availability-search","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4624217aa14108e631b99ffb1fb5d0832da06b88f47e9c6a024e0c6cc05187ee","gaps":[]},
+    {"id":"interconnect/list-attach-points","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ea446d2671c683aea083d29fba7689cd52fe38bd0377decdb5a3d54ae27afa92","gaps":[]},
+    {"id":"interconnect/list-connections","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6aa0c833ce57b646dee9559ad552b2c291181a8b83666d944886e63b76eb82ca","gaps":[]},
+    {"id":"interconnect/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:1ca0eac382c58c4d3d3f4a5a26e2e51f775ebf9f56ae7a736d0df2f485818325","gaps":[]},
+    {"id":"interconnect/list-partner-availability-searches","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:acef944d058ce2d362baecc212d04c6eb611081047c4673659cd4c4378d05152","gaps":[]},
+    {"id":"interconnect/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e4495f72f41624d98343426134bd52297180cbcb60d7e44724a1c26a810be437","gaps":[]},
+    {"id":"interconnect/start-partner-availability-search","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0137d873b66c6aa268b9278454c061ebc278028f5416d4448d5f67b04ed73999","gaps":[]},
+    {"id":"interconnect/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3fa61c5c3858f561264761895313f64e443c037554b9ca3f7f83dd99c12838d6","gaps":[]},
+    {"id":"interconnect/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:425cc9a00283ed62631d0b83cc7cb5231511385b1f2cbe9edff37b4f25c0303f","gaps":[]},
+    {"id":"interconnect/update-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6e3f75abdc54bdba619994ebf0a004094add8d04313087a36d4e80a0f3c30955","gaps":[]},
+    {"id":"interconnect/wait/connection-available","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:d55edc64e29f33217d33ae5c76ca83b7141bc550facf9abeb4efc53024575f41","gaps":[]},
+    {"id":"interconnect/wait/connection-deleted","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ae4781ff55a7835bab52a67cfdfc23749bb2e69d775ef3b9f06e6bff32843d30","gaps":[]}
+  ]
+}

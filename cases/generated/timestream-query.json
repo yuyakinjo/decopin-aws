@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "timestream-query",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"timestream-query/cancel-query","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6072d7f32095ac54aac229255f30d552ca128d7de3304ff6ca532c3283e229d5","gaps":[]},
+    {"id":"timestream-query/create-scheduled-query","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:aacc125788bde07eba205b8d1096efd7669d6a440d7d02ad8bd42581b9516e14","gaps":[]},
+    {"id":"timestream-query/delete-scheduled-query","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eb106faa24db1749956055cfd5f774bf06dc73eb7ca54bea953e8c60884de599","gaps":[]},
+    {"id":"timestream-query/describe-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:3f2444b905ef16d1bc5340325ee4c4491293f5ed97ec5a387cff1b871eb5d6a8","gaps":[]},
+    {"id":"timestream-query/describe-endpoints","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:547e46d587e0f750c6cb0320fe3502d95a240a5f050e534e36e51185a32d95a3","gaps":[]},
+    {"id":"timestream-query/describe-scheduled-query","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:806e5531ff8ec1e7158030e36f75f6993ae442591213cc05a002446521bcb0dc","gaps":[]},
+    {"id":"timestream-query/execute-scheduled-query","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4e8612ae35cd1efb1646656cdc4c0ca45ba6f0e563552a100c147d0354c6b27d","gaps":[]},
+    {"id":"timestream-query/list-scheduled-queries","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9f6df1c75ee54303642d67b3a1f014f93e383806e23af49ede6c4b0ed0152665","gaps":[]},
+    {"id":"timestream-query/list-tags-for-resource","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e58332339f6123a6cda0146aeedef692a4f9dc841b44230c2544281325e14cdc","gaps":[]},
+    {"id":"timestream-query/prepare-query","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:46277763c51b1b1e3da9b7a84f666ef6598e844bed7b0ff4cd286df65e9705b5","gaps":[]},
+    {"id":"timestream-query/query","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b9cd2dbc7fe0bbba3db1ce038364869c77bb766a3fc2cfbce11224ec469d2fe5","gaps":[]},
+    {"id":"timestream-query/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eae407b84d1e0be61d4e0b12548952b859b54d5fbace65af9e81d99a897e7120","gaps":[]},
+    {"id":"timestream-query/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0b534be0f6afe4a6b84ed4bb436c1125367121ef21da5003aa6cc98608cb4518","gaps":[]},
+    {"id":"timestream-query/update-account-settings","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:3ad955c7077c2c833afc141fe1c45aa2d095b3863e2b777b137529358b1b750b","gaps":[]},
+    {"id":"timestream-query/update-scheduled-query","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e87c4a77b8224591d698f12e107fe26950e239a96c6fb9b0a1cafbb54392fdb3","gaps":[]}
+  ]
+}

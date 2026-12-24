@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplace-catalog",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplace-catalog/batch-describe-entities","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a47da23e6b125b5e8067c60878bee82e9e0e3d09d0e96789b73471c632429294","gaps":[]},
+    {"id":"marketplace-catalog/cancel-change-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a7579ecb7bb445f9b81e111dfe7711e75533978044ff32a242b995a15e499f59","gaps":[]},
+    {"id":"marketplace-catalog/delete-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3185a1fbc84b95e404c623b83a4c528b07912798ab72450b3ef6c4fc5eb09860","gaps":[]},
+    {"id":"marketplace-catalog/describe-assessment","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:12e729faa4a81182b35eba3571b920a7a3b02d1449a356e40d9e02a54e69fe8d","gaps":[]},
+    {"id":"marketplace-catalog/describe-change-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a9333b894efea88c185f659170bc624671c1da372a2b7708aef36745ede8579c","gaps":[]},
+    {"id":"marketplace-catalog/describe-entity","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:62a0cd7d2adbb4009f23affdfe4961e6a81616cdad50525a8f79984299ba201e","gaps":[]},
+    {"id":"marketplace-catalog/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a74003519bcd72ec04b56477189ff26d3e40e63b87da6f38e61520042b7552f2","gaps":[]},
+    {"id":"marketplace-catalog/list-assessments","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:288c87ef60ddb1c13dff9e18e452e1a9416f5819c896176e7ae0baea0a807371","gaps":[]},
+    {"id":"marketplace-catalog/list-change-sets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b0edc19d457b7271682113ceaaf78dd9f20312d32e2cc4f3076a22c62a19b590","gaps":[]},
+    {"id":"marketplace-catalog/list-entities","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2022c062e430dc3e30fb05d15f171d796dafa8f1f9ba061a077e36d969e123d0","gaps":[]},
+    {"id":"marketplace-catalog/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:271ca2f6c27b8ca6113a6412ee16762bf574a6a51b24760fc6f1079c1988b92b","gaps":[]},
+    {"id":"marketplace-catalog/put-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0e7dcfc1bd61c976a911026edd48e17251fe27d155454f9185f3e524783921f5","gaps":[]},
+    {"id":"marketplace-catalog/start-assessment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cb531ccb9a515ceacf4de9e522109e5f89622be777448a739977e08470a65456","gaps":[]},
+    {"id":"marketplace-catalog/start-change-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:71bb7a5411c73558e076908c85d41e6badb91e4bdc134f65b165c80db02fa546","gaps":[]},
+    {"id":"marketplace-catalog/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a864d3a4ac96344a00620f97fc49c9309b586c30574bc16b696b044d07a899da","gaps":[]},
+    {"id":"marketplace-catalog/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c7ddedb4f4a9c55bee23cb9f63b8f31710e0d474918adbe2036327ff5329ac7e","gaps":[]}
+  ]
+}

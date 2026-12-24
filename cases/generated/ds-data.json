@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "ds-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"ds-data/add-group-member","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:72f30cf6cb03edde5d552ee1b6aa1a234d45a87c3213bfb961bf7e382c1f0cc4","gaps":[]},
+    {"id":"ds-data/create-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:467484dcc73e543559fa7c1273f3bd4c7176ba94e79b1b11bbf535bea932c8f4","gaps":[]},
+    {"id":"ds-data/create-user","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bb8044fd325f4c7b2c2b9fea36bf76c50c0a1b647f361748557d8a960b3f1569","gaps":[]},
+    {"id":"ds-data/delete-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1b0738bf03280cb88e51472e3b6bef09bb1b392342f1040b34259c45e8cf1205","gaps":[]},
+    {"id":"ds-data/delete-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:43fffbf9ce755cdf29f8775929ce5c0e7306c2fd87b575cebb6cec9d9e4ab606","gaps":[]},
+    {"id":"ds-data/describe-group","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:721487f77205e260debef8c1c119e12e09033ae857b842a2118d2891460e81fa","gaps":[]},
+    {"id":"ds-data/describe-user","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:373debc5773274776c702c14ed30eb10594204596169a11427e95bd67bb7c71b","gaps":[]},
+    {"id":"ds-data/disable-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3b435bf6eff8ade5c7cb9bcb327cae4b088dd1ac6774de0e466519ceef828a19","gaps":[]},
+    {"id":"ds-data/list-group-members","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b59c0e1173c2cabfe58a79d3e35239980e9ce3e9eebe507927cbd8aa36f18161","gaps":[]},
+    {"id":"ds-data/list-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:06ed215ebd9ee72f0645a2e7cf72814e9217a78f996e90ae7f5799495aabc61b","gaps":[]},
+    {"id":"ds-data/list-groups-for-member","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:05712c9d10ce4223d361afa55935b620e5784ee4df9445ecf44b4e99a0f387fd","gaps":[]},
+    {"id":"ds-data/list-users","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b0a1a29a26cfab6b59c0dbe39dae3f931b88c3e5a778995eb1ce37b279921b22","gaps":[]},
+    {"id":"ds-data/remove-group-member","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2d93dbf7a0d16da1f8245e6e9ca79cb14886899b7176f49b8ee8623555863a8f","gaps":[]},
+    {"id":"ds-data/search-groups","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:d8ec2014e2125a84c6b4da81c368566e4b44ae8bf6348b11fb8b2a7862f60548","gaps":[]},
+    {"id":"ds-data/search-users","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:d0141f864a64157354b888ecfd47e9abc8217a0e879dc5266e7328d72ccb5130","gaps":[]},
+    {"id":"ds-data/update-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2b32f47ca9783ca653776ca8ae00b0d491c02fd4a7d501b0e797f7c6b61c051b","gaps":[]},
+    {"id":"ds-data/update-user","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1f57398c7af0992b287d033cca11e62d57141a7732aab49367e6330f79a8bfb3","gaps":[]}
+  ]
+}

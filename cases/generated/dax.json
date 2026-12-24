@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "dax",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"dax/create-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:94ec0161d0acb96597bec7eedf61e68ca073ea0370ee5206ab98bfbdd19b5c35","gaps":[]},
+    {"id":"dax/create-parameter-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:337b137fda75b1950cd620449b2cad1702ee9b7a3f7c691c0fb3d7ba0c6867f1","gaps":[]},
+    {"id":"dax/create-subnet-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:87b800bc2ffdeaa2a4715c680c228d907530436618cc1da47f9f05042bf687f0","gaps":[]},
+    {"id":"dax/decrease-replication-factor","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:89ddf3681d0e01baef02b45b01a7359e1a43febe35e56147dc850612557b2c22","gaps":[]},
+    {"id":"dax/delete-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac6bb03ab5b3b0ba12e591d5991055dabc704ab4fc37e604573d360cf789c6b4","gaps":[]},
+    {"id":"dax/delete-parameter-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d2cd659eaaa8baf0551c7d1e0a0a83e17cf8d7fa3b72a20c3031a726c65aa2cd","gaps":[]},
+    {"id":"dax/delete-subnet-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2d38eac9140d39c3d197790ab72c67d840b721b8b7f341c42d30f7887a8e9dfa","gaps":[]},
+    {"id":"dax/describe-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8e708667e7376ac8afdc33f86c31a7cd2e7287dc38221b20bfb4b73d144de177","gaps":[]},
+    {"id":"dax/describe-default-parameters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:96d2ad918934e9791447b82b48fda2cdf0eafb318a753728ab3180e38b0d0d24","gaps":[]},
+    {"id":"dax/describe-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:4a8653690a17526945357643ac979390630156c2a4ac7c9daef4751137dfc724","gaps":[]},
+    {"id":"dax/describe-parameter-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3b8e16210407b6c318cf3f0f5d3625e33508579d5225863eec63ecb3463f08e4","gaps":[]},
+    {"id":"dax/describe-parameters","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:bddcfcaf90a1394714a8c8a1fe187bda747898445b6bd1fe10bd4ff68c6faf1c","gaps":[]},
+    {"id":"dax/describe-subnet-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7daef78abacb284831bb50dcc839b2579a1a6ae33295000c0461cd7a7869666a","gaps":[]},
+    {"id":"dax/increase-replication-factor","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e2bb7af921aca256787e7590be22f7535afc8e6594db1bc82820c10e7d287575","gaps":[]},
+    {"id":"dax/list-tags","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:f079abd102c6b40c6499ee2655a0816c5ee8e813ac88b00734d98ef1ab42eaaf","gaps":[]},
+    {"id":"dax/reboot-node","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:02f4057f4ef6a546da0dc2e30caf2e712796d645e8f697f4c98a86aca864f898","gaps":[]},
+    {"id":"dax/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:83347395dd4c46e3a26f3c7d43c2cca80ca638a7573f1f00032f6edc03bd602b","gaps":[]},
+    {"id":"dax/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c042dcc71e392c1f64890f0323d2f55581e32c693ed17054353d78cd679e9238","gaps":[]},
+    {"id":"dax/update-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c8bd3f552447592b03c06ea9be680a24757b7206d4052109f85e79cee774f91","gaps":[]},
+    {"id":"dax/update-parameter-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:174984faa691202ed78a19335593178f87bbea58647a03f0470f5cb1b46ddd0c","gaps":[]},
+    {"id":"dax/update-subnet-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d13e3c9eeaa33a2e6698dff218fafad00da00d6f833f07c3c8c755dfdd4dbaab","gaps":[]}
+  ]
+}

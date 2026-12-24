@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "appconfigcloudextension",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"appconfigcloudextension/get-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1edbc23243522eaf462406c3837b5d86ed088ec74d65a7cb54b5c9af25e3e8e7","gaps":[]},
+    {"id":"appconfigcloudextension/get-flag","cases":["required","full","input-json","output-2","output-3","output-4","error","missing","type","skeleton"],"digest":"sha256:cb1d7165c72bf104238438a6f3d31f33f33a461c720a95eaa51d2b89d6ffdb99","gaps":[]}
+  ]
+}

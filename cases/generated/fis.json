@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "fis",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"fis/create-experiment-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:12b027341243cf0f65fe7dc498c8995305c194b876856492514c878d207d6a49","gaps":[]},
+    {"id":"fis/create-target-account-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:26cd09c413448d90351a8471c4eabee2b1ced741f3195da8a735d47809bda413","gaps":[]},
+    {"id":"fis/delete-experiment-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:680e7622662f9ac5a78e150b76e475521f643af66e4f501cca0b604845979cb9","gaps":[]},
+    {"id":"fis/delete-target-account-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:60d23a16408889f91ce6578701a1248beb6ffdc428bff024804a1bcb3d7c9cd9","gaps":[]},
+    {"id":"fis/get-action","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:adbfb3cfc681015933cf2f47374956950818ed0b26c63c29283089e1609e924d","gaps":[]},
+    {"id":"fis/get-experiment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:39d6584b0e05d258518e7b313a40e6406afd5a0cce6d4d3d9b512cd5f709209b","gaps":[]},
+    {"id":"fis/get-experiment-target-account-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8a8aea847e9a4ae96cad87f99908953722939d351903bca956d27e512c9d4989","gaps":[]},
+    {"id":"fis/get-experiment-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:07712c1ecd78d1ab41c32f8a48d588b205a9cd4f6a5336e2e7df772d69e3f77f","gaps":[]},
+    {"id":"fis/get-safety-lever","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a4751de3b4f5cc38cf45b75a109a4993ceb82408b8027552a713ee882c6469d4","gaps":[]},
+    {"id":"fis/get-target-account-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e0a212d58eb0de3facc3941a61ea7307ee01115fcf2002e55b36d650a708ade3","gaps":[]},
+    {"id":"fis/get-target-resource-type","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5736acd0934600e62e6403ab7872f20261946b522c5af626988b76d17840ea99","gaps":[]},
+    {"id":"fis/list-actions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6dd4e5b28b5f782b5a537fc8bb6b823c43c1876f5088c97fee3f60e6c1438579","gaps":[]},
+    {"id":"fis/list-experiment-resolved-targets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:a8a467af470ad74e9dae7f1d4df16c284b483bc08e7d9112acd290f99691533a","gaps":[]},
+    {"id":"fis/list-experiment-target-account-configurations","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7e3a856a4e9a34d9d8d715e7be615e798bff776917f37586427b785c67f16297","gaps":[]},
+    {"id":"fis/list-experiment-templates","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e856e3eb2b1fff44627e470a10446680c07a6e470412bb7da556883212d836ac","gaps":[]},
+    {"id":"fis/list-experiments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:a8d7d2a9e305b0a2d470f2af7a0c5917fa9fa970343ed4ad3410da178c44e3c3","gaps":[]},
+    {"id":"fis/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3a0b3ee4fbe9cbb1c8aeb9a9d6fa9fd95b0b3356402f6a48338b2ec34c9261d1","gaps":[]},
+    {"id":"fis/list-target-account-configurations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7f6937017d3dba5eb41078d6a63f3a9ef4bc521c1019c23dc867de334ce8694a","gaps":[]},
+    {"id":"fis/list-target-resource-types","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2f69d7cc4f808f748acf676b8708c5cd52df269fb00c384fcccb3d0bd279db00","gaps":[]},
+    {"id":"fis/start-experiment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0bc316511734c02763d624f96867e6263f583b471804563c340d3b825267459f","gaps":[]},
+    {"id":"fis/stop-experiment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a50628316efe46eae09d419e493a35a30f5310af418a34de935c387276a15db0","gaps":[]},
+    {"id":"fis/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d26864d7c5acae2935eaa8b1f462e24437a893465e4b0d6abcee88db7351c1ff","gaps":[]},
+    {"id":"fis/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b63e44b232cb3e974d99c5a98e3415240ea1e85cb655f4a2ee79907da6afc7d4","gaps":[]},
+    {"id":"fis/update-experiment-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7aae1e9817eaa5513db731cb68ef72be12c20aa04f5130abf050995902bff02d","gaps":[]},
+    {"id":"fis/update-safety-lever-state","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f9f0dd33dc3f4ccc89e1a771391378d70a1eea026b963f319a54b11fc70e160a","gaps":[]},
+    {"id":"fis/update-target-account-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3d25756eaddaf597a497f018df155be079cc781f0b96cefb2f62380f685f0ca9","gaps":[]}
+  ]
+}

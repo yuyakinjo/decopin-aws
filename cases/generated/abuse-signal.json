@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "abuse-signal",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"abuse-signal/create-abuse-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0e86ba85c5e617678fcd6c30faf4a3c6c8942a31a50807c42aed161d858d6706","gaps":[]},
+    {"id":"abuse-signal/get-abuse-report-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:147649713460db1897a8bf6139679dfa8acb3a7313bde90877f4c65530084aa4","gaps":[]},
+    {"id":"abuse-signal/list-abuse-report-statuses","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:4f3a3d1519436434f939d1a8baaa296079d2a45f4970298447871ce5b0f8c2f9","gaps":[]},
+    {"id":"abuse-signal/wait/report-processing","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cc160c02e902346626235da355ca7508a1294b8704a3983590323be31c9a1aff","gaps":[]}
+  ]
+}

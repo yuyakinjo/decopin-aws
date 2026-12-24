@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "keyspaces",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"keyspaces/create-keyspace","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:226d4c43fe894bda45e23cb851843858cfff131685a1b475b67858c3de3eb92b","gaps":[]},
+    {"id":"keyspaces/create-table","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fd0c24e3e979ccf920511ae18ba5e29ce14d3ca8c9f6f8e679ae0e38ceb72661","gaps":[]},
+    {"id":"keyspaces/create-type","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f4fe4e94507dd30b6aa528d918991b4e2db62196e1dee03f2d316e277311cfb0","gaps":[]},
+    {"id":"keyspaces/delete-keyspace","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7971f09f3023bc7423d6c4ea6a4127f247cd512e7147fd7738ace799d4c1ca80","gaps":[]},
+    {"id":"keyspaces/delete-table","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3fa6fb011db51123b7fb70c614469c2535304f49f44ec7284dc8c3cae1f38b2f","gaps":[]},
+    {"id":"keyspaces/delete-type","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:00a2609ba02760e74a62ed64c700ffafa2a2505394cebdcd691f90314c10bccd","gaps":[]},
+    {"id":"keyspaces/get-keyspace","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b6e68bcb80bf47528e96a79c2c7fdd5a8c363a7aed3b42f1eb4e71b4a6f74d38","gaps":[]},
+    {"id":"keyspaces/get-table","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9b82b57df0e6a4098ff6490b55f0499448de71184098b4f6989f0bb812c6ad07","gaps":[]},
+    {"id":"keyspaces/get-table-auto-scaling-settings","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac457e7d1e85bde9fcd581f41d00c384701d21b0770cca0849193fc122b47cd9","gaps":[]},
+    {"id":"keyspaces/get-type","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9986bec2bbad857f4d0aec44d9228fdf977bee8fd302b54f1cba111f832f6059","gaps":[]},
+    {"id":"keyspaces/list-keyspaces","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e1554744249cb10be240c9028dd2e567f0552b1b2dec069b531c72eaead49510","gaps":[]},
+    {"id":"keyspaces/list-tables","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2d64d1cba0e3eef22c3f08215d5432cac481743c5e6aaa948b3a29568728a6d1","gaps":[]},
+    {"id":"keyspaces/list-tags-for-resource","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:1f5358c2159b783162716f48f317f7f6979bce6bf274d4df182dc96319190833","gaps":[]},
+    {"id":"keyspaces/list-types","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2bb6e0c0fb055b5cc03255ad5f39ef1713416dd97695a46365bc39c354d468cf","gaps":[]},
+    {"id":"keyspaces/restore-table","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b837bf49429e13825f87b31d0fa84ae237abc4a9d42a4e397bdcbc6c5491431a","gaps":[]},
+    {"id":"keyspaces/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1db7e98f26b1c4f94d08ec0b18c3fd88b812e1d2b5474c41c894e6968062e9b7","gaps":[]},
+    {"id":"keyspaces/untag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1e38f76970ebde449082a4aecadbdae7ad095c4e39049d55d0d6b2c41b96b9ba","gaps":[]},
+    {"id":"keyspaces/update-keyspace","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bb7b06ee47ac527b2591578260116d6274f01b3ba2693d55703e19e689d53fe8","gaps":[]},
+    {"id":"keyspaces/update-table","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ad77f49dcee083cff3b9f76a8af59bd93bd8713de4b9bbcf68080b44520b0456","gaps":[]}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "datapipeline",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"datapipeline/activate-pipeline","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:69e2aa46b90142df785bc775d927d6dc8f2e0e9da941e0ec11d5bee57f75701e","gaps":[{"id":"full","reason":"終了コード 252 で終わる"}]},
+    {"id":"datapipeline/add-tags","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:943a563b51fc4a3c918a591d26c61004c67995476bb82509649e80268f99f15b","gaps":[]},
+    {"id":"datapipeline/create-pipeline","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9aceb92e2b43d554746a0cb591e0624a80b4cef732f27bb34aa75a17a0c189b0","gaps":[]},
+    {"id":"datapipeline/deactivate-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e7874ccb935b702108b6cadb58a257055591e0d95960c5c03f0986e95ca9a7fe","gaps":[]},
+    {"id":"datapipeline/delete-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f24b26f5d331135718ef18404782f7e90a27810f014432828580ffd39db94a69","gaps":[]},
+    {"id":"datapipeline/describe-objects","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:57146ce3bbae33c7c6186e0685e7e5046435f270917f92affb80d3e74216f1a4","gaps":[]},
+    {"id":"datapipeline/describe-pipelines","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e2d444f2d93f48de3063964cef8f5b5732ab0b423d230ba6fa50122c5d0d91be","gaps":[]},
+    {"id":"datapipeline/evaluate-expression","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:71d8d8484ee7d6952c2347ddb700803a83458d2939089fae2f1262aa9e63ffa8","gaps":[]},
+    {"id":"datapipeline/get-pipeline-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:035061cb886edc2fbf3aa8835436370662415b435abd6ebaf1a7e5efc7d1f715","gaps":[]},
+    {"id":"datapipeline/list-pipelines","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:92dd5195fa761f5868580b55ab1e355940bb5f51bdfa22fa6c2a3f11bcf99eca","gaps":[]},
+    {"id":"datapipeline/poll-for-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:72d861bcd215f1a2f9106e16113a0f04ea56e04ec3d741b3e079b3029bc36d32","gaps":[]},
+    {"id":"datapipeline/put-pipeline-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:322b72a18565cceec8fbed3a2e36e48776d82103985a59ae29c90a9f6097075f","gaps":[{"id":"error","reason":"終了コード 255 で終わる"},{"id":"full","reason":"終了コード 255 で終わる"},{"id":"input-json","reason":"終了コード 255 で終わる"},{"id":"required","reason":"終了コード 255 で終わる"}]},
+    {"id":"datapipeline/query-objects","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:59705757566f41b0e028d5d7704b3540259066bae4c9d2695907d21e99ee44e0","gaps":[]},
+    {"id":"datapipeline/remove-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5f5e2e938c55c0202a3a83983de8351454bb85916ec717ac07ee0f7ff1755a61","gaps":[]},
+    {"id":"datapipeline/report-task-progress","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:015056376d80e09e839b890dc52fee5ae32b0d886291d2772e36d1cef1cfe786","gaps":[]},
+    {"id":"datapipeline/report-task-runner-heartbeat","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c193d308fb87c6bbaffb3a57caf538048ba486e751a3db550084c5d8599b9d28","gaps":[]},
+    {"id":"datapipeline/set-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2526db545d334bb5642ded792bbcebb1bf3527c876bbf1293cf876e06ba57c6b","gaps":[]},
+    {"id":"datapipeline/set-task-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:db839648c1ec0633fe5b61ac6dcfdb4c6a86421134c5bfe088aa852a41f8fde8","gaps":[]},
+    {"id":"datapipeline/validate-pipeline-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b82d8c686a9e15367f926940a4f77688fe2026e5a6851148ce19c27546bedf77","gaps":[]}
+  ]
+}

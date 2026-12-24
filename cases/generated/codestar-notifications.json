@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "service": "codestar-notifications",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"codestar-notifications/create-notification-rule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4b91827ed7cecde8a17b874694fc078ec89a6a964a325c905bb0f7f279107cbb","gaps":[]},
+    {"id":"codestar-notifications/delete-notification-rule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b7cc0af4d7bf2aa0f4138694f3ab829632b527d4f6d3e4e7abf02d547d463f64","gaps":[]},
+    {"id":"codestar-notifications/delete-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:024a38487bd5d7f4c42861db54b402d0de32b6d19dfd7c7cd63ba037e08b725b","gaps":[]},
+    {"id":"codestar-notifications/describe-notification-rule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b79305fdaf7da11629d5b939d3e8ae965640232a6275b53a85fca1c4f3c32fb6","gaps":[]},
+    {"id":"codestar-notifications/list-event-types","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:660808007a66b743b3b50257518cab8b39235593e6d8bbb8646d558069c09673","gaps":[]},
+    {"id":"codestar-notifications/list-notification-rules","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d1071b2860e2a9f94232e6f5c14be6bafb683559959e436523de333467262cbb","gaps":[]},
+    {"id":"codestar-notifications/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4093aebdff23befa5d2b4cc55ace2099d93cad38aba441a7e7b2b589cdbfea0a","gaps":[]},
+    {"id":"codestar-notifications/list-targets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:245750413970a52179350f3707b3a09d7737f53fb45c684ef587e39258ccebd4","gaps":[]},
+    {"id":"codestar-notifications/subscribe","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3c4e9b61d6f27c7bf3cd753b07ef2dd40282f1ef6519588e18172c8f26bad06a","gaps":[]},
+    {"id":"codestar-notifications/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1b347369e49414f8d38f40c18aa13487959638560f0ee722c0b79a7984fab200","gaps":[]},
+    {"id":"codestar-notifications/unsubscribe","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:72f216fa92546ee8d6efcb02117ed1c3020c771fb4a48f48e6e61b2e9634502f","gaps":[]},
+    {"id":"codestar-notifications/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cb6379a20f194c550e3834d9ceba2944a4b791fa741b6cfc24647014f6b36a3a","gaps":[]},
+    {"id":"codestar-notifications/update-notification-rule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ef9a9b20d22877b4c3cbc6fd98001c2839aa002090a1b01b0b60ecf564419ab2","gaps":[]}
+  ]
+}

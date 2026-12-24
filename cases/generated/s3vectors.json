@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "s3vectors",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"s3vectors/create-index","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:709d6dfb69845747a2ca0a91d28bf9efcbae12b3d61f524af1876d5965324f0d","gaps":[]},
+    {"id":"s3vectors/create-vector-bucket","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:df3e94575699242f7ca26d51efe32d11cca0c1e472f2d660ab1e28903283f635","gaps":[]},
+    {"id":"s3vectors/delete-index","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:c1af4b0b977a47ed204690e855b6eb78085170891ddc7f9dd3a040e11afe289b","gaps":[]},
+    {"id":"s3vectors/delete-vector-bucket","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:de07db5b2c6eeae5ea70a4701b1dfbcac21dcca3755274e14927664b09b0af52","gaps":[]},
+    {"id":"s3vectors/delete-vector-bucket-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:a4d9083e59f021a0ce42c80064fe30b5a97a46c87b3ef2387e8816a928fe1469","gaps":[]},
+    {"id":"s3vectors/delete-vectors","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b08a436010375ba4662d3bef245650dda6d729cc6be43bd2e61315d5e9da93e9","gaps":[]},
+    {"id":"s3vectors/get-index","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:c12c64c4e45c156d4de73bc270059a2bd16e80a0b3327a42d4275e0fe3586374","gaps":[]},
+    {"id":"s3vectors/get-vector-bucket","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:31222455b6eae939b68d703fd406c46c9d73337c6ec24d72f0a7d921b9c622e4","gaps":[]},
+    {"id":"s3vectors/get-vector-bucket-logging","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8eb8c18678c78afc6e4763f4faecfb542d281ed4ecc7256804d1a70192e1f525","gaps":[]},
+    {"id":"s3vectors/get-vector-bucket-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:b4c933abdfe3461a25817342f4f0789bddd96062ad2ad7672a2dc1d2faae5485","gaps":[]},
+    {"id":"s3vectors/get-vectors","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:253c81abadde620a1d51c7bde0d55250ceca78c4c9a847c1d3a5a3c0ae0afa16","gaps":[]},
+    {"id":"s3vectors/list-indexes","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:a2b3631bdcde3528fe42da06c218ca2cc6ff23e4651628c1a7574d3e1776e5a1","gaps":[]},
+    {"id":"s3vectors/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fa5a96777156f87a15283a53d452e2e683955dbc4531990194fd3d02d12e028d","gaps":[]},
+    {"id":"s3vectors/list-vector-buckets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:dde70afcc95db86a868544b64bb38933976f67927af74c9413be222369e2abef","gaps":[]},
+    {"id":"s3vectors/list-vectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:069a5612ba9dc0dea6be6d46aff158cacc28ea3346cdbc61d7e2a5055bbaef54","gaps":[]},
+    {"id":"s3vectors/put-vector-bucket-default-index-mode","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:379617483056fe691f7eafaba3563e869fd8f0872a65d06580b66b4d7f4f99a4","gaps":[]},
+    {"id":"s3vectors/put-vector-bucket-logging","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eb8d0874e8cbbe2b2342fe2d83bddd8dbcfcbab44209bc45e6661cc21430dbe9","gaps":[]},
+    {"id":"s3vectors/put-vector-bucket-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2f955f4a583984bed85438a68fe1485aecef29e107a2f482cf7cb37487c52265","gaps":[]},
+    {"id":"s3vectors/put-vectors","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fb3fe99a642b41b4ed29dc959dd1a97b6f8d01a43c67ff91ca35666b9077707e","gaps":[]},
+    {"id":"s3vectors/query-vectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:39f9c63063e8f04f0e9674969faaebe7891d245be664ed3681d30f798a686cea","gaps":[]},
+    {"id":"s3vectors/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c448dddf6687d015a32dffedd8421fde6821b90c52345e9296a87b74c3fc7bc1","gaps":[]},
+    {"id":"s3vectors/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:68718eaf9f8344d9b46bb656bfb3e765bc561f08a2133acfb9360205ddb9313c","gaps":[]},
+    {"id":"s3vectors/update-index-mode","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:39a74c3400c936bcea533a16993400ee4b6ed6916b30e1d2009526b4f98e978e","gaps":[]},
+    {"id":"s3vectors/update-metadata-configuration","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:91c1539a03a9446dae2e55490a74a53d539ab4376cdec18ad2fb333cf34d26c5","gaps":[]}
+  ]
+}

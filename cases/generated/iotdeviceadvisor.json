@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "iotdeviceadvisor",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"iotdeviceadvisor/create-suite-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:753f36f38188d4d97fb17f9e027e39b43ed51cf5dc3df74e517a2c5889c5c4cd","gaps":[]},
+    {"id":"iotdeviceadvisor/delete-suite-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea486ec00ad4416bab400bfda6f74ae13379e9cd0500997ce638a1d7044d9c15","gaps":[]},
+    {"id":"iotdeviceadvisor/get-endpoint","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:74e861e504a53e5aaafd7e59dd2c9b50197ec2e595b697fe6a98065141bbdb33","gaps":[]},
+    {"id":"iotdeviceadvisor/get-suite-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7ac4e84f9efce57fba01d002577b570a0cd283e877e67dd0160d11fb2cbf1349","gaps":[]},
+    {"id":"iotdeviceadvisor/get-suite-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:68d3cf6622257f0e65f8008c71aea4b7d11940509302c78bbca7b8dc273845c9","gaps":[]},
+    {"id":"iotdeviceadvisor/get-suite-run-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:29d37ccf280d034a3a998134b191e8ba212952d2f5a27df3e5c3cfe0854d53d7","gaps":[]},
+    {"id":"iotdeviceadvisor/list-suite-definitions","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:9dbfc0c08e8ee7b55bee0c8cbf89c8197dfe6bef55c066e62d06851cfdbaca96","gaps":[]},
+    {"id":"iotdeviceadvisor/list-suite-runs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:2a49024c02595cf2872d3689cdc2f21a4543e050e843b6a7a771e322124b0a25","gaps":[]},
+    {"id":"iotdeviceadvisor/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:89789065acb7f638b9b989e824dcbb7c5ea30348d54e820810d4911c98d1476b","gaps":[]},
+    {"id":"iotdeviceadvisor/start-suite-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ae80986db5cb659e54dab0455d371f73cd717d70f5c01f11c4e3fb9f5678b325","gaps":[]},
+    {"id":"iotdeviceadvisor/stop-suite-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:be5ec40cc8136943f4bc074e8ad770e5f92474c000c403ae40f74f089cccd6b0","gaps":[]},
+    {"id":"iotdeviceadvisor/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c2cbb029ff6f51d60ffa50612268a765c5715c8e2e26cd0f37f0664b906c30c5","gaps":[]},
+    {"id":"iotdeviceadvisor/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9acd5af513cf5d7b01b161e466379ef7cd42ba1ed427d760a84066fa3b6ff2fb","gaps":[]},
+    {"id":"iotdeviceadvisor/update-suite-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dceda7a39b1c4f9c3f2a0a16237966dfda258c591d3e55a89b30ff297c664557","gaps":[]}
+  ]
+}

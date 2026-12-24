@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "arc-zonal-shift",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"arc-zonal-shift/cancel-practice-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30b7d809c62bc8c0ac425e18114f6203c5ef26356654b96840a864d517e643bb","gaps":[]},
+    {"id":"arc-zonal-shift/cancel-zonal-shift","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:189d4aae7b4e9e70c780e59218e4e9d696010da5f367a4adf489d07526c8030d","gaps":[]},
+    {"id":"arc-zonal-shift/create-practice-run-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:38ed2fb20678e7fb74f387520b8329890d5a3404b4a593be624de833e885fafa","gaps":[]},
+    {"id":"arc-zonal-shift/delete-practice-run-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6b1f9914b02f567e22814fc77ef0ccd1793563bd8d40c882e1b47fada31dbe83","gaps":[]},
+    {"id":"arc-zonal-shift/get-autoshift-observer-notification-status","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:64ec6708822e09dcfbd6bba6eb8bbb54266e8016ce6f49ae59a625ef20751479","gaps":[]},
+    {"id":"arc-zonal-shift/get-managed-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac0c22c2bdd093096ad1e27c44d6da090cc3ff897966c4ba2328dd84a47fa5d3","gaps":[]},
+    {"id":"arc-zonal-shift/list-autoshifts","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e725e99345feef21e050f8a51cf10051f6422e506e8a107c1c8f6fbfe07f06d2","gaps":[]},
+    {"id":"arc-zonal-shift/list-managed-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:185929aaf2b4cb61abad14093521437f78e70c90397d65bb5366b79fafafd244","gaps":[]},
+    {"id":"arc-zonal-shift/list-zonal-shifts","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b2c2071d5b9d4153015ab9a722e59a27a14eed125feffb24318e2776cc9b8c4d","gaps":[]},
+    {"id":"arc-zonal-shift/start-practice-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0c0f6a051046a64779dccd84b3101c2139f979b01753e59d6732ac8492f0a6b4","gaps":[]},
+    {"id":"arc-zonal-shift/start-zonal-shift","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:721be896eb8908f0aba5565d9937307ec82ef9ad8c2bd574d82eb18f69e051f6","gaps":[]},
+    {"id":"arc-zonal-shift/update-autoshift-observer-notification-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7a1112d1e6042f1dcd3a9a0b7901aaec3b2f9c8dccf3cfba1c9142db83ca0c60","gaps":[]},
+    {"id":"arc-zonal-shift/update-practice-run-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a1ccd72df27c33d97223f3589975020a6f8d8f0a599a37532b17dc06e71d16f2","gaps":[]},
+    {"id":"arc-zonal-shift/update-zonal-autoshift-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6eeb6624d9244addea6b79221f08fc4786da1440be1476d771ab2fca04765412","gaps":[]},
+    {"id":"arc-zonal-shift/update-zonal-shift","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b3f6e70da2e1269c7bbc1d2d8fcabca0c9922bb01e75dccf37a51e78ea9c6bdb","gaps":[]}
+  ]
+}

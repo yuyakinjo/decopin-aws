@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "mpa",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mpa/cancel-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4bb4adf23dfa8d187fa325df77843903fe46b6779e74ba51cca6afeb0a4488b0","gaps":[]},
+    {"id":"mpa/create-approval-team","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:32be648c4cf241231e50a897074044f1c58c880efe82d10ede2151c43f6c863d","gaps":[]},
+    {"id":"mpa/create-identity-source","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9938212b7870261f9f36e090f6109c88035cac6f84820a6f8707181cb9c56a9d","gaps":[]},
+    {"id":"mpa/delete-identity-source","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a14c4e10a6e15935e2ee5f8ac8e3437216ca2349dd9f9c103a9ef5c98b7c0551","gaps":[]},
+    {"id":"mpa/delete-inactive-approval-team-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8ffd0b344c36be557414d7dd6dc9047898eaa469b79499e0bd9232378d61fab9","gaps":[]},
+    {"id":"mpa/get-approval-team","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea370718c36476a9fc17add12c76dea38a5b1ccce291599518295162ce38d615","gaps":[]},
+    {"id":"mpa/get-identity-source","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b074ef625ec6ff6acfddb65f92734a6ad2aa8b97119fe3d9001499d9eb3a9a69","gaps":[]},
+    {"id":"mpa/get-policy-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:88fefc94d4406c6182c2bcae98348b7eac14a7c5fbfcc5919e5b7ea07524137c","gaps":[]},
+    {"id":"mpa/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5749ab97ee2006a224112c3895e6a26686ba4a99351831566128e3218b2adc94","gaps":[]},
+    {"id":"mpa/get-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5851a6ff9c56d6f5f4908e14023179f2fec079779e628de98145e2be0cca73cf","gaps":[]},
+    {"id":"mpa/list-approval-teams","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:4c6477f6d622d81986e93f1c280fe0a3832a1194c3a5eef649ccef9cc909e24e","gaps":[]},
+    {"id":"mpa/list-identity-sources","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6ea9f56668f876fb200aa08b897fc2ae456db136bcc80127980bfb3861725ef5","gaps":[]},
+    {"id":"mpa/list-policies","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:91cb14c70d806cc4a7719a22cf03d175c7948343321c513a88da376c53e0befa","gaps":[]},
+    {"id":"mpa/list-policy-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:42aaa489a097f6a29df012c05e463ce0b7526dd7de61250e28410f2b7788d17c","gaps":[]},
+    {"id":"mpa/list-resource-policies","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9c653c16330c252527ca93d44bee5e8932988986cf603d10f03ad98c5eb7a012","gaps":[]},
+    {"id":"mpa/list-sessions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:be5eebf23a7540dc2ad7ca836bd6a851cc053c09ce4d05e0ef73ef8cb02f863f","gaps":[]},
+    {"id":"mpa/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1007253e245e6fbe53a4661f820ba4133860ee7fd482293d79b96e9e8a98d45c","gaps":[]},
+    {"id":"mpa/start-active-approval-team-deletion","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:07194dc157824d9e18ed94776828932c4400ba07679f3c0c585dfd68989b2242","gaps":[]},
+    {"id":"mpa/start-approval-team-baseline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6f24f2e72c6f1d8cb8c2da5c98a7a78a49816605c7727645d8eef40cf59575eb","gaps":[]},
+    {"id":"mpa/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4a1c7ee2856d784a3f4bef6851dde7fc84108c36f9b28513b30247ccba47be2f","gaps":[]},
+    {"id":"mpa/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d2a94f3ce66fd757d9329032680c75018a358a2178994e5773118e95dbc19f84","gaps":[]},
+    {"id":"mpa/update-approval-team","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d344872fb6104a15a077fa17d30f87923d6e0c7120cea7bebd2bc980b4d6527a","gaps":[]}
+  ]
+}

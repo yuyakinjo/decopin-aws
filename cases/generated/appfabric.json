@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "appfabric",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"appfabric/batch-get-user-access-tasks","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:07e97c4dae71dd8a83f83b72358aadb8104526d21bfd9400d0d0710ad07ac92b","gaps":[]},
+    {"id":"appfabric/connect-app-authorization","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9ee8ea1f614b35bee69ebae9792c790a4c18d45abad4a401aa79fbd56058da18","gaps":[]},
+    {"id":"appfabric/create-app-authorization","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4605611dbe8e0dd1511e22150ccef825e6f51bc4e1c2ceed15f1b3e10069207a","gaps":[]},
+    {"id":"appfabric/create-app-bundle","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:3ec71dbcbb7575b36449a7381d3e1a6f24b1096fa61d8013b80b6d2cf0e819a3","gaps":[]},
+    {"id":"appfabric/create-ingestion","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8a98c7f6e185372446bbc540d406e9775b0826a5c538566a066bbc9369e10a02","gaps":[]},
+    {"id":"appfabric/create-ingestion-destination","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:088bcdd3f68eb7026a50af1d0ce19d732bd213451188d1ae6ceb36dcb7687ee1","gaps":[]},
+    {"id":"appfabric/delete-app-authorization","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3d692505501440ab8ba5e11a419aa8e95b7608c19ee22ef3d374700e8dfddead","gaps":[]},
+    {"id":"appfabric/delete-app-bundle","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9ebd4dbd6fbe700e6894a157af77494a6bd4e0146bae3c8351099e1160a7b7c4","gaps":[]},
+    {"id":"appfabric/delete-ingestion","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:360e6fc60931278fc75cec4ac6d844d5f0d7ef3582fc73c14cb4278bd010e80f","gaps":[]},
+    {"id":"appfabric/delete-ingestion-destination","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dc92871e388b17e7ba0c01296a5311be176b90e7458c65715fa42658553a86a3","gaps":[]},
+    {"id":"appfabric/get-app-authorization","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c80b69cb46764f748d2deba5557e27de6b9f0ea1c5acb8b29e7233a70632e25d","gaps":[]},
+    {"id":"appfabric/get-app-bundle","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7c7e015b89fb0ccdc548603450163dd8737faa3e8eb3de516022856e8fd1bcf8","gaps":[]},
+    {"id":"appfabric/get-ingestion","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1b476aeabab4f769d34fe5615344dc89c7a9dadbce75581db8a086e388dfe3fe","gaps":[]},
+    {"id":"appfabric/get-ingestion-destination","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d4406a2e78effbb2c86be5a5dd744bcfe998e24429621db3a1717460a0e674b4","gaps":[]},
+    {"id":"appfabric/list-app-authorizations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ea9e056d823db6e5acbb40d82ad28655943a1c5d687fdc935acd0ab5cbdee09e","gaps":[]},
+    {"id":"appfabric/list-app-bundles","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:392efbcfbb3724cc7889d86d5be949aa3f3099794a7266cdca1cc4c782564f86","gaps":[]},
+    {"id":"appfabric/list-ingestion-destinations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:dcb65b96b9bf1c78248192afb5d0254ebc50401322b218c6907201364160d018","gaps":[]},
+    {"id":"appfabric/list-ingestions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fd2ecb496225b060a49707257378d735b056d2f38f1240b083df29d0daaaad64","gaps":[]},
+    {"id":"appfabric/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:822a326690a3a69d8cfcdee19b1d52af20e640dafbd7380ae70bef6d9837ffce","gaps":[]},
+    {"id":"appfabric/start-ingestion","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1e43776c1a0c94a13a218fd4cd297f9636a201a44d596020000064ae54e41c03","gaps":[]},
+    {"id":"appfabric/start-user-access-tasks","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27ecae027fe6fcd412851c8f9291fad7f532adb6dcc5afca5956a1f3da3d5960","gaps":[]},
+    {"id":"appfabric/stop-ingestion","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9227e08d105879cddce3a6b8bc2f2c9ff74112eef4888f4e3443bbc91d959d36","gaps":[]},
+    {"id":"appfabric/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:87e171c840afc0a8dc63dc097bdeb66803c35b9fa623162584abaadd91222a48","gaps":[]},
+    {"id":"appfabric/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dfdbb1aef5bdfe3bb9134f92765dc8a1a9465939ef1036fca04f1c5bbe1b1e0b","gaps":[]},
+    {"id":"appfabric/update-app-authorization","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bde9bcb78ff20b6475857e52aa9c5dd4e3b4279ee9b3277d13ccb784d55ac473","gaps":[]},
+    {"id":"appfabric/update-ingestion-destination","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e925027fd827dd82bf5e41effee01621446c9b2e698e57d6246d379b8c73be54","gaps":[]}
+  ]
+}

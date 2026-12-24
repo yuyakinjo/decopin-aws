@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "service": "supportauthz",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"supportauthz/create-support-permit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4f3e930928f24c850f75abc6d056acbd327562437e7a5241a22696afbc9db4e3","gaps":[]},
+    {"id":"supportauthz/delete-support-permit","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8abbffe758df3e22e214f561de71987f1831d2be8a60252cc355bcdfbde0492c","gaps":[]},
+    {"id":"supportauthz/get-action","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7ffb70696ebf3d273f3ff805f6df4248c21092a284fff43cd16cf9e6d687f406","gaps":[]},
+    {"id":"supportauthz/get-support-permit","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cc09aefd46cdbc3a8a567e7ba110d2bff1af1aafc35bfdcdfa7709bf8c47050e","gaps":[]},
+    {"id":"supportauthz/list-actions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:bd1348c12028f3a18927c4ec41cce72be8b78ba2818437b789cbd49636bcb0c8","gaps":[]},
+    {"id":"supportauthz/list-support-permit-requests","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:1d7b966cde96bbbff2bd4fa4d02f06efb21e78b7c282399a6acd7e87e02f5750","gaps":[]},
+    {"id":"supportauthz/list-support-permits","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:686f40f5869887bc0588aaa8e4246934957087c48bf530b34c39907805ff9388","gaps":[]},
+    {"id":"supportauthz/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac67ddc2c7757f64ffbc2ddb5a1d552bf4c06ed5b3ad2f42c85597086f59d687","gaps":[]},
+    {"id":"supportauthz/reject-support-permit-request","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:87cb1482f87fcc950f2d0c915aadf28acc7f638938e397700d7b2fc1e23399e6","gaps":[]},
+    {"id":"supportauthz/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a9e51ae5d7561c4e05121b3c7a99ebbca10746fe66b71c593c9372649f12b70f","gaps":[]},
+    {"id":"supportauthz/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a958ce024632ce2b571229b4769e430b144ef280b7e53223af61a22e9ff886a1","gaps":[]}
+  ]
+}

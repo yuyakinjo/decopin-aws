@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "bedrock-data-automation-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"bedrock-data-automation-runtime/get-data-automation-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:420d30e17dc6a73479c4c232480544876c4b2bd807f6eec8098e542c44f4c400","gaps":[]},
+    {"id":"bedrock-data-automation-runtime/invoke-data-automation","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9e104489b044d99421ce3fb32890c8a34123c6826a7e5ae6c9851779f2282b4e","gaps":[]},
+    {"id":"bedrock-data-automation-runtime/invoke-data-automation-async","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f82fdb0f2c7335b751cd416e3706ffe52ab6dfed91247f5323b9a206f4a77883","gaps":[]},
+    {"id":"bedrock-data-automation-runtime/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b997773924c2698c3e2f287159e972976e0dd18d49a76b6e867e800a2cfc4432","gaps":[]},
+    {"id":"bedrock-data-automation-runtime/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:af29ec0f239f08d7716e2161c9f21eb0b607afb588968ef48a8a73580e34a146","gaps":[]},
+    {"id":"bedrock-data-automation-runtime/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04081c48eab98dcb952691762be59c880c053d5da1fe4947bf647e508316d456","gaps":[]}
+  ]
+}

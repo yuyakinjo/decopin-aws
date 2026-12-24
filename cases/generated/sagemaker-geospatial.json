@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-geospatial",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemaker-geospatial/delete-earth-observation-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1ae27466cfd830e60fcdf6880e1aa30c11adee96eb1227149461c747271e8155","gaps":[]},
+    {"id":"sagemaker-geospatial/delete-vector-enrichment-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:43bd04a1c6854d2ada6b9db82728a1935951687c192b4763e21a53ba16d8003e","gaps":[]},
+    {"id":"sagemaker-geospatial/export-earth-observation-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:76c039df7799743c3f611a54f11e526e69b37c3efd7cf12202ec85fafcd16ae8","gaps":[]},
+    {"id":"sagemaker-geospatial/export-vector-enrichment-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a2912d9845fec195e682adbdbd99faa1216860189e5b938d4904de72d2f391c3","gaps":[]},
+    {"id":"sagemaker-geospatial/get-earth-observation-job","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","error","missing","skeleton"],"digest":"sha256:d987e1c9dd6b29f9eadfa779873e4905b3763658ececb5261562de780e899a1f","gaps":[]},
+    {"id":"sagemaker-geospatial/get-raster-data-collection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a8142fabb7c371aa7db8b16cc14252531bdf70aca9193443fc6df80c35e0e7d5","gaps":[]},
+    {"id":"sagemaker-geospatial/get-tile","cases":["required","full","no-flags","error","missing","type"],"digest":"sha256:aaf861b2bf8d3e3de50cfe1fee6633341269d6e216640164530eeb0a257569fb","gaps":[]},
+    {"id":"sagemaker-geospatial/get-vector-enrichment-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d58aa314375c8d6b818590efe6544155ae2b2b2812a0a3f9e43d02dae5b49ac","gaps":[]},
+    {"id":"sagemaker-geospatial/list-earth-observation-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:22b8b6a3b0ec8aaa1cc01a45906bef00921f5d6984526d93a96a93abcb0b68c0","gaps":[]},
+    {"id":"sagemaker-geospatial/list-raster-data-collections","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:92018c704593ec36565043f8e96dfdb76c7a538d34cd449b2b643d6bb4400bc7","gaps":[]},
+    {"id":"sagemaker-geospatial/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3c6f7b3fa1f92d13b61f8f2c90c321ebae7d7a66a0b252eab5358d27ee1cc323","gaps":[]},
+    {"id":"sagemaker-geospatial/list-vector-enrichment-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:c6f98a3624fb22dd6ff24ac40f318656d3bc5114e6ad0926a71819e5bae5076d","gaps":[]},
+    {"id":"sagemaker-geospatial/search-raster-data-collection","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8419bf533afefb9b54e149a8f57dde773dd529882def27fb792c0c5a4b51a245","gaps":[]},
+    {"id":"sagemaker-geospatial/start-earth-observation-job","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","error","missing","type","skeleton"],"digest":"sha256:60cfc08416d51c9b4bb98d299d1881706faea8986d19b76126b8becb789bfd29","gaps":[]},
+    {"id":"sagemaker-geospatial/start-vector-enrichment-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:73614cac21bb666c71e067bf5a148bde774334c056d9d73c090e274c67c38f75","gaps":[]},
+    {"id":"sagemaker-geospatial/stop-earth-observation-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:23757deb458d083ecbc1cbb9be8e367b1780ac11be3953c52a2bb025a073a500","gaps":[]},
+    {"id":"sagemaker-geospatial/stop-vector-enrichment-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ee14ee5514f34e4e928b129296011a3dfffd62b0973037bcaa34beb731597b1b","gaps":[]},
+    {"id":"sagemaker-geospatial/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:174493fec7c53a181765e6edcc07d732e7fe21a28b0a69643cfe63340d01a4eb","gaps":[]},
+    {"id":"sagemaker-geospatial/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:15af7d9638848a0970d7b88c6f8ec7c2e07cb953f67203759c94575275609740","gaps":[]}
+  ]
+}

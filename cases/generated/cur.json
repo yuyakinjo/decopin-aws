@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "service": "cur",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cur/delete-report-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b3e534e1145c61d0973732c9709d6eceee654bd171e8b0a91e8cfd3101bfb78a","gaps":[]},
+    {"id":"cur/describe-report-definitions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:806a5f586202dc32d508f260d81ddb904b3ec2d333e3a38e70636ed4195b8fb0","gaps":[]},
+    {"id":"cur/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e70780cabe2b2c5d7ad334729c02e967abd3f2aa04a01b94f60b3ad8ab0f3c65","gaps":[]},
+    {"id":"cur/modify-report-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f9aa4a08a099ece854518149fd9a39dca24ac4aa9d6b212ddf697f5b748b4ecf","gaps":[]},
+    {"id":"cur/put-report-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a175708946623ca3e08e27105f9ef5ec7b2c7ec79dc31cd7f050e709f7f874a","gaps":[]},
+    {"id":"cur/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f11932ae961415f4225d0a973c3aa68f23c65c033a3213b24e865a0f096296ac","gaps":[]},
+    {"id":"cur/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:581b2a20e6d8082b8b80f3258fe0499d5cdffef22eb607ba5051bba403dcd137","gaps":[]}
+  ]
+}
