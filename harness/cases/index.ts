@@ -34,17 +34,35 @@ export async function* generateAll(raw: Extracted, source: string, commands: Ite
   }
 }
 
+/** 全件を試して見つかった、API 定義からは読めない癖を持つコマンド。 */
+const ODD = new Set([
+  'budgets/describe-budget-performance-history', // 件数を絞ると aws が落ちる
+  'cloudsearchdomain/upload-documents', // --endpoint-url が要る
+  'machinelearning/predict', // --predict-endpoint に URL が要る
+  // 値を取るはずの --version が、共通の --version として働く
+  'sagemaker/wait/image-version-created',
+  'sagemaker/wait/image-version-deleted',
+]);
+
+/**
+ * 個別のカスタマイズや、トークンでの認証の影響は、API 定義から読めない。
+ * 実際に動かして、狙いどおりに働かないケースを見つける。
+ */
+export const needsTrial = (command: Command, model: ServiceModel): boolean =>
+  command.kind === 'model-modified' || model.bearer || ODD.has(command.id);
+
 export async function buildCases(raw: Extracted, source: string, ledger: Ledger): Promise<CaseEntry[]> {
   const entries = new Map<string, CaseEntry>();
   const trial: Case[] = [];
   for await (const { command, model, cases, gaps } of generateAll(raw, source, ledger.commands.values())) {
     entries.set(command.id, { id: command.id, cases: cases.map((c) => c.id), digest: sha256(cases), gaps });
-    // 個別のカスタマイズや、トークンでの認証の影響は、API 定義から読めない。実際に動かして、狙いどおりに働かないケースを見つける
-    if (command.kind === 'model-modified' || model.bearer) trial.push(...cases);
+    if (needsTrial(command, model)) trial.push(...cases);
   }
+  const silent = new Set(trial.filter((c) => !c.responses.length).map((c) => `${c.command}#${c.id}`));
   for (const outcome of await probe(source, ledger.upstream.commit, trial)) {
     const { gaps } = entries.get(outcome.command)!;
-    const reason = mismatch(outcome, ledger.commands.get(outcome.command)!.kind === 'waiter');
+    const reason = mismatch(outcome, ledger.commands.get(outcome.command)!.kind === 'waiter',
+      silent.has(`${outcome.command}#${outcome.id}`));
     if (reason && !gaps.some((g) => g.id === outcome.id)) gaps.push({ id: outcome.id, reason });
   }
   for (const e of entries.values()) e.gaps.sort((a, b) => (a.id < b.id ? -1 : 1));

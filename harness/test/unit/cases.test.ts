@@ -51,6 +51,13 @@ describe('値', () => {
     expect(new Builder(model, new Unions()).build({ shape: 'Tree' })).toEqual({ name: 'name', child: { name: 'name' } });
   });
 
+  test('再帰を止めて最小の件数に届かないリストは、空にせず省く', () => {
+    const shapes = { ...SHAPES, Filter: { type: 'structure', members: { name: { shape: 'Text' }, or: { shape: 'Filters' } } },
+      Filters: { type: 'list', member: { shape: 'Filter' }, min: 1 } } as Record<string, Shape>;
+    expect(new Builder(new ServiceModel('demo', {}, shapes), new Unions()).build({ shape: 'Filter' }))
+      .toEqual({ name: 'name', or: [{ name: 'name' }] });
+  });
+
   test('共用体は 1 つずつ、全ての選択肢を使い切る', () => {
     const unions = new Unions();
     const build = () => new Builder(model, unions).build({ shape: 'Choice' }) as Tree;
@@ -86,7 +93,7 @@ describe('ケースの生成', () => {
     expect(cases.map((c) => c.id)).toEqual(
       ['required', 'full', 'pages', 'no-paginate', 'page-options', 'input-json', 'error', 'missing', 'type']);
     expect(get('required').argv).toEqual(['demo', 'list', '--name', 'name']);
-    expect(get('full').argv).toEqual(['demo', 'list', '--name', 'name', '--count', '7']);
+    expect(get('full').argv).toEqual(['demo', 'list', '--name', 'name', '--count', '7', '--no-paginate']);
     expect(get('missing')).toMatchObject({ argv: ['demo', 'list'], responses: [] });
     expect(get('type').argv).toEqual(['demo', 'list', '--name', 'name', '--count', 'abc']);
     expect(get('error').responses[0]).toMatchObject({ status: 403, body: { __type: 'Denied' } });
@@ -95,6 +102,15 @@ describe('ケースの生成', () => {
   test('2 ページ目の応答には続きが無い', () => {
     const tokens = get('pages').responses.map((r) => (r.body as Tree).token);
     expect(tokens).toEqual(['token-1', undefined]);
+  });
+
+  test('1 ページの件数が必須の API では、自動のページングが止まる前提で作る', () => {
+    const required = new ServiceModel('demo', model.operations,
+      { ...SHAPES, ListInput: { ...SHAPES.ListInput!, required: ['name', 'limit'] } }, model.pagination);
+    const own = { ...form, bindings: [...form.bindings, binding('limit', { member: 'limit' })] };
+    const made = generate(command({ arguments: [...command().arguments, argument('limit', true)] }), own, required).cases;
+    const responses = (id: string) => made.find((c) => c.id === id)!.responses.length;
+    expect([responses('full'), responses('pages'), responses('page-options')]).toEqual([1, 1, 0]);
   });
 
   test('同じ入力からは同じケースができる', () => {

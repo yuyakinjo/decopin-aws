@@ -77,6 +77,8 @@ class Generator {
   private readonly page: Pagination | undefined;
   private readonly discovery: Response[];
   private readonly required: Tree;
+  /** 指定すると aws が自動のページングを止める、API 自身の引数 */
+  private readonly manual: Binding[];
   private readonly inputUnions = new Unions();
   private readonly outputUnions = new Unions();
 
@@ -88,6 +90,8 @@ class Generator {
     this.page = command.kind === 'waiter' ? undefined : model.pagination[command.operation!];
     this.discovery = this.op.endpointdiscovery?.required ? [this.discover()] : [];
     this.required = this.tree(this.op.input, new Unions(), true);
+    const members = this.page ? [...asList(this.page.input_token), this.page.limit_key] : [];
+    this.manual = form.bindings.filter((b) => b.member && members.includes(b.member));
   }
 
   run(): Generated {
@@ -113,7 +117,7 @@ class Generator {
   private operation(): void {
     this.add('required', '必須引数だけ。空の応答', this.args(this.required, true), [this.respond({})]);
     const first = this.output();
-    this.add('full', '全ての引数。全フィールドが埋まった応答', this.args(this.fullInput(), false), [this.respond(first)], first);
+    this.full(first);
     if (this.page) this.paging(this.page);
     if (this.bindings.has(INPUT_JSON)) {
       const value = this.outputUnions.remaining ? this.output() : first;
@@ -131,6 +135,27 @@ class Generator {
     }
   }
 
+  private full(value: Tree): void {
+    // API 自身に --page-size があると、続きの位置を指定する引数とは一緒に使えない
+    const clash = this.page && !this.page.limit_key && this.bindings.get(PAGE_SIZE)?.member;
+    const apart = clash ? this.manual : [];
+    const args = this.args(this.fullInput(), false, ...apart.map((b) => b.name));
+    // 自動のページングが効くと、応答にある続きを取りに行く
+    const once = this.page && this.manual.length === apart.length;
+    this.add('full', '全ての引数。全フィールドが埋まった応答', once && !clash ? [...args, '--no-paginate'] : args,
+      [this.respond(clash ? this.lastPage(value) : value)], clash ? undefined : value);
+    if (apart.length) this.add('manual-page', '続きの位置を自分で指定する',
+      [...this.args(this.required, true), ...apart.flatMap((b) => [`--${b.name}`, ...this.words(b, undefined)])], [this.respond(value)], value);
+  }
+
+  /** 続きが無いことを示す応答にする。 */
+  private lastPage(value: Tree): Tree {
+    const last = structuredClone(value);
+    for (const t of asList(this.page!.output_token)) if (!t.includes('[')) unset(last, parsePath(t));
+    if (this.page!.more_results) this.set(last, this.page!.more_results, false);
+    return last;
+  }
+
   private paging(page: Pagination): void {
     const tokens = asList(page.output_token);
     const first = this.output();
@@ -138,11 +163,12 @@ class Generator {
     // 受け取った値は次の要求にそのまま使われるので、入力側の長さの条件に合わせる
     tokens.forEach((t, i) => this.set(first, t, `token-${i + 1}`.padEnd(inputs[i]?.min ?? 0, 'x')));
     if (page.more_results) this.set(first, page.more_results, true);
-    const last = structuredClone(first);
-    for (const t of tokens) if (!t.includes('[')) unset(last, parsePath(t));
-    if (page.more_results) this.set(last, page.more_results, false);
+    const last = this.lastPage(first);
+    // 1 ページの件数などが必須の API では、自動のページングが常に止まる
+    const stopped = this.manual.some((b) => b.member! in this.required);
 
-    this.add('pages', '2 ページの応答', this.args(this.required, true), [this.respond(first), this.respond(last)]);
+    if (stopped) this.add('pages', '続きがあっても次のページへ進まない', this.args(this.required, true), [this.respond(first)], first);
+    else this.add('pages', '2 ページの応答', this.args(this.required, true), [this.respond(first), this.respond(last)]);
     this.add('no-paginate', '続きがあっても 1 ページで止める',
       [...this.args(this.required, true), '--no-paginate'], [this.respond(first)], first);
     const options: string[] = [];
@@ -161,12 +187,18 @@ class Generator {
         const ref = this.input!.members![k]!;
         return [k, toCli(this.model, ref, new Builder(this.model, new Unions()).build(ref, k)!)];
       }));
-      options.push(`--${STARTING_TOKEN}`, Buffer.from(JSON.stringify(start)).toString('base64'));
+      const words = [`--${STARTING_TOKEN}`, Buffer.from(JSON.stringify(start)).toString('base64')];
+      if (asList(page.input_token).some((k) => /^starting_?token$/i.test(k)))
+        this.add('starting-token', '続きの位置を指定する', [...this.args(this.required, true), ...words], [this.respond(first)], first);
+      else options.push(...words);
     }
-    // 件数を数えるのはリストだけ。map や値だけの API では、1 件に絞っても次のページへ進む
-    const lists = asList(page.result_key).some((k) => Array.isArray(parsePath(k).reduce<Value | undefined>(
-      (v, step) => (v as Tree | undefined)?.[step], first)));
-    if (options.length)
+    // 件数を数えるのはリストと、先頭の項目にある文字列だけ。map などの API では、1 件に絞っても次のページへ進む
+    const results = asList(page.result_key).map((k) => parsePath(k).reduce<Value | undefined>(
+      (v, step) => (v as Tree | undefined)?.[step], first));
+    const lists = results.some((v) => Array.isArray(v)) || typeof results[0] === 'string';
+    if (options.length && stopped)
+      this.add('page-options', '自動のページングが止まるため、一緒に使えない', [...this.args(this.required, true), ...options], []);
+    else if (options.length)
       this.add('page-options', '続きから 1 件だけ取る', [...this.args(this.required, true), ...options],
         lists ? [this.respond(first)] : [this.respond(first), this.respond(last)]);
   }
@@ -250,8 +282,8 @@ class Generator {
   }
 
   private invalid(): void {
-    const all = this.args(this.required, true);
-    if (all.length) this.add('missing', '必須引数の欠落', [], []);
+    // 冪等性トークンは必須でも、省けば aws が埋める
+    if (this.command.arguments.some((a) => a.required)) this.add('missing', '必須引数の欠落', [], []);
     const target = this.form.bindings.map((b) => ({ b, s: this.shapeOf(b) }))
       .filter(({ b, s }) => s && !b.flag && b.member && !this.pageInput(b))
       .map(({ b, s }) => {
@@ -294,11 +326,11 @@ class Generator {
     return out;
   }
 
-  private args(input: Tree, requiredOnly: boolean, except?: string): string[] {
+  private args(input: Tree, requiredOnly: boolean, ...except: string[]): string[] {
     const head: string[] = [];
     const out: string[] = [];
     for (const b of this.form.bindings) {
-      if (this.special(b) || this.negative(b) || b.name === except) continue;
+      if (this.special(b) || this.negative(b) || except.includes(b.name)) continue;
       const argument = this.command.arguments.find((a) => a.name === b.name)!;
       if (requiredOnly && !argument.required && !b.positional && !(b.member && b.member in input)) continue;
       const words = this.words(b, b.member ? input[b.member] : undefined);
