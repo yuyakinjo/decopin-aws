@@ -213,9 +213,9 @@
     {"id":"iam/upload-server-certificate","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:88b98d1339f4d38cb1a8d3c3460c1ffa5e11cccace2d1e5a397e2aab06d4c50b","gaps":[]},
     {"id":"iam/upload-signing-certificate","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b58c6a46948e36868f672ae5c9ad24ef38250867dd8f9a02899f4151d806ab34","gaps":[]},
     {"id":"iam/upload-ssh-public-key","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c0f59a0f0b2f201935b41878ee5a05f17b88b6e7da6a59a72979ef6d080b0bc8","gaps":[]},
-    {"id":"iam/wait/instance-profile-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f100ed5cdf23c42cde28733900e9175bf5b55e07bded3cdfd6f7f5c717ed4652","gaps":[]},
-    {"id":"iam/wait/policy-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5866bc5c7211deb66616702c5cc5498eb9c0a94f6b4f33d8c21616baae9ccd6f","gaps":[]},
-    {"id":"iam/wait/role-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:59e30e609fa8e6e66b3f775f6c467e39bbb184465017e70d43108ec79cb64365","gaps":[]},
-    {"id":"iam/wait/user-exists","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8c13ec737acebdb448efd3b7ce662464a907104f0495f3e40669f3492211be2a","gaps":[]}
+    {"id":"iam/wait/instance-profile-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d212d359759c1f7f16fa94901a4dee729d9b10ce01147ef9f0e7fe4bf89007cc","gaps":[]},
+    {"id":"iam/wait/policy-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8e73949eab98c06522c52b21008afb81eace83e885376588e54421b53bea25b9","gaps":[]},
+    {"id":"iam/wait/role-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6ce4f72042c9c089f51fd4ee698336610cedebe2a428cbec23cc791b97693fa3","gaps":[]},
+    {"id":"iam/wait/user-exists","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:373c7fb1c84d9e559fc10b80a50dabb9528eec09762f9abd9b462890c361fe92","gaps":[]}
   ]
 }

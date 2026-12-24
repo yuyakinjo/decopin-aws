@@ -56,6 +56,7 @@ class Raw(io.BytesIO):
 def send(_self, request):
     state['requests'] += 1
     if not state['responses']:
+        state['starved'] = True
         raise RuntimeError(f'NO_RESPONSE {request.method} {request.url}')
     r = state['responses'].pop(0)
     if 'bodyBase64' in r:
@@ -71,7 +72,7 @@ botocore.httpsession.URLLib3Session.send = send
 
 
 def run(case):
-    state.update(requests=0, responses=list(case['responses']))
+    state.update(requests=0, starved=False, responses=list(case['responses']))
     out, err = io.TextIOWrapper(io.BytesIO(), 'utf-8'), io.StringIO()
     with tempfile.TemporaryDirectory() as d:
         os.chdir(d)
@@ -88,7 +89,7 @@ def run(case):
         os.chdir('/')
     out.flush()
     return {'command': case['command'], 'id': case['id'], 'rc': rc, 'requests': state['requests'],
-            'unused': len(state['responses']), 'stdout': out.buffer.getvalue().decode(),
+            'unused': len(state['responses']), 'starved': state['starved'], 'stdout': out.buffer.getvalue().decode(),
             'stderr': err.getvalue()[-600:]}
 
 

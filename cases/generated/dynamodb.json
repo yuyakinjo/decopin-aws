@@ -70,7 +70,7 @@
     {"id":"dynamodb/wait/export-completed","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:9d09c02e4b87436e5d7d7c5315c15a884c8f5bc740c4fb4792383263d09fda62","gaps":[]},
     {"id":"dynamodb/wait/import-completed","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:a1d6692109a76eb255540ba80fada7354904b64c3d76f6bdf44fa7d11ed497a2","gaps":[]},
     {"id":"dynamodb/wait/kinesis-streaming-destination-active","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:257d05d9e0ca2a859117340f9ebd44ef6bb6aafda088fc1071cdcc1fce09b3e9","gaps":[{"id":"failure","reason":"失敗の条件を満たす応答を機械的に作れない"}]},
-    {"id":"dynamodb/wait/table-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:340d6bb4298aaa4e1a9ef5cd20fffaba7e44364874b04380d348f6fa92dccb89","gaps":[]},
+    {"id":"dynamodb/wait/table-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:92f052d4e8104374a7a7e50d4e50e1ca75beae0450d70a933b4d93a640402495","gaps":[]},
     {"id":"dynamodb/wait/table-not-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0dcf0961ab44f6998405e86ca5dbec17bf005b71b8dd704080f1557867808839","gaps":[]}
   ]
 }

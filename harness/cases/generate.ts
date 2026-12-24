@@ -268,7 +268,11 @@ class Generator {
   private error(): void {
     const errors = (this.op.errors ?? []).map((ref) => ({ ref, s: this.model.resolve(ref) }));
     // 再試行される種類のエラーは、共通機能として別に検証する
-    const pick = errors.find(({ s }) => (s.error?.httpStatusCode ?? 400) < 500 && s.error?.httpStatusCode !== 429
+    // waiter が「まだ」とみなすエラーを返すと、待ち続けてしまう
+    const waiting = (this.form.waiter ? this.model.waiters[this.form.waiter]!.acceptors : [])
+      .filter((a) => a.state === 'retry').map((a) => String(a.expected));
+    const pick = errors.find(({ s }) => !waiting.includes(s.error?.code ?? s.name!) && !waiting.includes(String(s.error?.httpStatusCode ?? 400))
+      && (s.error?.httpStatusCode ?? 400) < 500 && s.error?.httpStatusCode !== 429
       && !/throttl|toomany|limitexceeded|slowdown|timeout|expired/i.test(s.error?.code ?? s.name!));
     const response = pick ? this.fail(pick.s.error?.code ?? pick.s.name!, pick.ref) : this.fail('AccessDeniedException');
     if (!this.bindings.has(INPUT_YAML)) {

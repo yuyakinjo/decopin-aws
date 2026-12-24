@@ -86,7 +86,7 @@
     {"id":"route53/update-hosted-zone-tier","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:40983c195aae4ac6ba14ccd62ff635c666a1476cbffead9587ecf8f43ebb1ae3","gaps":[]},
     {"id":"route53/update-traffic-policy-comment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c6a556c9149e65651133f4036fe1ed463e179d920980d3bea2572184d94aa2af","gaps":[]},
     {"id":"route53/update-traffic-policy-instance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5b3ad29f0d95a971b8535e0227f6a811777adc9da5261bbbc674bb8c83ee0344","gaps":[]},
-    {"id":"route53/wait/health-check-source-created","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:b2b0c21a6b059513a0a6ba1dd765d360958a4a9f27dee8b4ac5c0e7dcb18e331","gaps":[]},
+    {"id":"route53/wait/health-check-source-created","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:a5a85e4280af994da6f5bf58b1dc25ca581110c62e80d99327f4c8f1ac5cfb52","gaps":[]},
     {"id":"route53/wait/health-check-source-deleted","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:1cec652e8725b1074f7871b55af6e5ba9c2b194811db857cdca591e815218b30","gaps":[]},
     {"id":"route53/wait/resource-record-sets-changed","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9fcc3a52d2f5f544965bdd0dc236430ceb961a13c4f85c87e011627bb7940afe","gaps":[]}
   ]

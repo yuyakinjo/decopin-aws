@@ -13,6 +13,8 @@ export interface Outcome {
   rc: number | string;
   requests: number;
   unused: number;
+  /** 用意した応答より多く通信しようとした */
+  starved: boolean;
   stdout: string;
   stderr: string;
 }
@@ -49,6 +51,8 @@ export async function probe(source: string, commit: string, cases: Case[], jobs 
 
 /** ケースが狙いどおりに働いたか。違えば理由を返す。`silent` は、通信せずに失敗するはずのケース。 */
 export function mismatch(o: Outcome, waiter: boolean, silent = false): string | undefined {
+  // 応答が足りないときも終了コードは 255 になり、意図した失敗と見分けが付かない
+  if (o.starved) return '用意した応答が足りない';
   const expected = o.id === 'missing' ? [252]
     : o.id === 'type' ? [252, 255] // 整数などの型の誤りは、argparse より後で見つかり 255 になる
     : o.id === 'failure' ? [255]

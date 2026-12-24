@@ -129,6 +129,13 @@ describe('ケースの生成', () => {
     expect(body('failure')).toEqual({ choice: { a: 'BROKEN' } });
   });
 
+  test('waiter のエラーの応答には、待ち続ける条件になるものを選ばない', () => {
+    const waiting = new ServiceModel('demo', model.operations, SHAPES, {}, { Ready: { acceptors: [
+      ...model.waiters.Ready!.acceptors, { matcher: 'error', expected: 'Denied', state: 'retry' }] } });
+    const { cases: made } = generate(command({ kind: 'waiter', id: 'demo/wait/ready' }), { ...form, waiter: 'Ready' }, waiting);
+    expect(made.find((c) => c.id === 'error')!.responses[0]!.body).toMatchObject({ __type: 'AccessDeniedException' });
+  });
+
   test('条件の式を段に分ける', () => {
     expect(parsePath('A.B[].C')).toEqual(['A', 'B', '[]', 'C']);
     expect(parsePath('A[-1].B')).toEqual(['A', '[]', 'B']);
@@ -141,9 +148,10 @@ test.each<[Partial<Outcome>, boolean, string | undefined]>([
   [{ id: 'pages', rc: 0, unused: 1 }, false, '応答が 1 件使われない'],
   [{ id: 'error', rc: 0 }, false, '終了コード 0 で終わる'],
   [{ id: 'error', rc: 255 }, true, undefined],
+  [{ id: 'type', rc: 255, starved: true }, false, '用意した応答が足りない'],
   [{ id: 'full', rc: 'KeyError: x' }, false, '終了コード KeyError: x で終わる'],
 ])('試し実行の判定: %p', (outcome, waiter, expected) => {
-  expect(mismatch({ command: 'demo/list', id: '', rc: 0, requests: 1, unused: 0, stdout: '', stderr: '', ...outcome }, waiter)).toBe(expected);
+  expect(mismatch({ command: 'demo/list', id: '', rc: 0, requests: 1, unused: 0, starved: false, stdout: '', stderr: '', ...outcome }, waiter)).toBe(expected);
 });
 
 describe('目録の検査', async () => {

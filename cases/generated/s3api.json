@@ -121,9 +121,9 @@
     {"id":"s3api/update-object-encryption","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ce2a26728a452a19e3779155fd179e321c99933fdf7910a5d43ab77119de6af4","gaps":[]},
     {"id":"s3api/upload-part","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:41bc4227ab99ff6bd92c456befb742533ee5cefb15604aeb8bc1c3d8c052769d","gaps":[]},
     {"id":"s3api/upload-part-copy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ad39315e404482e54429ddaddec090d157db583d23381b62375d234e062b57cb","gaps":[]},
-    {"id":"s3api/wait/bucket-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:325b3804341f4ef2a134b29943e5cffe01e8108066fff17625c5407b4f624471","gaps":[]},
+    {"id":"s3api/wait/bucket-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e31f9a5598d50efbd187f80515232750af2b0f2d456be1aa04f92ae59a7b2388","gaps":[]},
     {"id":"s3api/wait/bucket-not-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b93379d1f8fb917c9cd2512b63e61c6a09b3154ce8dfcc5b464f20b8f0a95d19","gaps":[]},
-    {"id":"s3api/wait/object-exists","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2098676e349e1900e583da1f8951ef9d28ee1e6975e629448e32fe427f4d047c","gaps":[]},
+    {"id":"s3api/wait/object-exists","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:955f779f4ab5226027632aac6f5961ebf5446345a02b5810ae3fee47b837e070","gaps":[]},
     {"id":"s3api/wait/object-not-exists","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:df7611a6dbcd2c74505d99b449b61b060e11140a447c24c6792656f0df35769d","gaps":[]},
     {"id":"s3api/write-get-object-response","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e598fe681d3fbe17fb5320c45388caff20438f28a9592b59c90370fcec7002dd","gaps":[]}
   ]

@@ -66,7 +66,7 @@
     {"id":"cloudwatch/update-otel-enrichment","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:dd3181fab6e59e43ea312e03bae9831466d25a0ef04c0f2ae767dd323b2d26e4","gaps":[]},
     {"id":"cloudwatch/update-resource-metrics-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cca5fe3c4b5f7f4383d29c2acd10d7807b27252c02d64fcd41607c41997b0fd1","gaps":[]},
     {"id":"cloudwatch/wait/alarm-exists","cases":["required","full","input-json","page-options","error","type","skeleton"],"digest":"sha256:b91f606352a1ac1d03cb601e37ec7a327cd138ee0693476748e5bb89ee3a09b0","gaps":[]},
-    {"id":"cloudwatch/wait/alarm-mute-rule-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:58d10169d95766ec843d6936f2d1ea4cc563ea12237e2226c960120c4f9bb163","gaps":[]},
+    {"id":"cloudwatch/wait/alarm-mute-rule-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4315125376efe1f8e6e3ab43694d32a7608b19c0fb809add73214744d05ad5ed","gaps":[]},
     {"id":"cloudwatch/wait/composite-alarm-exists","cases":["required","full","input-json","page-options","error","type","skeleton"],"digest":"sha256:1f2d49fd9b5995d61b188429adc2f65c8f1f55cb6ad9c4c278eab9798ab719bd","gaps":[]},
     {"id":"cloudwatch/wait/log-alarm-exists","cases":["required","full","input-json","page-options","error","type","skeleton"],"digest":"sha256:334c789e4d678086ca1b18087a0cf0ceecd4daf6ed9d010b611cf8c1631bc0a3","gaps":[]}
   ]
