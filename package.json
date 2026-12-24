@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "flow": "bun harness/cli.ts",
+    "aws": "bun src/cli.ts",
     "typecheck": "tsc --noEmit",
-    "test": "bun test harness/test/unit",
-    "test:upstream": "bun test harness/test/upstream"
+    "test": "bun test ./harness/test/unit ./test/unit",
+    "test:upstream": "bun test ./harness/test/upstream ./test/upstream"
   },
   "dependencies": {
     "ajv": "^8.20.0"
