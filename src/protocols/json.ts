@@ -28,7 +28,7 @@ export const jsonProtocol: Protocol = {
     return {
       method: operation.data.http?.method ?? 'POST',
       path: '/',
-      query: [],
+      query: null,
       headers,
       body: encodeJson(body),
       hostPrefix: expandHostPrefix(params, operation),
@@ -41,46 +41,53 @@ export const jsonProtocol: Protocol = {
     return (parseShape(shape, parseBody(response.body), options) ?? new Map()) as Dict;
   },
 
-  parseError(response) {
-    const body = parseBody(response.body);
-    const error: Dict = new Map([['Message', field(body, 'message') ?? field(body, 'Message') ?? '']] as [
-      string,
-      Value,
-    ][]);
-    if (body.has('message')) error.set('Message', body.get('message')!);
-    let code: Value;
-    const [queryCode, queryType, ...rest] = (response.headers.get('x-amzn-query-error') ?? '').split(';');
-    if (queryCode && queryType !== undefined && rest.length === 0) {
-      code = queryCode;
-      error.set('Type', queryType);
-    } else code = body.has('__type') ? body.get('__type')! : String(response.status);
-    let text = code === null ? '' : String(code);
-    if (text.includes(':')) text = text.slice(0, text.indexOf(':'));
-    if (text.includes('#')) text = text.slice(text.lastIndexOf('#') + 1);
-    error.set('Code', text);
-    return new Map([['Error', error]]);
-  },
+  parseError: parseJsonError,
 
   parseModeledError(response, shape, options) {
     return (parseShape(shape, parseBody(response.body), options) ?? new Map()) as Dict;
   },
 };
 
+/** `Code` と `Message` を読む。rest-json 方式も、ここから始める */
+export function parseJsonError(response: WireResponse): Dict {
+  const body = loadBody(response.body);
+  if (!isDict(body)) throw new CliError(`'${typeName(body)}' object has no attribute 'get'`);
+  const error: Dict = new Map([['Message', field(body, 'message') ?? field(body, 'Message') ?? '']] as [
+    string,
+    Value,
+  ][]);
+  if (body.has('message')) error.set('Message', body.get('message')!);
+  let code: Value;
+  const [queryCode, queryType, ...rest] = (response.headers.get('x-amzn-query-error') ?? '').split(';');
+  if (queryCode && queryType !== undefined && rest.length === 0) {
+    code = queryCode;
+    error.set('Type', queryType);
+  } else code = body.has('__type') ? body.get('__type')! : String(response.status);
+  let text = code === null ? '' : String(code);
+  if (text.includes(':')) text = text.slice(0, text.indexOf(':'));
+  if (text.includes('#')) text = text.slice(text.lastIndexOf('#') + 1);
+  error.set('Code', text);
+  return new Map([['Error', error]]);
+}
+
 function field(body: Dict, key: string): Value | undefined {
   return body.get(key);
 }
 
 /** 本文が JSON でなければ、本文そのものを message とみなす */
-function parseBody(bytes: Uint8Array): Dict {
+export function loadBody(bytes: Uint8Array): Value {
   if (bytes.length === 0) return new Map();
   const text = decodeUtf8(bytes);
-  let parsed: Value;
   try {
-    parsed = loads(text);
+    return loads(text);
   } catch (error) {
     if (error instanceof ValueError) return new Map([['message', text]]);
     throw error;
   }
+}
+
+function parseBody(bytes: Uint8Array): Dict {
+  const parsed = loadBody(bytes);
   if (parsed !== null && !isDict(parsed)) throw new CliError(`'${typeName(parsed)}' object has no attribute 'get'`);
   return parsed ?? new Map();
 }
@@ -117,7 +124,14 @@ function serializeMembers(value: Dict, shape: Shape): Dict {
   return out;
 }
 
-export function parseShape(shape: Shape, value: Value, options: ParseOptions): Value {
+/** scalar は、文字列や数などの値の変換。既定では、届いたままにする */
+export function parseShape(
+  shape: Shape,
+  value: Value,
+  options: ParseOptions,
+  scalar: (shape: Shape, value: Value) => Value = (_, item) => item,
+): Value {
+  const parse = (child: Shape, item: Value) => parseShape(child, item, options, scalar);
   switch (shape.type) {
     case 'structure': {
       if (shape.isDocument || value === null) return value;
@@ -136,26 +150,26 @@ export function parseShape(shape: Shape, value: Value, options: ParseOptions): V
       const out: Dict = new Map();
       for (const [name, member] of shape.members) {
         const raw = source.get(member.serializedName(name));
-        if (raw !== undefined && raw !== null) out.set(name, parseShape(member, raw, options));
+        if (raw !== undefined && raw !== null) out.set(name, parse(member, raw));
       }
       return out;
     }
     case 'map':
       return new Map(
         [...dict(value)].map(([key, item]) => [
-          parseShape(shape.key, key, options) as string,
-          item === null ? null : parseShape(shape.value, item, options),
+          parse(shape.key, key) as string,
+          item === null ? null : parse(shape.value, item),
         ]),
       );
     case 'list':
       if (!Array.isArray(value)) throw new CliError(`'${typeName(value)}' object is not iterable`);
-      return value.map((item) => (item === null ? null : parseShape(shape.member, item, options)));
+      return value.map((item) => (item === null ? null : parse(shape.member, item)));
     case 'timestamp':
       return options.timestamp(value as string | bigint | number);
     case 'blob':
       return options.blob(value as string);
     default:
-      return value;
+      return scalar(shape, value);
   }
 }
 

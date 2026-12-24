@@ -1,4 +1,4 @@
-/** json 方式の全てのコマンドの引数の一覧が、本物の aws から取り出した台帳と一致する */
+/** 対応した方式の全てのコマンドの引数の一覧が、本物の aws から取り出した台帳と一致する */
 import { expect, test } from 'bun:test';
 import { readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -7,6 +7,7 @@ import { selectProtocol } from '../../src/client.ts';
 import { dataName, loadService } from '../../src/data.ts';
 import { hyphenate } from '../../src/model.ts';
 
+const IMPLEMENTED = new Set(['json', 'rest-json']);
 const LEDGER = resolve(import.meta.dir, '../../ledger');
 
 interface Entry {
@@ -54,7 +55,7 @@ const normalize = (list: Entry['arguments']) =>
     choices,
   }));
 
-test('全てのコマンドの名前と、json 方式の全ての引数が、台帳と一致する', async () => {
+test('全てのコマンドの名前と、対応した方式の全ての引数が、台帳と一致する', async () => {
   const failures: string[] = [];
   let checked = 0;
   for (const file of readdirSync(LEDGER)) {
@@ -65,7 +66,7 @@ test('全てのコマンドの名前と、json 方式の全ての引数が、台
     for (const entry of commands) {
       if (entry.kind === 'model' && `${name}/${hyphenate(entry.operation, 'operation')}` !== entry.id)
         failures.push(`${entry.id}: 名前が違う`);
-      if (entry.kind !== 'model' || entry.protocol !== 'json') continue;
+      if (entry.kind !== 'model' || !IMPLEMENTED.has(entry.protocol)) continue;
       checked++;
       const service = loadService(dataName(name));
       if (!service || !selectProtocol(service.model)) {
@@ -83,5 +84,5 @@ test('全てのコマンドの名前と、json 方式の全ての引数が、台
     }
   }
   expect({ count: failures.length, first: failures.slice(0, 12) }).toEqual({ count: 0, first: [] });
-  expect(checked).toBeGreaterThan(7000);
+  expect(checked).toBeGreaterThan(17_000);
 });

@@ -8,7 +8,8 @@ export interface WireRequest {
   method: string;
   /** エンドポイントの後ろに付ける部分 */
   path: string;
-  query: [string, string][];
+  /** null はクエリが無い。空の配列は、上流と同じく `?` だけを付ける */
+  query: [string, string | Uint8Array][] | null;
   headers: Map<string, string>;
   body: Uint8Array;
   hostPrefix: string | null;
@@ -18,7 +19,11 @@ export interface WireResponse {
   status: number;
   /** 名前は小文字 */
   headers: Map<string, string>;
+  /** 小文字の名前から、届いたままの名前を引く */
+  headerNames: Map<string, string>;
   body: Uint8Array;
+  /** ファイルへ書く本文。これがあるとき body は空 */
+  stream?: AsyncIterable<Uint8Array>;
 }
 
 export interface ParseOptions {

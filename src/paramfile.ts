@@ -13,6 +13,10 @@ const REASONS: Record<string, string> = {
   ENAMETOOLONG: '[Errno 63] File name too long',
 };
 
+/** Python の OSError と同じ理由の文 */
+export const osError = (error: unknown): string =>
+  REASONS[(error as NodeJS.ErrnoException).code ?? ''] ?? (error as Error).message;
+
 /** 対象の書き方でなければ null */
 export function loadParamfile(value: Value, env: Environment): string | Uint8Array | null {
   if (typeof value !== 'string') return null;
@@ -24,8 +28,7 @@ export function loadParamfile(value: Value, env: Environment): string | Uint8Arr
     if (statSync(path).isDirectory()) throw Object.assign(new Error(), { code: 'EISDIR' });
     bytes = new Uint8Array(readFileSync(path));
   } catch (error) {
-    const reason = REASONS[(error as NodeJS.ErrnoException).code ?? ''] ?? (error as Error).message;
-    throw new ResourceLoadingError(`Unable to load paramfile ${value}: ${reason}: '${path}'`);
+    throw new ResourceLoadingError(`Unable to load paramfile ${value}: ${osError(error)}: '${path}'`);
   }
   if (prefix === 'fileb://') return bytes;
   try {

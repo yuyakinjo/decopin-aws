@@ -48,6 +48,8 @@ export interface OperationData {
   endpointdiscovery?: { required?: boolean };
   endpointoperation?: boolean;
   requestcompression?: { encodings: string[] };
+  httpChecksum?: Record<string, unknown>;
+  httpChecksumRequired?: boolean;
   staticContextParams?: Record<string, { value: boolean | string | string[] }>;
   operationContextParams?: Record<string, { path: string }>;
 }
@@ -109,6 +111,10 @@ export class Shape {
   }
   get isUnion(): boolean {
     return this.type === 'structure' && this.model.union === true;
+  }
+  /** JSON の値を base64 にして載せるヘッダー */
+  get isJsonHeader(): boolean {
+    return this.type === 'string' && this.model.jsonvalue === true && this.model.location === 'header';
   }
   get errorCode(): string | null {
     return this.model.exception ? (this.model.error?.code ?? this.name) : null;
@@ -226,6 +232,11 @@ export class OperationModel {
 
   get authType(): string | null {
     return this.data.auth?.length ? resolveAuthType(this.data.auth) : (this.data.authtype ?? null);
+  }
+  /** 応答の本文をファイルへ書くメンバー */
+  get streamingOutput(): string | null {
+    const payload = this.output?.model.payload;
+    return payload !== undefined && this.output!.members.get(payload)!.type === 'blob' ? payload : null;
   }
   get idempotencyMembers(): string[] {
     return this.input ? [...this.input.members].filter(([, m]) => m.model.idempotencyToken).map(([name]) => name) : [];

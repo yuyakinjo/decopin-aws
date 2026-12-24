@@ -33,7 +33,7 @@ function visit(value: Value, shape: Shape, name: string, problems: string[]): vo
     );
   };
 
-  if (shape.model.jsonvalue && shape.model.location === 'header' && shape.type === 'string') return;
+  if (shape.isJsonHeader) return;
   if (shape.isDocument) {
     visitDocument(value, name, problems);
     return;

@@ -1,9 +1,11 @@
 /** 1 つの API の操作を、引数の解析から出力まで実行する (awscli/clidriver.py の ServiceOperation) */
+import { closeSync, openSync, writeSync } from 'node:fs';
 import { ArgumentParser, USAGE } from './argparse.ts';
 import { ArgumentTable, skeleton } from './args.ts';
 import { Client } from './client.ts';
 import type { Settings } from './config.ts';
 import { loadCredentials } from './credentials.ts';
+import { rejectCommand } from './customizations.ts';
 import { dataName, loadService, type PaginatorConfig } from './data.ts';
 import { CliError, configurationError, EXIT, Unsupported } from './errors.ts';
 import { GLOBAL_NAMES, type Globals } from './globals.ts';
@@ -11,6 +13,7 @@ import type { OperationModel, Shape } from './model.ts';
 import { format, type FormatOptions, type Sink } from './output/format.ts';
 import { Pager, type Io } from './output/stream.ts';
 import { Pages } from './paginate.ts';
+import { osError } from './paramfile.ts';
 import type { ParseOptions } from './protocols/protocol.ts';
 import {
   base64Decode,
@@ -149,6 +152,8 @@ export async function runOperation(command: string, name: string, args: string[]
     return;
   }
 
+  if (kind !== 'output') rejectCommand(command, globals);
+
   const client = new Client(model, settings, {
     region: globals.region,
     endpointUrl: globals.endpointUrl,
@@ -161,12 +166,31 @@ export async function runOperation(command: string, name: string, args: string[]
   });
   const fetch = async (input: Dict) => {
     const decoded = decodes && operation.input ? (decodeBlobs(input, operation.input) as Dict) : input;
-    const response = await client.call(name, decoded);
+    const response = await client.call(name, decoded, (body) => saveBody(body, table.outfile!));
     if (command === 'dynamodb' && globals.paginate) decodeLastEvaluatedKey(response);
     return response;
   };
   const paged = paginator && paginate && kind !== 'output';
   await display(name, paged ? pages(fetch, paginator, operation, params) : await fetch(params), session);
+}
+
+async function saveBody(body: AsyncIterable<Uint8Array>, path: string): Promise<void> {
+  const chunks = body[Symbol.asyncIterator]();
+  let file: number;
+  try {
+    file = openSync(path, 'w');
+  } catch (error) {
+    await chunks.return?.();
+    throw new CliError(`${osError(error)}: ${stringRepr(path)}`);
+  }
+  try {
+    for (let next = await chunks.next(); !next.done; next = await chunks.next()) {
+      for (let at = 0; at < next.value.length;) at += writeSync(file, next.value, at);
+    }
+  } finally {
+    closeSync(file);
+    await chunks.return?.();
+  }
 }
 
 const sampleOutput = ({ output }: OperationModel): Dict => (output ? (skeleton(output, true) as Dict) : new Map());

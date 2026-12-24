@@ -2,16 +2,15 @@
 import { describe, expect, test } from 'bun:test';
 import { OperationModel, ServiceModel, type Shape, type OperationData, type ServiceData } from '../../src/model.ts';
 import type { ParseOptions } from '../../src/protocols/protocol.ts';
-import { jsonProtocol } from '../../src/protocols/json.ts';
-import { isDict, loads, type Dict, type Value } from '../../src/python.ts';
+import { isDict, JSONDecodeError, loads, type Dict, type Value } from '../../src/python.ts';
 import { Instant, parseTimestamp } from '../../src/time.ts';
-import { joinUrl } from '../../src/client.ts';
+import { joinUrl, selectProtocol } from '../../src/client.ts';
 import { readText } from './source.ts';
 
 const DIRECTORY = 'unit/botocore/protocols';
 const SUITES = {
-  input: ['json', 'json_1_0'],
-  output: ['json', 'json_1_0', 'json_1_0-query-compatible'],
+  input: ['json', 'json_1_0', 'rest-json'],
+  output: ['json', 'json_1_0', 'json_1_0-query-compatible', 'rest-json'],
 };
 
 interface Case {
@@ -66,6 +65,35 @@ function operationOf(suite: Suite, item: Case): OperationModel {
   return new OperationModel(operation.name, operation, new ServiceModel(data, 'test'));
 }
 
+/** 本文が JSON でなければ、文字列のまま比べる */
+function jsonOrText(text: string): Value {
+  try {
+    return loads(text);
+  } catch (error) {
+    if (error instanceof JSONDecodeError) return text;
+    throw error;
+  }
+}
+
+/** ヘッダーを、上流の _assert_expected_headers_in_request と同じだけそろえる */
+function normalizeHeaders(
+  entries: Iterable<[string, string]>,
+  { service, input }: OperationModel,
+  tidies: (list: Shape) => boolean,
+): Map<string, string> {
+  const headers = new Map([...entries].map(([name, value]) => [name.toLowerCase(), value]));
+  for (const [name, member] of input?.members ?? []) {
+    const key = member.serializedName(name).toLowerCase();
+    const value = headers.get(key);
+    if (value !== undefined && member.model.location === 'header' && member.type === 'list' && tidies(member))
+      headers.set(key, value.replaceAll(', ', ','));
+  }
+  // 上流は、本文が JSON 以外のときの Content-Type を付けない
+  if (service.metadata.protocol === 'rest-json' && headers.get('content-type') !== 'application/json')
+    headers.delete('content-type');
+  return headers;
+}
+
 const SPECIAL: Record<string, number> = { Infinity, '-Infinity': -Infinity, NaN };
 
 for (const name of SUITES.input) {
@@ -75,18 +103,24 @@ for (const name of SUITES.input) {
         const params = new Map(raw.get('params') as Dict);
         for (const [key, value] of params)
           if (typeof value === 'string' && value in SPECIAL) params.set(key, SPECIAL[value]!);
-        const request = jsonProtocol.serialize(params, operationOf(suite, item));
+        const operation = operationOf(suite, item);
+        const request = selectProtocol(operation.service)!.serialize(params, operation);
         const wanted = item.serialized!;
         if (wanted.body !== undefined) {
           const body = new TextDecoder().decode(request.body);
           if (wanted.body === '') expect(body).toBe('');
-          else expect(loads(body)).toEqual(loads(wanted.body));
+          else expect(jsonOrText(body)).toEqual(jsonOrText(wanted.body));
         }
-        const headers = new Map([...request.headers].map(([key, value]) => [key.toLowerCase(), value]));
-        for (const [key, value] of Object.entries(wanted.headers ?? {}))
-          expect(headers.get(key.toLowerCase())).toBe(value);
-        for (const key of wanted.forbidHeaders ?? []) expect(headers.has(key.toLowerCase())).toBe(false);
-        if (wanted.uri !== undefined) expect(request.path).toBe(wanted.uri);
+        const headers = normalizeHeaders(request.headers, operation, (list) => list.member.type === 'timestamp');
+        for (const [key, value] of normalizeHeaders(Object.entries(wanted.headers ?? {}), operation, () => true))
+          expect(headers.get(key)).toBe(value);
+        const sent = Object.keys(Object.fromEntries(request.headers)).map((name) => name.toLowerCase());
+        for (const key of wanted.forbidHeaders ?? []) expect(sent).not.toContain(key.toLowerCase());
+        if (wanted.uri !== undefined) {
+          // 空のリストだけのとき、実際の送信は `?` を残すが、上流のテストは独自に組み立てて付けない
+          const query = request.query?.length ? request.query : null;
+          expect(joinUrl('https://host', { ...request, query, hostPrefix: null })).toBe(`https://host${wanted.uri}`);
+        }
         if (wanted.method !== undefined) expect(request.method).toBe(wanted.method);
         if (wanted.host !== undefined) {
           const endpoint = item.clientEndpoint ?? suite.clientEndpoint ?? `https://${wanted.host}`;
@@ -126,21 +160,22 @@ for (const name of SUITES.output) {
     for await (const { suite, item, raw } of load('output', name)) {
       test(item.id, () => {
         const operation = operationOf(suite, item);
-        const headers = new Map(
-          Object.entries(item.response!.headers ?? {}).map(([key, value]) => [key.toLowerCase(), value]),
-        );
+        const protocol = selectProtocol(operation.service)!;
+        const received = Object.entries(item.response!.headers ?? {});
+        const headers = new Map(received.map(([key, value]) => [key.toLowerCase(), value]));
         const response = {
           status: item.response!.status_code,
           headers,
+          headerNames: new Map(received.map(([key]) => [key.toLowerCase(), key])),
           body: new TextEncoder().encode(item.response!.body ?? ''),
         };
         const only = (dict: Dict) => new Map([...dict].filter(([key]) => key === 'Code' || key === 'Message'));
         if (raw.has('error')) {
-          const parsed = jsonProtocol.parseError(response);
+          const parsed = protocol.parseError(response);
           const code = (parsed.get('Error') as Dict).get('Code') as string;
           const shape: Shape | null = operation.service.errorShape(code);
           if (shape)
-            for (const [key, value] of jsonProtocol.parseModeledError(response, shape, options)) parsed.set(key, value);
+            for (const [key, value] of protocol.parseModeledError(response, shape, options)) parsed.set(key, value);
           parsed.set('Error', only(parsed.get('Error') as Dict));
           const wanted: Dict = new Map([
             [
@@ -154,7 +189,7 @@ for (const name of SUITES.output) {
           ]);
           expect(comparable(parsed)).toEqual(comparable(wanted));
         } else {
-          expect(comparable(jsonProtocol.parse(response, operation.output, options))).toEqual(
+          expect(comparable(protocol.parse(response, operation.output, options))).toEqual(
             comparable(raw.get('result') ?? new Map()),
           );
         }
