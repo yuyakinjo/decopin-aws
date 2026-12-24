@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "s3outposts",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"s3outposts/create-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1d8581f09d850b6a6d0e1fcb35708031c96a839487af416e7bb05f506e045512","gaps":[]},
+    {"id":"s3outposts/delete-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fbc953209bf327b498f5a0770f9d8049c4dfdfcbef88026ae40546b1ed2945ea","gaps":[]},
+    {"id":"s3outposts/list-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:00011c02a5775afa909d0440d12b4ccb44bf4cac8555c9317b011412dbdc6f7a","gaps":[]},
+    {"id":"s3outposts/list-outposts-with-s3","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:99bdc9d27bf2e9a4f15b0bbc508d7adafd8a40b0a5b89f249a847bc373af4af1","gaps":[]},
+    {"id":"s3outposts/list-shared-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:cc51d2eafb8bc98ec78f7401d92421f3ad12c7f1f3a05dc8e1487fb1cb8492d4","gaps":[]}
+  ]
+}

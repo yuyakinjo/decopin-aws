@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "mwaa-serverless",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mwaa-serverless/create-airflow-ui-url","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:59780161506952f05ed2d05aaa1723cf97ad56d3cfab1910eb3d5435def062ca","gaps":[]},
+    {"id":"mwaa-serverless/create-workflow","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a6194e891f39b148ca399dbf75663c2e6bd1a9d1846da998e9b5b7609f364c8b","gaps":[]},
+    {"id":"mwaa-serverless/delete-workflow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:26c188bc46652e7c10c44348fad986914659ea166f027827ba770e8330140251","gaps":[]},
+    {"id":"mwaa-serverless/get-task-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:caf69d8c5032d827242eadf1c901472fbdf2f1e1f6de88ba7e13707d487f6de7","gaps":[]},
+    {"id":"mwaa-serverless/get-workflow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9049dc9e237d33b7df514ef543e2db1991e1c81ddc37c4ccd6927878564f3b2f","gaps":[]},
+    {"id":"mwaa-serverless/get-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0cac7d8df54c354da4137ea1edb2486faa87c6dfd25b79a141e7df9ebcd3ff93","gaps":[]},
+    {"id":"mwaa-serverless/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1cbf2d8e6c6fa15b57a6639a06899a12f409acf4e4c16e480d944971b13130cb","gaps":[]},
+    {"id":"mwaa-serverless/list-task-instances","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9aec7c205cd1254e74f7a50cb0839bb59cd6f6a72e4689bfe70ab4d64a4d6ba5","gaps":[]},
+    {"id":"mwaa-serverless/list-workflow-runs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ce63d511d382e0256643a50387fbad191aa395ad0b6dde7ed7309718e7a6add0","gaps":[]},
+    {"id":"mwaa-serverless/list-workflow-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:3d8eeb7114aa4d79c64bb6b8c4726716fadbfa685aeab60eb0a36b5dccaedfca","gaps":[]},
+    {"id":"mwaa-serverless/list-workflows","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:22c320be40354f42191c8296e976ad850ec3b5a40cfbc96196b384441c576e21","gaps":[]},
+    {"id":"mwaa-serverless/start-workflow-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ce5dce24de8f36861b14c10795e00d08b70656d3333afa71794a1eed36703e17","gaps":[]},
+    {"id":"mwaa-serverless/stop-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d272f9afd6de294ea73db04603b7ab5ce8f373243e020895afeaf492751280dd","gaps":[]},
+    {"id":"mwaa-serverless/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:22ba30a4619a44f265eb9180ad636a228237497d12b680b99515c81e7227f9a1","gaps":[]},
+    {"id":"mwaa-serverless/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:194eb57398c1418aa940f788538ee68648d325e18719756cdd5e6cca15a5e0fe","gaps":[]},
+    {"id":"mwaa-serverless/update-workflow","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8e038ad186868f0a3b8e07422708135f986ce31b346f8ca3276be0232eb0f713","gaps":[]}
+  ]
+}

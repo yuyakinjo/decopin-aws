@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "appflow",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"appflow/cancel-flow-executions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1537c36f57be0a53895f363f52c69f24b5cf8c7c6c0cb9d106ce2c40d6a506d5","gaps":[]},
+    {"id":"appflow/create-connector-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d3882ee9cefeb55e402f512dcdffa94faa55590f9f3e37444fdcc5a694bedf60","gaps":[]},
+    {"id":"appflow/create-flow","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c2cd29c04fe9875d3f97762203a4c4f5c67e34d5a64ffcee41f9534cc32e9a38","gaps":[]},
+    {"id":"appflow/delete-connector-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:266843e25a4ad4042edc70ac9a176c92b743e82c8323f1b5595afded715a5103","gaps":[]},
+    {"id":"appflow/delete-flow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fff91aa33f7e13d0ead27d97a606a7670cb32a3ecce616f64d6793733f69682a","gaps":[]},
+    {"id":"appflow/describe-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:97857c6cba1cd5c5fdd8172e61e1b5b61bdf96ef8af78fb8b5b7e0a6922612e3","gaps":[]},
+    {"id":"appflow/describe-connector-entity","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:70b5191e4e07f815963793129487b664eaf1161b461ff714a131f267c8d016ff","gaps":[]},
+    {"id":"appflow/describe-connector-profiles","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:45fc24cab2fd304b4d17ae60fea797129ce91b7308e1ce6dcce1cff24cdbebb0","gaps":[]},
+    {"id":"appflow/describe-connectors","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:72bb075c10f834716a063bc144af0b0d070e5f9a9a7cc843ceba25f2283673ad","gaps":[]},
+    {"id":"appflow/describe-flow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bd0c5a01fc13dfcc746d36a402900ab67da422475405f5fda70c938c16ef2818","gaps":[]},
+    {"id":"appflow/describe-flow-execution-records","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eff59b51c38fc1914ef7349ae9a5ab8107c4943062f9bc4d3415d497ed154b4c","gaps":[]},
+    {"id":"appflow/list-connector-entities","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:63611731fb853019a488e7d3f5612d66b55f4dca84afc17edf3320e8ac646af6","gaps":[]},
+    {"id":"appflow/list-connectors","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:546bc8d6cb17292c5826bfaa40a74c3b8e5c2001ce17eb4dc6d8f185de76ae1c","gaps":[]},
+    {"id":"appflow/list-flows","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:fb715a56f85078b798067f79892cfa6cbaeaa4e8662b7d04cf3281fbc0dac9e3","gaps":[]},
+    {"id":"appflow/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fc951cd3c0c37c02e54f00ab46b40be681c15d323f532b2cf1a333824a937ddc","gaps":[]},
+    {"id":"appflow/register-connector","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:e0d9585bf87cf8ae2d368f93a92e5493399adc0c4ad3a554820b3e451caa37ed","gaps":[]},
+    {"id":"appflow/reset-connector-metadata-cache","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:7d1932674454c14438fa8438a65227ca5b3b2f70fdd67c4d49c6a40bb5ab12b1","gaps":[]},
+    {"id":"appflow/start-flow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:89fe10a5a2b14787ab51b0a2a4d942daf303e76a1a8c17da651d548cfd184632","gaps":[]},
+    {"id":"appflow/stop-flow","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27eda06b9e7a74dd8ea05ea2d36d2ab97fb2b97220ae3cb2ed573ca1dec3ccea","gaps":[]},
+    {"id":"appflow/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e68bc5dd2e6d17e7edce6f4bb1904df0a6d43e3044e07739121df910926fa696","gaps":[]},
+    {"id":"appflow/unregister-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f0f77eb927caf2f111424302d3529c1293e6e3816606c6336e154719fc0b218f","gaps":[]},
+    {"id":"appflow/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2ee0772b5e3c1c7e86a472373a354b6d4e5ed971c7e1b4c67cc77169a07a743c","gaps":[]},
+    {"id":"appflow/update-connector-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:522af14a47cac44386113e828f194d603740f15f65cda31a2ecd3e65a1d38d40","gaps":[]},
+    {"id":"appflow/update-connector-registration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4f59c9edf41ea41fb81c0e2f4ce3b295a465e5959d5abdf5ca0c5f9b57f77b49","gaps":[]},
+    {"id":"appflow/update-flow","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a6d713de971a341415976414583529f93b6dd596943375a1385cefcebabf345e","gaps":[]}
+  ]
+}

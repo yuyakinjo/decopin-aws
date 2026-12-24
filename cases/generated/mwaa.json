@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "mwaa",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mwaa/create-cli-token","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:80b4e12db7cafc621b37a68dc78b83f2ab5c4a5c12779cd06520b53824cbd052","gaps":[]},
+    {"id":"mwaa/create-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:725e8ce355fd39c1dbecffcfc9f3099b5b64409a42b533a2a1951fd2047cba4f","gaps":[]},
+    {"id":"mwaa/create-web-login-token","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:be8905e526995103a6c3a8f5a32880dbb36eea41c4ba42dbc6ef00e9066d32d5","gaps":[]},
+    {"id":"mwaa/delete-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d4e7b2aee9aee99ba019a36c234478fb7128e0e9d8267d4b2d23078aeb8956ba","gaps":[]},
+    {"id":"mwaa/get-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a13ff61404a7b0e78a295ae7cfab0cb9e3697cce4a588414d5824dacc75b8c80","gaps":[]},
+    {"id":"mwaa/invoke-rest-api","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6ad4a66c5326c83eb87f0b4967e769b03cae516dbe9c5c8d9f19e4fdf9d9e607","gaps":[]},
+    {"id":"mwaa/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:17b3ffd287c7c6affd8051ca65abacf56c63d57020f06711b9d7a5121e24e085","gaps":[]},
+    {"id":"mwaa/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6a412e31e7df0018f18bba00b155eb3bddcd32763cac26dcd71911042fb5b491","gaps":[]},
+    {"id":"mwaa/publish-metrics","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:783c824d83515f72142b92fc9dc8dccc148143005b3166a029b67d0e294a32ab","gaps":[]},
+    {"id":"mwaa/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2ae8d3cab83485ef5bfeda3fab645536c873408125b76f3de15082e6c467a827","gaps":[]},
+    {"id":"mwaa/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8aa974d50ce0caf383fd966e211807e3d422a6d6b2b5f1aadd5145f29cf29b9e","gaps":[]},
+    {"id":"mwaa/update-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6ead0af65be5c5329c5b27862f196101e7b2da89b61765b16e885f0fb34b1666","gaps":[]}
+  ]
+}

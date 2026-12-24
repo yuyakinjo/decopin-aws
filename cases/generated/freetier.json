@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "freetier",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"freetier/get-account-activity","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d99e7b773bccb6dcc5e9d89b2d9ac6a68a200530f0eff88884dabaa012d9a01d","gaps":[]},
+    {"id":"freetier/get-account-plan-state","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:0994921667d74bd54d70e969e9e98995c932644f209c7dab42527bb56f9a089d","gaps":[]},
+    {"id":"freetier/get-free-tier-usage","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3df93c43983595c19dfa21056cd7426610e4424f011d3673545e2d01558dd805","gaps":[]},
+    {"id":"freetier/list-account-activities","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:157250498481c3ca7a0f7fe4280fca9d8bd16d3276cfb90c33eecbeb062df346","gaps":[]},
+    {"id":"freetier/upgrade-account-plan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fdb344676394c1a75a3486e12dfe0f17da00851a4be687c1e3a03b1466dfc25d","gaps":[]}
+  ]
+}

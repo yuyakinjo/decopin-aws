@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "backup-gateway",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"backup-gateway/associate-gateway-to-server","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2a56a74bc93350a5cc589c0315ae0f341068f392902a8f4b26ae4caa06150339","gaps":[]},
+    {"id":"backup-gateway/create-gateway","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b038ec7abb6c902589f2b7d9edf39d9f9973ebcd5e5ff30f3073d55e81f3afec","gaps":[]},
+    {"id":"backup-gateway/delete-gateway","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:23b75429ea3d8181df5f9bb3b0389112b2eaab77e95f21b5ef41e49f2f27534e","gaps":[]},
+    {"id":"backup-gateway/delete-hypervisor","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:91497791dba75cfef9a964aeeb51429fb1ad72879572f5ae2e03854e1e80d9a2","gaps":[]},
+    {"id":"backup-gateway/disassociate-gateway-from-server","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4591bf190084e702df9c36fa3d93e93b915776be9531743976e7c26c61cfae2d","gaps":[]},
+    {"id":"backup-gateway/get-bandwidth-rate-limit-schedule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1450b2c3e2fd031b10b40daf539b74a41361d64965a4175d223414d2fdb6e489","gaps":[]},
+    {"id":"backup-gateway/get-gateway","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dd3a6aadcc5c9ecf72deeb4472ee2e5f1f349836b8be369afd888095662fc5a8","gaps":[]},
+    {"id":"backup-gateway/get-hypervisor","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:53a0a7a80048375d230ae69f341f1ccfc141fb66315c1cd5a357cf40c1d78e6f","gaps":[]},
+    {"id":"backup-gateway/get-hypervisor-property-mappings","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cf73dabd7a31d4d39c309482046f8eaa20ea8bb5ff4f993afd4c40a692710f93","gaps":[]},
+    {"id":"backup-gateway/get-virtual-machine","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:64bfd8e2faf01cb46e236eb5ba5477faae0cba3b50ac340edf4d8525d571cdba","gaps":[]},
+    {"id":"backup-gateway/import-hypervisor-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9029ee5dbb07fd9eda8bbb0e77e18769fddc8437c476c93fd24255d178a9ff3f","gaps":[]},
+    {"id":"backup-gateway/list-gateways","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:29757f2faa03296db18aace26edfd0591087566af5925354059f18514fca2ae1","gaps":[]},
+    {"id":"backup-gateway/list-hypervisors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:bd8be53ff97815666d22efe322e50e9fdc47847b56867d505a9155e46eed848e","gaps":[]},
+    {"id":"backup-gateway/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30dddda3ac3ba7e0481225e76e168c823664d902274e7e6262a8be19c1418c27","gaps":[]},
+    {"id":"backup-gateway/list-virtual-machines","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:74f5b537e42de856cfdd5a2c77d707337eb10f431de91eded852f7ee9cc53bca","gaps":[]},
+    {"id":"backup-gateway/put-bandwidth-rate-limit-schedule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9485ed4d42ddf1c7844645e88bb2b3763048bef0da320e3d1300e4c7672e3c24","gaps":[]},
+    {"id":"backup-gateway/put-hypervisor-property-mappings","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7f9a4437de7a52640c288df431c181451d2d75fa06e271b5e313249bbd015efd","gaps":[]},
+    {"id":"backup-gateway/put-maintenance-start-time","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b4701a9d7ce4d4c67db5c574a686524dd5d881887cffb558bc4dd2e2b47cfad4","gaps":[]},
+    {"id":"backup-gateway/start-virtual-machines-metadata-sync","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7b20367c2a407fd6793711e0600bb6e2b2acf56cc9c4d5cd06ac03b4cd4e362b","gaps":[]},
+    {"id":"backup-gateway/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d1bb7c6a4bad6627d398f28af48ff562384265c09ee2c75ebccf62006a4e3a3c","gaps":[]},
+    {"id":"backup-gateway/test-hypervisor-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:73c9d7a83435bea5a005c1b8c7171f9e014e12e3a22e719f64bd3e28f248a7ed","gaps":[]},
+    {"id":"backup-gateway/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:06fa4986c467a58ea6bfaa7a806c0fe0bafc63507ac95758eb96dad54a399fc9","gaps":[]},
+    {"id":"backup-gateway/update-gateway-information","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:872747c2f1472d8c0f490421002492543ae38195957a0327bb1c557db97895de","gaps":[]},
+    {"id":"backup-gateway/update-gateway-software-now","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cb04c6fb5e204a250074c79e8ad0145708b926cb75db252bd173c6b19c54234f","gaps":[]},
+    {"id":"backup-gateway/update-hypervisor","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:88b852bc135c9fe043c81d43b4df5989fb0edb3d7f674b590878af0925822c60","gaps":[]}
+  ]
+}

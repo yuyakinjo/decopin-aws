@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "mgh",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mgh/associate-created-artifact","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9f53bea15339e780b5a3bf1cacad79cc866911d467a14cdbc90d283144388565","gaps":[]},
+    {"id":"mgh/associate-discovered-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3f7188a5d886803d3983a337d17c5bdca501ec52f3f4e57aa7bd8656d7407616","gaps":[]},
+    {"id":"mgh/associate-source-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9c68e0423dc2f79a1cba74e68dd7405e93139e8a994ea40570b23ee51f6d9886","gaps":[]},
+    {"id":"mgh/create-progress-update-stream","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fb2e8ec09e3a71ece705b10132a3a20c3cee2c449bc7db1a7de26225fa08a638","gaps":[]},
+    {"id":"mgh/delete-progress-update-stream","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cde990401c06bf06b707fbd1582753fef16d69b3183eb3875d0bade487d7ed40","gaps":[]},
+    {"id":"mgh/describe-application-state","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6f5326996bf25e6ce109103f15a65582d3d5b4fc2b66e9505c259f984e0525b6","gaps":[]},
+    {"id":"mgh/describe-migration-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ecf3f540fd861a0465d7c64b6ae0ec66783cde6c7939188c2cedbe1cd1aa7154","gaps":[]},
+    {"id":"mgh/disassociate-created-artifact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:86ee331b165480eaf430449b01bea687852e914130e0f1159990432f7e059d4a","gaps":[]},
+    {"id":"mgh/disassociate-discovered-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:03a821994244c86df5d24462c6ee1137e0d2a7745fd04a9d51b6d4cfee5ab826","gaps":[]},
+    {"id":"mgh/disassociate-source-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ff54dc26441115d5aec0ab0a8a3612fcf2afea0aa38a4f0a4332884eb9fe1e61","gaps":[]},
+    {"id":"mgh/import-migration-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ceaf416c387f441c79a12973e6a7d9773522d6f44d44a5d3899f934a222423e6","gaps":[]},
+    {"id":"mgh/list-application-states","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:59e3830738e960097148d7dedc87110f772302fdc4dfd1fd21eb769f8771ea86","gaps":[]},
+    {"id":"mgh/list-created-artifacts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:3b9f22e205fb23bd27128b96e591ca770a670f5742dbf49c7bf2be7f0b9a9882","gaps":[]},
+    {"id":"mgh/list-discovered-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e8bfa92741d0530523fc035b0f78a0c65b7fc4279acc64830e941dcc91bc509e","gaps":[]},
+    {"id":"mgh/list-migration-task-updates","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:12e0899f5ce7d83785c84573dae64519442d7a5ef126ef83c13d2f1b27868c72","gaps":[]},
+    {"id":"mgh/list-migration-tasks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:834f108e4bb500e50bbebb3f297f7c914d5aeb4521108a54b0b726b8ef73d2b1","gaps":[]},
+    {"id":"mgh/list-progress-update-streams","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ad363b652681676bed232965062e5012334f769a0a23b6a2b0cde664cddcf23b","gaps":[]},
+    {"id":"mgh/list-source-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:1fc9e83131482f5e95917785e217d2ebae4fe58feb158856f56d78b72bbd0606","gaps":[]},
+    {"id":"mgh/notify-application-state","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2be7ba46ba2358a1f8175ce5aecc7579d3396a703aee343153fb782d4f5a14b3","gaps":[]},
+    {"id":"mgh/notify-migration-task-state","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:25f515d3a9aa95c92a26a388ed3827bfa3f7b730c0489bdb5c3e6359be47258c","gaps":[]},
+    {"id":"mgh/put-resource-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5bfa0ef2edf02c2a44c28f7b43a1025f534a333ea2535f00842c4c96a34b179b","gaps":[]}
+  ]
+}

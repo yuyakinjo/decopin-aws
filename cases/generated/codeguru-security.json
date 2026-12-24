@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "service": "codeguru-security",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"codeguru-security/batch-get-findings","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5bec6de1c25f314aa636e2b98ce66576824750149d86d8cd310dcf328dc091b8","gaps":[]},
+    {"id":"codeguru-security/create-scan","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e8f7d8a1e12b91513b71824f5899f0affc1ea2b4278a09cdd2e5adbe8acf8aa3","gaps":[]},
+    {"id":"codeguru-security/create-upload-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b7edfe6e1ddf246f53d27185865c9bcb0bbc6c00ba346056c8e60dd93569ecc6","gaps":[]},
+    {"id":"codeguru-security/get-account-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:40a41174ab829917ff98c31eaad383fb2fe96e8f3a6419cbe2daa3de3e9ae027","gaps":[]},
+    {"id":"codeguru-security/get-findings","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:17ec8c84b408a81f4b50db295efd39eb672418d987253ff0b902274d15f829af","gaps":[]},
+    {"id":"codeguru-security/get-metrics-summary","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:977195c5ae15b7d4bb414bec16a713b71d0cd60440bded713b6bcd02d8398c56","gaps":[]},
+    {"id":"codeguru-security/get-scan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:528d8fb9c45a5de211d298e0b907a83b044d04a9063403367978e8a3411225c0","gaps":[]},
+    {"id":"codeguru-security/list-findings-metrics","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:3f5ccd3c36fe9fda5b61206c8be5320a7df487e79b1694dce063a3ce1fee449f","gaps":[]},
+    {"id":"codeguru-security/list-scans","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b6ac334c5c14089f6ead45a505f7320cae972f8d935efbc0e493e3d85f7fea67","gaps":[]},
+    {"id":"codeguru-security/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7730f507569c41548578265352ebd755ab1fe0b53501a625f48f3ec20bf9f624","gaps":[]},
+    {"id":"codeguru-security/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e7c27c10e4bae66c56911064ced7c723c029a7cee8de5cb35af4d3f9d51ad240","gaps":[]},
+    {"id":"codeguru-security/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a1b956a613196c9bec9214654653bac08454d4b2edab52e5a323c90c70ef63a5","gaps":[]},
+    {"id":"codeguru-security/update-account-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:521c943c6fc1c53d2993c1463b05ee558b85bff1e1ab522b16eec8b45e2e9b01","gaps":[]}
+  ]
+}

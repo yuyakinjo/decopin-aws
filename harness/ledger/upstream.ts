@@ -19,7 +19,7 @@ async function run(cmd: string[], env?: Record<string, string>): Promise<string>
 }
 
 /** 途中で止まっても壊れた結果が残らないよう、一時的な場所に作ってから移す。 */
-async function once(target: string, make: (temp: string) => Promise<void>): Promise<string> {
+export async function cached(target: string, make: (temp: string) => Promise<void>): Promise<string> {
   if (existsSync(target)) return target;
   await mkdir(CACHE, { recursive: true });
   const temp = await mkdtemp(join(CACHE, 'tmp-'));
@@ -48,7 +48,7 @@ export async function latestTag(): Promise<string> {
 
 export async function fetchSource(tag: string): Promise<{ dir: string; upstream: Upstream }> {
   if (!TAG.test(tag)) throw new Error(`aws-cli v2 のタグではありません: ${tag}`);
-  const dir = await once(join(CACHE, 'upstream', tag), async (out) => {
+  const dir = await cached(join(CACHE, 'upstream', tag), async (out) => {
     await run(['git', 'clone', '--quiet', '--depth', '1', '--branch', tag, REPOSITORY, out]);
   });
   if ((await run(['git', '-C', dir, 'status', '--porcelain'])).trim())
@@ -65,7 +65,7 @@ export async function fetchDistributions(tag: string): Promise<{
   const files = await Promise.all(PLATFORMS.map(async (platform) => {
     const name = `awscli-exe-${platform}-${tag}.zip`;
     const url = `https://awscli.amazonaws.com/${name}`;
-    const file = await once(join(CACHE, 'dist', name), async (out) => {
+    const file = await cached(join(CACHE, 'dist', name), async (out) => {
       const res = await fetch(url);
       if (!res.ok) throw new Error(`${url} を取得できません (HTTP ${res.status})`);
       await Bun.write(out, res);
@@ -74,14 +74,14 @@ export async function fetchDistributions(tag: string): Promise<{
     for await (const chunk of Bun.file(file).stream()) hasher.update(chunk);
     return { file, entry: { platform, url, sha256: `sha256:${hasher.digest('hex')}` } };
   }));
-  const index = await once(join(CACHE, 'dist', `ac-${tag}.index`), async (out) => {
+  const index = await cached(join(CACHE, 'dist', `ac-${tag}.index`), async (out) => {
     const p = Bun.spawn(['unzip', '-p', files[0]!.file, 'aws/dist/awscli/data/ac.index'], { stdout: Bun.file(out) });
     if ((await p.exited) !== 0) throw new Error('公式配布物から ac.index を取り出せません');
   });
   return { distributions: files.map((f) => f.entry), index };
 }
 
-async function python(source: string): Promise<string> {
+export async function python(source: string): Promise<string> {
   const project = Bun.TOML.parse(await Bun.file(join(source, 'pyproject.toml')).text()) as
     { project: { dependencies: string[] } };
   const deps = project.project.dependencies;
@@ -96,18 +96,21 @@ async function python(source: string): Promise<string> {
   return join(dir, 'bin/python');
 }
 
+/** 手元の設定、認証情報、別名が結果に混ざらないよう、環境を空から作る。 */
+export const isolatedEnv = (home: string): Record<string, string> =>
+  ({ PATH: '/usr/bin:/bin', HOME: home, LANG: 'C.UTF-8', AWS_EC2_METADATA_DISABLED: 'true' });
+
 /** 上流の Python を動かしてコマンド表を取り出す。同じソースと抽出器なら前の結果を使う。 */
 export async function extract(source: string, upstream: Upstream, jobs?: number): Promise<Extracted> {
   const script = join(import.meta.dir, 'extract.py');
   const key = sha256([PYTHON, upstream.commit, await Bun.file(script).text()]).slice(7, 23);
-  const file = await once(join(CACHE, 'extract', `${upstream.tag}-${key}.json`), async (out) => {
+  const file = await cached(join(CACHE, 'extract', `${upstream.tag}-${key}.json`), async (out) => {
     const py = await python(source);
     const home = await mkdtemp(join(CACHE, 'home-'));
     try {
-      // 手元の設定、認証情報、別名が結果に混ざらないよう、環境を空から作る
       await run(
         [py, '-I', '-B', script, source, out, String(jobs ?? Math.max(2, availableParallelism() - 2))],
-        { PATH: '/usr/bin:/bin', HOME: home, LANG: 'C.UTF-8', AWS_EC2_METADATA_DISABLED: 'true' },
+        isolatedEnv(home),
       );
     } finally {
       await rm(home, { recursive: true, force: true });

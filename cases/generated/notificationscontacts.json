@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "notificationscontacts",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"notificationscontacts/activate-email-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:48984d2966787df3c73012b8b7001cdd47859d0bbb316da11a595d34f0bcab13","gaps":[]},
+    {"id":"notificationscontacts/create-email-contact","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fdf555a60fc52c32642ca0bb4bc5490215582e2749564f4f5d5ecc7669bcab91","gaps":[]},
+    {"id":"notificationscontacts/delete-email-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f46d768a8f1282ce00626c26b5d9b9bd8bd41b59c0916720a2a809cc3e046835","gaps":[]},
+    {"id":"notificationscontacts/get-email-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:11fab1b70bb1e597d46d39c4f0f6c760e6434d9149fedb67066be65a295adf63","gaps":[]},
+    {"id":"notificationscontacts/list-email-contacts","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:05a54485a7995df3bddd097ac36c993538bba295787ad8003f064fdb456b8723","gaps":[]},
+    {"id":"notificationscontacts/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0c16f63d18ae79b701c96e650b10e6496cae270a85d5c7f14c3189938e1d49c8","gaps":[]},
+    {"id":"notificationscontacts/send-activation-code","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1615b849a34826026a7f95d352617683f961fe4886817c42c14ce01913d602d3","gaps":[]},
+    {"id":"notificationscontacts/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4216abc800693726ce339c10b42533dcbc2a2422b9d7c2dd46e23081e4b5964b","gaps":[]},
+    {"id":"notificationscontacts/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30c1d7d972d0524cc13ebc0760929ac3bced16a66494dedc2d19b1be3c0aca29","gaps":[]}
+  ]
+}

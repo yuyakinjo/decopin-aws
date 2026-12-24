@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplacecommerceanalytics",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplacecommerceanalytics/generate-data-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8f275a9d783e407338b24e6340a306d548a4705ff552d42aa1fc057044b00401","gaps":[]},
+    {"id":"marketplacecommerceanalytics/start-support-data-export","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b8375252558fcbaa3477eb99af9e5809b8d501acdc23cdfb6c18b74a8bfae258","gaps":[]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "workmailmessageflow",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"workmailmessageflow/get-raw-message-content","cases":["required","full","error","missing"],"digest":"sha256:a5b0a1780db5151661fd92c7045d72369ebb4352efc31dad2cfc3265b1265a4c","gaps":[]},
+    {"id":"workmailmessageflow/put-raw-message-content","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d05dab9592480d40b69e1b2b42a50cb48d18e0a0c65105cc68da842f2cc16de6","gaps":[]}
+  ]
+}

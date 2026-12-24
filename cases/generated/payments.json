@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "payments",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"payments/batch-get-financial-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:40c8d91627dd6171e3c39a84e6487b4992df9ceb2fd3e4b24ec3b8cc3bdf1644","gaps":[]},
+    {"id":"payments/get-account-balance","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:84dc9bd257c442e4e68d7fb31f08427049455e15628e04abe62cd6ff8971c834","gaps":[]},
+    {"id":"payments/get-financial-record","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:f78b4f404f9db9ab94599af2857552178f8230b7ba2eaa4b127936f4b9283457","gaps":[]},
+    {"id":"payments/get-payment-instrument","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","error","missing","skeleton"],"digest":"sha256:a6aa1934594bf1d44e3559de532691050098ab2aba5c970b48e6aed51d63ead6","gaps":[]},
+    {"id":"payments/list-financial-records","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:3e3d27ef8540774128e87d68b6f62b4e883e7ff6184fc8478d03892601ef681f","gaps":[]},
+    {"id":"payments/list-payment-instruments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:099ada9e14b174585f0f60e644be266fb9acfb91a75ff969650be4464825296e","gaps":[]}
+  ]
+}

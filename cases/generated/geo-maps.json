@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "geo-maps",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"geo-maps/get-glyphs","cases":["required","full","error","missing"],"digest":"sha256:c8c7b0670c03d4fabdbb8b33fdd154279d58146136aa9ff974a1a533023d4732","gaps":[]},
+    {"id":"geo-maps/get-sprites","cases":["required","full","error","missing"],"digest":"sha256:08573e189145015b93a59781c10e66b58b2a4f2533f2bd3305c2f4b2c19016af","gaps":[]},
+    {"id":"geo-maps/get-static-map","cases":["required","full","no-flags","error","missing","type"],"digest":"sha256:ca1b8e7dd1198d11dbe00f9e08dc652464276a73f151e80c8a2c6f2eca913720","gaps":[]},
+    {"id":"geo-maps/get-style-descriptor","cases":["required","full","error","missing"],"digest":"sha256:4b0c8f0faed9339f34561a2d4c1f6df10e4279899f1e05673932a404e785d355","gaps":[]},
+    {"id":"geo-maps/get-tile","cases":["required","full","error","missing"],"digest":"sha256:1ac02051cf996f7423cec77e0142ae61ca87c3edb9252f8d00cf34fb2b435f76","gaps":[]}
+  ]
+}

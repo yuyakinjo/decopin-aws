@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "ebs",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"ebs/complete-snapshot","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d4a7c1dc7da18834f8337d8d18addce99f114841951e58ffbf1b8863e7cfb4c1","gaps":[]},
+    {"id":"ebs/get-snapshot-block","cases":["required","full","error","missing","type"],"digest":"sha256:48851b6c21dfa59a3b12bfd11be152a26a4242aefce162bb72e9660defa408cb","gaps":[]},
+    {"id":"ebs/list-changed-blocks","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8664ac0079d549f66ee320cdc171a90606b97c2c050053d17140a55cc5e21f05","gaps":[]},
+    {"id":"ebs/list-snapshot-blocks","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e27b00cf701fa093f22fcab2afc07bcad62fef2c39aa8d8263aac600b8862fde","gaps":[]},
+    {"id":"ebs/put-snapshot-block","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f6747edc416c4c699cbac03f24e569a78af301bb002b29a362f38bef26811dc4","gaps":[]},
+    {"id":"ebs/start-snapshot","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dcd9bfa6a9262e1ff4548249346febdb1d498e93fa86548fe9ce4e2421d00735","gaps":[]}
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "workspaces-instances",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"workspaces-instances/associate-volume","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cbf9fb4eb97945dcfd84cbcffbd8c3f05468af8b489d8bbb33d5bc7fb7e7000d","gaps":[]},
+    {"id":"workspaces-instances/create-volume","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d9e0c9ab7bac8720349845e396229bec8aaa18f78fdf2cc3889a11af99ee4943","gaps":[]},
+    {"id":"workspaces-instances/create-workspace-instance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ae4f2df9b5f6b5b5f7a3d43c3efbb4847fdd3a0350a1efefcc8782824be9c222","gaps":[]},
+    {"id":"workspaces-instances/delete-volume","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:44165a35fc2307f591839d622e3e71665e27ed22a767d945bea00623c7f5e7c1","gaps":[]},
+    {"id":"workspaces-instances/delete-workspace-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:33682ef76df6b998cab8b323a49d806c5ac7393f605641f9e5954c5e0864b23f","gaps":[]},
+    {"id":"workspaces-instances/disassociate-volume","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:31a0dff819812b602f542e41c358d8672fbfedac42b1b17fc977881bbc4df212","gaps":[]},
+    {"id":"workspaces-instances/get-workspace-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:958c3a0152a146bdc94889594f471e194d201d1554fff55b9b801255bb56bfc0","gaps":[]},
+    {"id":"workspaces-instances/list-instance-types","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:391937e7e36ad20e10ac6ddba86a1a65b0dce86b9f25589f563eddced81330ab","gaps":[]},
+    {"id":"workspaces-instances/list-regions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d5522ed8878ff55224ff383640e7bafc2520feba314b353ac3ab598cffcdc6cd","gaps":[]},
+    {"id":"workspaces-instances/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a784a46a658a87aab98b52728b5678a1b6b94e4f792a6d89ea902545d8c92947","gaps":[]},
+    {"id":"workspaces-instances/list-workspace-instances","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:793898cb032a80699251dbcccbae84ce16ee6af32762803e891e80de94e1df77","gaps":[]},
+    {"id":"workspaces-instances/modify-volume","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8a5c793600c8f34f5e277921e9863185cedb2a263b3e1750ded4906b3a918e40","gaps":[]},
+    {"id":"workspaces-instances/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6869ff90eaa51a5796bd182c776cc73f897d3f8fff4ec277ff5234efad1c152b","gaps":[]},
+    {"id":"workspaces-instances/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cb3026a206fafe644544aa26f7df6766acc156d6fef466f9e1fbbe580197b332","gaps":[]}
+  ]
+}

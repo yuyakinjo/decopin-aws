@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "nova-act",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"nova-act/create-act","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5e8c9006956ac240dede470338b66441bbdbb8b7788edf4f04d7e631edfd4ca1","gaps":[]},
+    {"id":"nova-act/create-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2f84ba332ffad50f0e837ac0daef8ea821ac368597b8afce8cecd21eb98c4006","gaps":[]},
+    {"id":"nova-act/create-workflow-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6c9f8ff0134bf932aaab4c242b93fcbe4cf839bbf1e55f5f9bb162785cb7b3f0","gaps":[]},
+    {"id":"nova-act/create-workflow-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:843102b371674936665f0a0895053d69ae0afea55a8adde4b23d83d221d640c8","gaps":[]},
+    {"id":"nova-act/delete-workflow-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7fe58f351abb9d468233faa49b71aa2094e22e23f03861d23fa13971a1709934","gaps":[]},
+    {"id":"nova-act/delete-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:42269410f75e482efa2d3b16e5dfe51b7feb5b8843937db70e3ad56b92766075","gaps":[]},
+    {"id":"nova-act/get-workflow-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:707a8810ca6ef1caed3d23c803b4bb2714132ab636d3cd280893997247f530cf","gaps":[]},
+    {"id":"nova-act/get-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4a824efd9138032934797934a89a55a98b690a9a4071e5cb72351f28a7edafec","gaps":[]},
+    {"id":"nova-act/invoke-act-step","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:00ac2220e369f6e9420fba09c60471e11b4c381288649241f0139de0a903e3dd","gaps":[]},
+    {"id":"nova-act/list-acts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:3e2fc95a32df323b4f7d63f25622e5e381b7054178b03a90ce3d7ed99c5a959e","gaps":[]},
+    {"id":"nova-act/list-models","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bee0e4376977d5c4467c7a1ade5d3265bf2b9a2e86909b0ee7c836a2c4da3293","gaps":[]},
+    {"id":"nova-act/list-sessions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ce89ef261f7bfd893a2db821edc941467a00bf4102904fac3294850bd375e9d3","gaps":[]},
+    {"id":"nova-act/list-workflow-definitions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b2a85aeff73d2915a7476a7189bab0e4b1401b02ce58e00089af48fe6e766975","gaps":[]},
+    {"id":"nova-act/list-workflow-runs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e088c5f3d50c07dc74b16bb0018bf0ec7983bd0fa121e2620551d0f274bad70f","gaps":[]},
+    {"id":"nova-act/update-act","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8d8cf1a2de2ef5f6cdf78892741d36239712bd1009ff8b97cdef973a84395f5e","gaps":[]},
+    {"id":"nova-act/update-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c0132f92c3750e96b64a9095247edbf2267efb428e0275601d7922f34b2761a","gaps":[]}
+  ]
+}

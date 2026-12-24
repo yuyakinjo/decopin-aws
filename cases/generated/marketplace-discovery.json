@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplace-discovery",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplace-discovery/batch-get-offer","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b5c15224154ba1a86459d4b90c84e30cbfc99ebe0e366ae2819d220f79c6e409","gaps":[]},
+    {"id":"marketplace-discovery/batch-get-product","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7cfc9f245e5523456c659e1e18cb114b36a929dc789985331ced6de2ec15eca1","gaps":[]},
+    {"id":"marketplace-discovery/get-listing","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:95385a3528e26c310f54a0c0dd85b8e24092c8686fd349685577ea83f930a853","gaps":[]},
+    {"id":"marketplace-discovery/get-offer","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5275e8bd3e81cafc1202c9352a6e5f29c5a156c5865f333aa7cea8e49ad3a40f","gaps":[]},
+    {"id":"marketplace-discovery/get-offer-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:00ff2e50c4660206dc2fff824f5bd434bc9dea8faba2c53078e069205ba44726","gaps":[]},
+    {"id":"marketplace-discovery/get-offer-terms","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","output-3","output-4","output-5","output-6","output-7","error","missing","type","skeleton"],"digest":"sha256:644e2fc7dd5407900c0ddcfc999947849a98d4392b1f3f32220825330e7b15ce","gaps":[]},
+    {"id":"marketplace-discovery/get-principal-offer","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:095c6caac12fdfe6c433bc7dbfd2f89a64176ef29d0b871530f571c8e5842afe","gaps":[]},
+    {"id":"marketplace-discovery/get-principal-offer-terms","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:91a40310d18168b1e8bcc8201c17bd79f5188b111fb2a390d2ebbe3e0afc108b","gaps":[]},
+    {"id":"marketplace-discovery/get-product","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:004f0ef0bbd6a343dbbccb7d01a39984d0ba728b2c35f9e752abb513121c67ea","gaps":[]},
+    {"id":"marketplace-discovery/list-fulfillment-options","cases":["required","full","pages","no-paginate","page-options","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","output-9","output-10","output-11","output-12","output-13","output-14","output-15","output-16","output-17","error","missing","type","skeleton"],"digest":"sha256:145aa3734ea465dbeed21702e833f9196309ba8282cd3dc24535836d9c2391e2","gaps":[]},
+    {"id":"marketplace-discovery/list-listing-attributes","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:492d70ea62ae1e80b3cfc94c612d1e38413e0a155ded53473ef93fbe09b5a598","gaps":[]},
+    {"id":"marketplace-discovery/list-purchase-options","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:5a61f1919b34ff4bcf6cb0bc11e0f392e4c090d7b45afa6183a2dbd902eab50b","gaps":[]},
+    {"id":"marketplace-discovery/search-facets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:33c48d6515ccf6078994eca7cd6a043a9f34cefd859f30a8de4e5b427604e708","gaps":[]},
+    {"id":"marketplace-discovery/search-listings","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d56e15552420fa5288f29f88a849d9fbaae3a4d347c891501e151410c9341907","gaps":[]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "importexport",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"importexport/cancel-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4f7db0fe0219e04e1148ae0ef7d720b378aa82e49497a24b3a70436d90706b93","gaps":[]},
+    {"id":"importexport/create-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f6fd21b724761e08cd957536466743917705907c287cdb84a8dec93db1d5d497","gaps":[]},
+    {"id":"importexport/get-shipping-label","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9bb0622525665ec9211ec44e167ba3828c8cb55fff944f0f773eb6efa2414267","gaps":[]},
+    {"id":"importexport/get-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:294d43097c31ffcd40baba8236d44e96480574e32557881c898bdad71b90f622","gaps":[]},
+    {"id":"importexport/list-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:4e3d8a8095852eb0b66c4eb3de22d7456454455edc605f774c50c3c18df6bfcb","gaps":[]},
+    {"id":"importexport/update-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:86d560188845cedeef4a542dbff2c272b734535f036e764516aeb8512c48c698","gaps":[]}
+  ]
+}

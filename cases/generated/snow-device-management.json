@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "service": "snow-device-management",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"snow-device-management/cancel-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6d1e4a5358e02b4824f39cb8e35ca7a6e3d0cc0adbe3e453436c36b3e73d37bf","gaps":[]},
+    {"id":"snow-device-management/create-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:11c03502db9783ea3fe6b1bbff19faf9931f4b13570ac757fcbba608042f2303","gaps":[]},
+    {"id":"snow-device-management/describe-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8e6eb76d1f8f2f4c185ba2db77c151a6408a713828071ba37343424387c47c0d","gaps":[]},
+    {"id":"snow-device-management/describe-device-ec2-instances","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:16ee4167e4225f44f241913d9b9ba5f95c0148d0ec488cc216ffe5a0a0053fc4","gaps":[]},
+    {"id":"snow-device-management/describe-execution","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0c765adb43d38e048a3536a47073e9dd62c014db303d4e44337240c4260085bf","gaps":[]},
+    {"id":"snow-device-management/describe-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5ccc710fbbbfbcbddaffa844a6a7d96e0a7df4205a37a631ac6ec464e2cedb6b","gaps":[]},
+    {"id":"snow-device-management/list-device-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:802894efc7ce1809474d5266c79d6d1463dbddf38f81674e72fd637247371098","gaps":[]},
+    {"id":"snow-device-management/list-devices","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:c430d8746e4ec03ade835505b3fc91c305364e371b2ebdfbbea60f330a12c617","gaps":[]},
+    {"id":"snow-device-management/list-executions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:416e6080aba82faba0f14787c14f7de1101ff918af79679019519a38d1959807","gaps":[]},
+    {"id":"snow-device-management/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5a19129c27355e3301da5da740d2dea182e80b3ba196a85949425a96a264843c","gaps":[]},
+    {"id":"snow-device-management/list-tasks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:fd64ddeefb29bc59a4d4e142f01d6a833ea4dd82c2b0fb63bfe1f48c489b3b9d","gaps":[]},
+    {"id":"snow-device-management/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:23bb5960bd6eac1ab962b9fe9aa06125a61e6fba8fc04c9257701cd14843f136","gaps":[]},
+    {"id":"snow-device-management/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f336ca9ef04be0e8b2b2b9bb3de5bb76e9449b9906032f0c18f07f5ea1704d62","gaps":[]}
+  ]
+}

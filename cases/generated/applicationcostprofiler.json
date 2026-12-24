@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "applicationcostprofiler",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"applicationcostprofiler/delete-report-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:acafe3536327f749ab7eeed0710cf4bc397455e91dabe4f3d0a97268fcc936ec","gaps":[]},
+    {"id":"applicationcostprofiler/get-report-definition","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f913ff3c188a943db2d30366bd181719257ea6c99fb7afd1d6b4a1dd41bd740b","gaps":[]},
+    {"id":"applicationcostprofiler/import-application-usage","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3c39f78aaa7ed62e385b32f0b3dbbfc77de45c929facdd3ac15f0af4ff51e5d6","gaps":[]},
+    {"id":"applicationcostprofiler/list-report-definitions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6b4bfbb4fd3352dadb3b2bd7a6c33b91f694a327e2ab783f17f7ddebbaf9ccf5","gaps":[]},
+    {"id":"applicationcostprofiler/put-report-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dfe056f3a41c7033910e88d78ac2b051073b979c19c8ae8931160fee8c428909","gaps":[]},
+    {"id":"applicationcostprofiler/update-report-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cdefdd0080f4b0d6862e20847ed36aa88cbd74d823534727a7303cb46d79ab76","gaps":[]}
+  ]
+}

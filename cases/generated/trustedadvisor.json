@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "trustedadvisor",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"trustedadvisor/batch-update-recommendation-resource-exclusion","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0eb707833a5fa3ac04d12580a4e8eeeb797c7a2ec336f269ec390eead0928366","gaps":[]},
+    {"id":"trustedadvisor/get-organization-recommendation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a224b6692e0a699e3ed22c322a7fc777fca5b0cd1c25bd31f4d9f67b229998cd","gaps":[]},
+    {"id":"trustedadvisor/get-recommendation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ffc2432e00cf036b616b7f01d6dd34247c2de367fc10addad0b0897ecd6d99e1","gaps":[]},
+    {"id":"trustedadvisor/list-checks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7a2e95fc7d6bba8cf68a95fbb02b56b7769aadff3221ed8c9dbfce3e236ca63e","gaps":[]},
+    {"id":"trustedadvisor/list-organization-recommendation-accounts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:895ba4cf496e0f50c75b321b154cf12165e6fcc5dc93da5196db468fbb71b238","gaps":[]},
+    {"id":"trustedadvisor/list-organization-recommendation-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b4eca0802a91563a57e67b9fca81dd1a307cc1e4c8ed54228624d32c55ff1db9","gaps":[]},
+    {"id":"trustedadvisor/list-organization-recommendations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:426daff247a33a063e14e3ea8e0dbe7064130bd05151ac69f3f39b35fb51742e","gaps":[]},
+    {"id":"trustedadvisor/list-recommendation-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:99257eb266d50c7820ba0807dd923bb1a97ed24f294e2386922a460e6aaea2e7","gaps":[]},
+    {"id":"trustedadvisor/list-recommendations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:aeca921d680c458635127546e84a2870578c5eec0cbfb60ded472a2aec3ed2df","gaps":[]},
+    {"id":"trustedadvisor/list-recommendations-for-resource","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:6bae44775372bdafafa0fd4a24da2d65b2fc22c6c01fc106e53fd4d590a64da2","gaps":[]},
+    {"id":"trustedadvisor/update-organization-recommendation-lifecycle","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fb1f86e7c83c3343f781e5ae7c1d3f6b1ad7ab8174110043a0943b4166770daf","gaps":[]},
+    {"id":"trustedadvisor/update-recommendation-lifecycle","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed3b5321304a5102074b601772453279054893d332a1edc1c298fdd0e85452b7","gaps":[]}
+  ]
+}

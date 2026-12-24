@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudfront-keyvaluestore",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudfront-keyvaluestore/delete-key","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e82c857990e2012935d53acdb60c204ff0aaa8f6bfbea0de58a2a56d72c62424","gaps":[]},
+    {"id":"cloudfront-keyvaluestore/describe-key-value-store","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c48962983f01d194a1da7ac19d831f6fe9035b6d4be1eae2448ccde3b6f0f0a0","gaps":[]},
+    {"id":"cloudfront-keyvaluestore/get-key","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:888b4f4915ec06c5c1db00637e7e3e4b75dbd3db88f4ba97ec0218e83900ce85","gaps":[]},
+    {"id":"cloudfront-keyvaluestore/list-keys","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ad7976ce371297caa972dc6eb31036a0883c88f8d66a807b020337bb7f7b2467","gaps":[]},
+    {"id":"cloudfront-keyvaluestore/put-key","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f1361c5a3319ba777863c870ef6faef3ed3381c5d2013a90909ecf4d10203c5d","gaps":[]},
+    {"id":"cloudfront-keyvaluestore/update-keys","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:06138f191920edcb33cc41ec5040d0f8a468785d6aedfd7e521eb0a7b3001d38","gaps":[]}
+  ]
+}

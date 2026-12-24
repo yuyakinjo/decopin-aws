@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "chime-sdk-meetings",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"chime-sdk-meetings/batch-create-attendee","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0203a069f2ef80d0940ed78813485737471d4a1155f8ca055d1fc72a5f118539","gaps":[]},
+    {"id":"chime-sdk-meetings/batch-update-attendee-capabilities-except","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f516e4115e4dafa7f9abd37ef47bb420603211286d58f8a431c23616cb08bbb5","gaps":[]},
+    {"id":"chime-sdk-meetings/create-attendee","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7742a2c1c693cc1e801ef159b95a03d83a4b3ac48f6ecc7eff75beda0c97630d","gaps":[]},
+    {"id":"chime-sdk-meetings/create-meeting","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:87d1e0def679e6a632c56f623b38ebbb2b8e5224022d58b69a038bdf4c9c32e1","gaps":[]},
+    {"id":"chime-sdk-meetings/create-meeting-with-attendees","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:44300df3f1d69d0e8698bcce145810c581b29d595287429a9bd86ebae9049377","gaps":[]},
+    {"id":"chime-sdk-meetings/delete-attendee","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9036dfbb1d9d12586c1439afc10ba141b603144f992c278bbb317ea2e37dd61a","gaps":[]},
+    {"id":"chime-sdk-meetings/delete-meeting","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d521da58d00fdbacdfee116208b5f3c088841d295a6cfcbdd9774af5dd05285a","gaps":[]},
+    {"id":"chime-sdk-meetings/get-attendee","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1ec70f8e8db997e611a72b86d3171fb369916f58d12764f7ac45670ebb021a08","gaps":[]},
+    {"id":"chime-sdk-meetings/get-meeting","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:29b3697cd9f28fff487c2dd7d7187f4fa58ce09450198ea0b2c95207664d5fdf","gaps":[]},
+    {"id":"chime-sdk-meetings/list-attendees","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:171d2189a6946f69d76a75a79a24f9978c3a43c048cf8b8c38d0d8a8750527ee","gaps":[]},
+    {"id":"chime-sdk-meetings/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:976937005cbb41c7ff67d9b4ae22208d729bb9792e862db1b02d832b579e12f0","gaps":[]},
+    {"id":"chime-sdk-meetings/start-meeting-transcription","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eabc7afa3d3741142b3f04b941823bed034a4668ac7f968f5a5e1450fd6950d8","gaps":[]},
+    {"id":"chime-sdk-meetings/stop-meeting-transcription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6769b5ac44fac65c04b2fc7f66d5afa50e6dbcba74b5b77bbf7e6e7ea351b92e","gaps":[]},
+    {"id":"chime-sdk-meetings/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cc806ef59923d8f5ee856be8c33a23bf7879c159783b3118005df033407617be","gaps":[]},
+    {"id":"chime-sdk-meetings/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ef8721ee8c14880fc9b841cc2d357fb9b6dfe714ec3fae9d84ff357765619888","gaps":[]},
+    {"id":"chime-sdk-meetings/update-attendee-capabilities","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:29708cf260b8cb0c7f20b4cdf3dd0c7dd6223e64fbe035e1ce0f150f91f9262a","gaps":[]}
+  ]
+}

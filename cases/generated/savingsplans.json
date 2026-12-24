@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "service": "savingsplans",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"savingsplans/create-savings-plan","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:16c768974f3d4c58befb713c2851922b3ee8d9537d3073a78cb375dfa1c5b35b","gaps":[]},
+    {"id":"savingsplans/delete-queued-savings-plan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:db9a07c22ba05e7f8c8b04b12be4fdf6fcd120848839beee2ace422ab481da09","gaps":[]},
+    {"id":"savingsplans/describe-savings-plan-rates","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:842c8dbfae1904322f71c4f78d4b9fa63612a353227c484cd461456342c4ddf9","gaps":[]},
+    {"id":"savingsplans/describe-savings-plans","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:9fed1876bb3ce9fd03d20ac2f7576caebd903f07fa79125f4de6f6d27c787c66","gaps":[]},
+    {"id":"savingsplans/describe-savings-plans-offering-rates","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:fee73c9e7a08e7806f7e962e358e5eb1fbb222e1a6cf26fefeaf6df3adcf957a","gaps":[]},
+    {"id":"savingsplans/describe-savings-plans-offerings","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:deb2b87a8648d92f064135522202f0432b2aa7a57c632d21dc24f3a480998fa8","gaps":[]},
+    {"id":"savingsplans/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea52727cf01e758e2eb1150edbe5ed8e6d200709743783236d40b8c9f221ecfd","gaps":[]},
+    {"id":"savingsplans/return-savings-plan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:830c0bc5b3f18f9d5168416fea67fd392115a48964f6c531ba6cc3844e47d552","gaps":[]},
+    {"id":"savingsplans/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:78bc7d5eb0ac4bca24087e6f0c7a9c51ad0d5a1c083ac940f68d46627cf6a4e8","gaps":[]},
+    {"id":"savingsplans/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c89b8306c27d8edd139ab6cfbc48864a608a1cfac244f1489934fcdd03bedc0b","gaps":[]}
+  ]
+}

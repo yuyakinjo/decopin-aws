@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "managedblockchain-query",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"managedblockchain-query/batch-get-token-balance","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:e8623f0cccc1c1b4135fdb8f73aac4bc35f8b1fa9e8c764345c93cb0e7b9bfd5","gaps":[]},
+    {"id":"managedblockchain-query/get-asset-contract","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ad48e17af5ae34e611d83147ad0cbdb56a56d63cb5f9c08c11006bb69109ac17","gaps":[]},
+    {"id":"managedblockchain-query/get-token-balance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0bf6ea3d2539cf4577809fed52246c63be5c84b390a72649e3fcec1bd84a8a1c","gaps":[]},
+    {"id":"managedblockchain-query/get-transaction","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5db178d60c302335d13fde32ef6dafff9153536a76dac1ad3c2f49605bb1aede","gaps":[]},
+    {"id":"managedblockchain-query/list-asset-contracts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:40419cc8e344c092dcc751117df407fd482458b8f00effe840b769c9de1d42ca","gaps":[]},
+    {"id":"managedblockchain-query/list-filtered-transaction-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e7b65774fe0790ad0ed093979c7742a377905fd102da136713310e1e6cf993cf","gaps":[]},
+    {"id":"managedblockchain-query/list-token-balances","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2962e4ee29e20aa89e25eedc10fbf4b0a93884d9f1460bba5d22a810e236af86","gaps":[]},
+    {"id":"managedblockchain-query/list-transaction-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:92acaaa8b56bd3c7627b129a062d3eb72278d6c063ed0b4c3fe6ddafcf74e4eb","gaps":[]},
+    {"id":"managedblockchain-query/list-transactions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b148b0def86c9c06aed9b610f9c4f3fec63115644ff55166462af787897903cb","gaps":[]}
+  ]
+}

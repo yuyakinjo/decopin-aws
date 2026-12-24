@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "appconfigdata",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"appconfigdata/get-latest-configuration","cases":["required","full","error","missing"],"digest":"sha256:e29ae0f53e7e3a20771f93fb2bb9818cdb42d78479251c1cda0c37600e3cec8f","gaps":[]},
+    {"id":"appconfigdata/start-configuration-session","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7fc43f8c9338e6944d29d574ca52edfac1724575c5720f238f906a3ca54d1c50","gaps":[]}
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "license-manager-user-subscriptions",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"license-manager-user-subscriptions/associate-user","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:887476ab51385d66e5924c13a990b717b1c428178b7c96f04c79e7f59f696e84","gaps":[]},
+    {"id":"license-manager-user-subscriptions/create-license-server-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:86f94f0e64523c29b35c947e29b0c10885722357c67afb9b41976d90bcc6e7b8","gaps":[]},
+    {"id":"license-manager-user-subscriptions/delete-license-server-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:56cafe94931e58e762cb98c126fcdb093fb4f852b75ba47e09d7af9144e239d6","gaps":[]},
+    {"id":"license-manager-user-subscriptions/deregister-identity-provider","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:6b8506c4fe8ded367a278722c72322e11b48098d195a890a5a48438964c94434","gaps":[]},
+    {"id":"license-manager-user-subscriptions/disassociate-user","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:2bd373fca7ea87e7ce1e0774166c9a6975381592a52ba922db78d36d22105343","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-identity-providers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:cf7bbb030f9a56ad9b96d1bc46c163d105afc9d546d33672eefbe118d0b76347","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-instances","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b31a85b2611748ed22f813c2b6bc110074916b3329449e74f47d41ec5f00ae2a","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-license-server-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:eb206b4667270e4c9a1e14acf3d446af9d511b9bd2aa1788f72d6698cebd7c69","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-product-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b246f7d53849f2e18831f7dbfa6f3e91116a5d19929a01addf792990f9a0f999","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f48b8506644e83ef8da7187a5aadbd673bb4bad134c6cf710413416ac80413b2","gaps":[]},
+    {"id":"license-manager-user-subscriptions/list-user-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:a648fc506ac998303d9210a60f0ac1cb00fba2f1bb4c0f59c88d0cabee2fcc2d","gaps":[]},
+    {"id":"license-manager-user-subscriptions/register-identity-provider","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:26c13481177146b32fed5dabdead640fc8024b421dc2add422a3f1d1d6fea0cd","gaps":[]},
+    {"id":"license-manager-user-subscriptions/start-product-subscription","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f76882262432575dd5b28785c32dec26a99878179b6b1dea725d97ab31a88d8d","gaps":[]},
+    {"id":"license-manager-user-subscriptions/stop-product-subscription","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:68fb8fe99cea98996f3720279078a3c368d069804c833787a79b50397ad7c6df","gaps":[]},
+    {"id":"license-manager-user-subscriptions/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b93bf5b17f7fd20477bf6ff49683e955f5e8294867547ae3299808f55167d0d5","gaps":[]},
+    {"id":"license-manager-user-subscriptions/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d96a33313503993e64053baabc0ed2df91470e8601025c8a916de5e8976ec84","gaps":[]},
+    {"id":"license-manager-user-subscriptions/update-identity-provider-settings","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:72c8f30645012d0d8b9e33d0f250167fc22efa9d11cf490034b920a526026c6a","gaps":[]}
+  ]
+}

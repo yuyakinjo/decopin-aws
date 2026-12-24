@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "security-ir",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"security-ir/batch-get-member-account-details","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9bd2f904ef6324539fcab869add5f93fd69b03a543d920d7ab8fc1d8bbe77f2c","gaps":[]},
+    {"id":"security-ir/cancel-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e6c8d17521282d52d31cdbc254a4f4c2277036adc32eae647dc437a41f890a1b","gaps":[]},
+    {"id":"security-ir/close-case","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:320ea2e564cd2af93c0b52b592efb0301e0b46687ce24db90e2b4a4d59eb8038","gaps":[]},
+    {"id":"security-ir/create-case","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8cac0ac6f0f068413a65ff4217ae22ee66bf0b888b749c7d60f5cf2cfabb3689","gaps":[]},
+    {"id":"security-ir/create-case-comment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04a198a3385114a74d233dbb7f5b190df1405beed9d022f86ec1a99d8841adf2","gaps":[]},
+    {"id":"security-ir/create-membership","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:273784e0bee30834dbac8b0a34a4aa8362613710fa1a9fe90c53b7a8f49017b7","gaps":[]},
+    {"id":"security-ir/get-case","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:09c0ac36ea2ae81175468649091154ecc1cd027ef3dd5826cd91b2ad860cf820","gaps":[]},
+    {"id":"security-ir/get-case-attachment-download-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:32d91c606fdb346a5ece56776eb3bbf79a682cde4c402db581894d0fb0a6318e","gaps":[]},
+    {"id":"security-ir/get-case-attachment-upload-url","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a39780ea2be8e78fc9e3a795190a075b726d739a02e35fce8bc7494b00d4376a","gaps":[]},
+    {"id":"security-ir/get-finding-metrics","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a892af13d222ad95ddaf9a6bc9aca53af08978a56358b62cf54da490adbedfde","gaps":[]},
+    {"id":"security-ir/get-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a9c4bb8f14f5a2c8a098622d5f61ddd4ede471fb7cbbccb9be6bce5519b538a3","gaps":[]},
+    {"id":"security-ir/list-case-edits","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e4b53fe2ac4e75adebc8e8c29c8b3306b6260bc1fdd0bf71763fee0d8ab1e3f2","gaps":[]},
+    {"id":"security-ir/list-cases","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9d49a49d5a2f51e7b0d0f05a982ba05aa3f789fff1b201819ff7c2ca5cf9c978","gaps":[]},
+    {"id":"security-ir/list-comments","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2a5d6b7cf9432ebdf30b7f88f53ed499985a6b56416995c0e32a460fa2a81c0c","gaps":[]},
+    {"id":"security-ir/list-investigations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:572da93d4af13e15bffb1965125ba7c8f87889b6cd219f6aaba598421a7ea7e1","gaps":[]},
+    {"id":"security-ir/list-memberships","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b72e699e90bf9f12a78da1bad96d6887d949d382394ace20b4f365afccd1eeda","gaps":[]},
+    {"id":"security-ir/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b384600f8b9bd44244db837540a925fdf0d9eabeed7d498896d1175e433f04d8","gaps":[]},
+    {"id":"security-ir/send-feedback","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1c5fe23822c2ea34ad80b025cbc689bda07c4c0d701d8e6ba74bf7d9af64a9d8","gaps":[]},
+    {"id":"security-ir/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c46c3fb1663781533a1fd4e38a34997b7bef6ef3f0f2908a4ef97ab37520c2c6","gaps":[]},
+    {"id":"security-ir/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:88418a04b8ec7af65c35c04738278d2bd8612c2c72e60095bdc4d341d130dd85","gaps":[]},
+    {"id":"security-ir/update-case","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:88c5bc361c1992406527b998a90200283e791900af18ff2acf30de92f1797717","gaps":[]},
+    {"id":"security-ir/update-case-comment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:724df23d49bd8b95b9ad4b68ebc3a9d0a188c48197f5d93f5daab981f10a51e1","gaps":[]},
+    {"id":"security-ir/update-case-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:22ae495e801c94fa1f22296e9967e542133baed647c1293d4b290becb6a4788b","gaps":[]},
+    {"id":"security-ir/update-membership","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:49e5cf2a0a565d2ad141550f3b5daa88c19b432621e1921e7e419e731cf0029a","gaps":[]},
+    {"id":"security-ir/update-resolver-type","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9fd828e33a86cfb40e2e2b41c31856358a8d446bef6611a52fdcae955bec2eb3","gaps":[]}
+  ]
+}

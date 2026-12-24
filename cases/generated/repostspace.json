@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "repostspace",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"repostspace/batch-add-channel-role-to-accessors","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b5388831059c561288a0e832accc3b7707247ffae49b1019b1018edf6793f981","gaps":[]},
+    {"id":"repostspace/batch-add-role","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:56c0c26b002cab8b0f253f752fa5293000346c667807318bd6df1b777421d633","gaps":[]},
+    {"id":"repostspace/batch-remove-channel-role-from-accessors","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b846a637d20a15286bc77b1011b7e52f1082c5b8b81528b90ce8e23c987a5c62","gaps":[]},
+    {"id":"repostspace/batch-remove-role","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c89b82a075200dba48838326fce6a7044b7aeadb6f3cbc596524d7ae5807470e","gaps":[]},
+    {"id":"repostspace/create-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4fe92609f6deb3eb0f3619cc5a6baf312bc2f1575f150115d03c2adb191d5d51","gaps":[]},
+    {"id":"repostspace/create-space","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2b8877f7c029c9761645d387d18aaa6364ad71a8e8172e908d967f282332593c","gaps":[]},
+    {"id":"repostspace/delete-space","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1209d2942d467918b9a89cf7a7a95de980ed2d15c538b2874dae0c95c6865e16","gaps":[]},
+    {"id":"repostspace/deregister-admin","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:de00fde4498ab68a3c0a3bc23381bc339b621ad733e302660d1f40dd4b1d82b4","gaps":[]},
+    {"id":"repostspace/get-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b8e5c6265e4f05dcd54eb46260726284292c78e16cb53487ab5eb59842344aa0","gaps":[]},
+    {"id":"repostspace/get-space","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9e535bf0288c3eebcb6d1779dcf7178f9cab56c285e68414c88322b46948be5d","gaps":[]},
+    {"id":"repostspace/list-channels","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e2dddda4b5164545cea46a3acb796a04c8b9f742b3ae85d0db46386c4db80144","gaps":[]},
+    {"id":"repostspace/list-spaces","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:bf909ffbdd0cc6fb21c2a20ed50afde1c0112ec037d5b076b7325c2e152dc21a","gaps":[]},
+    {"id":"repostspace/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2931431a6c5c5cfa96d18e68f146eae567addfacfe8fff80625054363d394d23","gaps":[]},
+    {"id":"repostspace/register-admin","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a10882827010ab45d9947454b52bd915a0afd1578b859ebf1db79dbdd2b7bd5c","gaps":[]},
+    {"id":"repostspace/send-invites","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c1f764549ea602169a490ed8ce471b2711ba8eb9d2f82e2484146a41fa1616ca","gaps":[]},
+    {"id":"repostspace/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a28c3e1dbbeea5bf54e07177e01570524bffcb0e5ec96ebe48985448e33f34d7","gaps":[]},
+    {"id":"repostspace/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:204d261202928b3e382ddc64371b3d3993fd90b5bbfd6fa0c7faabc70ee5cabc","gaps":[]},
+    {"id":"repostspace/update-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5c16d9211a9d8d263526a16fe4abec06777b45e4271f4695573b943e9a22e78d","gaps":[]},
+    {"id":"repostspace/update-space","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:77d26a0f09592d3063a8c5f97a8dffa999d67c7cc1bed535280c95c3f20281ae","gaps":[]},
+    {"id":"repostspace/wait/channel-created","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:da8fe63fff0392318f25934fbf786c8e7753cc64b2d75ca3bd1f6819663a3b57","gaps":[]},
+    {"id":"repostspace/wait/channel-deleted","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:5746de9db696bfc0be7c74e72903d51af6f6875a94b72447de2b339fc80d5c55","gaps":[]},
+    {"id":"repostspace/wait/space-created","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:17143bde64b103479a956e41a42c4067197ebce79380b7744d3845c9181c23e6","gaps":[]},
+    {"id":"repostspace/wait/space-deleted","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:a23a7523d380527587de84714ce495f257fb66c4f05b0ad67bca5d7a248154e9","gaps":[]}
+  ]
+}

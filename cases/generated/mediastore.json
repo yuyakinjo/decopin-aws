@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "mediastore",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mediastore/create-container","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b65900c9688f269108e143a0e4b24d9ce6b2476f5543fb7a0048306d2fbd41a7","gaps":[]},
+    {"id":"mediastore/delete-container","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3cf2091e196c886267200268d1c27176d515d91914d4323fb70b968a6e49c87c","gaps":[]},
+    {"id":"mediastore/delete-container-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bf373f5dd96f4143c02af7b4d9131a099b53df1de2028d250469930eaf61e175","gaps":[]},
+    {"id":"mediastore/delete-cors-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7c004269788a71ebdf11035e95c74c3ce8467995ebf43c19efa30d8d221db76a","gaps":[]},
+    {"id":"mediastore/delete-lifecycle-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d99e478c8b24f86465dc48fd591c4f0207849be39d34506181097177034b5db6","gaps":[]},
+    {"id":"mediastore/delete-metric-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:da08f93b16d62f967621c5758f9a850998c3dbf50846c976278167ce095d65e7","gaps":[]},
+    {"id":"mediastore/describe-container","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:93053e22ce37c19b04a4076dad244a89471c0e134c8a53e75d4a814d3a74dea7","gaps":[]},
+    {"id":"mediastore/get-container-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:34a80a44e2fc2fd06fb75464f11cbf108be30e921b921f0610d1a54315dd8fc1","gaps":[]},
+    {"id":"mediastore/get-cors-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c923ea3af6c6a2a193b3624114a214575e66748abb0607f7e0d5d5c9c49ff5d7","gaps":[]},
+    {"id":"mediastore/get-lifecycle-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:53f8a2f6b3f68c20d497b7d9accd74f94381ca36f76beec5b28c256f3c8fb511","gaps":[]},
+    {"id":"mediastore/get-metric-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4c6a4552ebe1286c5ecfbf6b869828041399833a01a7eb6dc249e334a31052b3","gaps":[]},
+    {"id":"mediastore/list-containers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b31068383931314fc056ac26f267c129fce6e5e349cff962cb89ad2cbdac07dc","gaps":[]},
+    {"id":"mediastore/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:610a736980862c52e6a129c0e666a407071b0a0e9b6a42a9d2acb056712d4a97","gaps":[]},
+    {"id":"mediastore/put-container-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:34fd31fcd2d5ba23fdf0b5bc77d514516435ab327c802fd8affac09764e1e498","gaps":[]},
+    {"id":"mediastore/put-cors-policy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b99ae62e0d5a226e546a95f7be0fd81c53a2d9dc9d73c486738b58ec5a7a5ce7","gaps":[]},
+    {"id":"mediastore/put-lifecycle-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:815401b87aa7368f072544e75aa2f1b27d4bc30b0b83adf5cd5c452ba51660f1","gaps":[]},
+    {"id":"mediastore/put-metric-policy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b1ad545f1c7c3396030ef09041e3040ab68d4160cee33533ec6fe16441d59201","gaps":[]},
+    {"id":"mediastore/start-access-logging","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04d4b8c2c825b01648d1e91891d7600122d1b7edba46656edfa0bc5d2ead9194","gaps":[]},
+    {"id":"mediastore/stop-access-logging","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27cfad32f73021db171c6c56e9572140fa5b0a959553aea1f9e9ef108093c97b","gaps":[]},
+    {"id":"mediastore/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:85f4e7941c3166d30818f9c90ff03117907e59cb5690f0c1aba4f540d45e301e","gaps":[]},
+    {"id":"mediastore/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7328892c707e219f7e65c0bab3db48a0323034b80279219687fde4dacd1670ed","gaps":[]}
+  ]
+}

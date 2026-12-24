@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "lambda-core",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"lambda-core/create-network-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:30373f4f23abc1eb8431d4c481e319f3a745b7c9760c12c05291a157d70470b4","gaps":[]},
+    {"id":"lambda-core/create-runtime","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:71a167e10f0602758ec8d5635ed036f6c18fa87f8fb351fce32e4ce9bf6fcd64","gaps":[]},
+    {"id":"lambda-core/create-runtime-alias","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:28f789d095e9e1055bc5b99dfc72c013b580ec4b6c13b87bf80cb2b73c752835","gaps":[]},
+    {"id":"lambda-core/create-runtime-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:be4c85ec216704d1461f2e2364b8339c837161fdfbc44931d77bc21f7b59b367","gaps":[]},
+    {"id":"lambda-core/delete-network-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ad9ad37458a4148f9c3d10f786eddbf0177ac42f2511e266eb524cf36e7369c5","gaps":[]},
+    {"id":"lambda-core/delete-runtime","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:aa7d9288e3c4ff988ba1105563777ee39ba70da6de344387cc53361f0be223fb","gaps":[]},
+    {"id":"lambda-core/delete-runtime-alias","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f10accc4d4a61772b5ecff5893a7bbef78dc4b4b280b906d58d742d1aa3265f1","gaps":[]},
+    {"id":"lambda-core/delete-runtime-version","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:308a878e47b45e1ab85f3161c6486df706ed915b94a65f85369b5d342eaf4833","gaps":[]},
+    {"id":"lambda-core/get-network-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aad0a938eff89eb2addb282c188e841a004e623f956dcb3caa0b1b0772180de1","gaps":[]},
+    {"id":"lambda-core/get-runtime","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:272e1ed6bd492a02a64e433e0d3e0994d90bb7bbd6283c9326d717e0374d6c81","gaps":[]},
+    {"id":"lambda-core/get-runtime-alias","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d3b339eeee604fc9eacba7cf0dad951dab9b8328466fdf7481f0322fdde4309","gaps":[]},
+    {"id":"lambda-core/get-runtime-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b185359ab2c14d50a379d318bc67c4afcf755d4fb06f5a79658bdc469c7f0029","gaps":[]},
+    {"id":"lambda-core/list-network-connector-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:d68a6732feb18aa2ea07af8382edc0c14b622ef9073ee8b5c1a488c2fbfc58fc","gaps":[]},
+    {"id":"lambda-core/list-network-connectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:0bb9552c1a54d0a542dd6f52b49a056a1e1fcd58ececb982950fadc06d515169","gaps":[]},
+    {"id":"lambda-core/list-runtime-aliases","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:313e1eeefe7ef8f5054649dbb9b69ec5d5bf1082df58ebc364c7339b7f90b77c","gaps":[]},
+    {"id":"lambda-core/list-runtime-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ae5b2b22fab30e4c32e1df04169fa4c9aee5a46f2a501be351c78baba2c77b0c","gaps":[]},
+    {"id":"lambda-core/list-runtimes","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:b379ed4a4ac4fd28c44be779073da3ba26ea251806842692631b441527df56d7","gaps":[]},
+    {"id":"lambda-core/restore-runtime","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a67c331e9e073c949fde4d0d82faaed2aa09681e040ec011f60b945110eab09d","gaps":[]},
+    {"id":"lambda-core/update-network-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ea2546392990ad6d2179fc4ddd399efe683a631411541d83835f7c1405c45aed","gaps":[]},
+    {"id":"lambda-core/update-runtime","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2c4d149df4a590bccdab5b40dc5f6fe46b86ba3252a8c6d14e1fa2b7f7c467a9","gaps":[]},
+    {"id":"lambda-core/update-runtime-alias","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fd89ccb2955d27e123a088daf7eafb5358894460605aade2e3275b0043e33a91","gaps":[]},
+    {"id":"lambda-core/update-runtime-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f64b56c8f61a637c33a6d231714071d7a94c2bd98a89568348b329061afd23f5","gaps":[]},
+    {"id":"lambda-core/wait/runtime-alias-active","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b2a75a2d65c07fc54ec148b234d2ffcf71014853f5f547ceb6e70bf5ab7b5d6d","gaps":[]},
+    {"id":"lambda-core/wait/runtime-version-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:0f680f411368e31e1f8b09aca61637e30ac9946194f82175d380fc11c3fb2f7d","gaps":[]}
+  ]
+}

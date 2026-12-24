@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "geo-routes",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"geo-routes/calculate-isolines","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e67a6a08de1dac542a5e90f63dbc730d3a34139993bb2c07d37e4192dae036cf","gaps":[]},
+    {"id":"geo-routes/calculate-route-matrix","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:418e19f045ac45028da1a7008f18e3fc12f7b515e99be5f6d64ee2ee25555f8d","gaps":[]},
+    {"id":"geo-routes/calculate-routes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2cd20d41860209efdc005853835c5362788aa78c0f5dbf9c27c43be09b7d1bf6","gaps":[]},
+    {"id":"geo-routes/optimize-waypoints","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9e3ccdeeb935bf1cc8c97a6dedd7e8f54e5ab2a3498fb203c2aad28ab21e95bb","gaps":[]},
+    {"id":"geo-routes/snap-to-roads","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7b6e1e36693c2bb0f108d0c38980770eb87f7fcd09a7246c130cde1b5c0e79ca","gaps":[]}
+  ]
+}

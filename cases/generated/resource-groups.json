@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "resource-groups",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"resource-groups/cancel-tag-sync-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:66195e75e57b626d37ef1e92504d45b9beed2217be25e121f53fa691c234747c","gaps":[]},
+    {"id":"resource-groups/create-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3dac5b3dee11db41c95c97fe322d3d5bf8c7c61bd7904675f6fc9fe7be63c859","gaps":[]},
+    {"id":"resource-groups/delete-group","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:df335786a474a26cc249b3f20fa412a118e81c35fb0c2dbac6af89195acca352","gaps":[]},
+    {"id":"resource-groups/get-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:76e709b3fa8bc3d3b213ebd48cd47c9df6db8426ad106dae5e55caccadeed435","gaps":[]},
+    {"id":"resource-groups/get-group","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:7637e6a21b07d315bd55740048fe06266ad71002fd027370c6d9cbacb8753dac","gaps":[]},
+    {"id":"resource-groups/get-group-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:9faa296a3f4a075a4d2e517476b779ee599ac9c70d96628f819eaf083702d6b7","gaps":[]},
+    {"id":"resource-groups/get-group-query","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:e6408354f78dc020b03db0a3046965a00f3b0685d32f45ff1c73cec6121b7ab1","gaps":[]},
+    {"id":"resource-groups/get-tag-sync-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3979811d8cee4012ec287eda6a36d2464ee0f844bcb154951885ab380b372749","gaps":[]},
+    {"id":"resource-groups/get-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:56de9b519ddf6f05d1248ba8965aaea3cbbcd98dd8bd3fe0a52acfe215c9f0d9","gaps":[]},
+    {"id":"resource-groups/group-resources","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6674f8a87852b7f50862eea922a311b6b509e6aed40b37110cc80894722ea26c","gaps":[]},
+    {"id":"resource-groups/list-group-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e127783493ad2e731353bb95123f1e3ae7e6034e6d5c61361d9e25c0572c2b94","gaps":[]},
+    {"id":"resource-groups/list-grouping-statuses","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:5d698d1fd622873c632fe56a4dd6e02f3934d9416f248443d99a1e2121339fa1","gaps":[]},
+    {"id":"resource-groups/list-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8227d6e41d2ff9147a31a2ea9cefdcb56b7ed75daad3dde2d3c83773760aace9","gaps":[]},
+    {"id":"resource-groups/list-tag-sync-tasks","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d0275b9029bdecedb65356778a29da9886131437511a2ac46f29f34e51676ed6","gaps":[]},
+    {"id":"resource-groups/put-group-configuration","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:5ff37fabfda6cf3b142874beb9b0c70ea897a535c12aed16ce2d4912e852fdaa","gaps":[]},
+    {"id":"resource-groups/search-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:8a0c81298ddf1e684a058cc32eaae4f1eb35dd7fa5726824abfe9019b0f462ce","gaps":[]},
+    {"id":"resource-groups/start-tag-sync-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6f93c37f7b909083371e4456618b56d16f76b5a987b03f5727af5fdd0b98d6f9","gaps":[]},
+    {"id":"resource-groups/tag","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f665d207df349f341a96d5db4f7e82923c14bf90ac59323bb83c22ea245efa99","gaps":[]},
+    {"id":"resource-groups/ungroup-resources","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ee15dcb10e97b9306a36f4856ad5ee41873beb2ba90ddbfbe59f599d9aaaea83","gaps":[]},
+    {"id":"resource-groups/untag","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2c311bc0b78363af159a7339a4f770fc50e1c4d06d66f47ac0d7eed7a15ce034","gaps":[]},
+    {"id":"resource-groups/update-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:25e0dcba4d91526e8db91797894381243b20342079ad472cd341712714bdd11e","gaps":[]},
+    {"id":"resource-groups/update-group","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:1cb4c2e914360b83f05ee52b3e92fa2b14d6dfc256f6daabcd526f9966a700ad","gaps":[]},
+    {"id":"resource-groups/update-group-query","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6f01491d54df66381bde86071167b657746642ff96c03d5055aa6c9f93f57e05","gaps":[]}
+  ]
+}

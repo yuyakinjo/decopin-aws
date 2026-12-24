@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "translate",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"translate/create-parallel-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:53e3fc789c4705a224107491b567d10d6115c2cb6e16776c7be87b800bfc7c86","gaps":[]},
+    {"id":"translate/delete-parallel-data","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8a27a39c803bf1fc34c9ad808e44e6cd0e52ba6231efd759da65c8a0fbd9c4e3","gaps":[]},
+    {"id":"translate/delete-terminology","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dd02ac2da313a7353d503ec229b88564b05ff921c2e7b3281dbb19f443036eeb","gaps":[]},
+    {"id":"translate/describe-text-translation-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d4425b52d6019eeb2db563be54a345139d0686bc8c96419804b46053a8d02a32","gaps":[]},
+    {"id":"translate/get-parallel-data","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:46794c287e8d7c700da094919f9fecc56b3a96a3731360040f08c6b9e93d79ce","gaps":[]},
+    {"id":"translate/get-terminology","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eb43c7e035d5ac65f10fa583f58587a29591d5a321ade6c310da667f586ca59f","gaps":[]},
+    {"id":"translate/import-terminology","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ae88a6c4bbc71d1d11cadff196dd00f573ddb81f09753cfe032bf048eb36a55b","gaps":[{"id":"error","reason":"終了コード 252 で終わる"},{"id":"full","reason":"終了コード 252 で終わる"},{"id":"input-json","reason":"終了コード 252 で終わる"},{"id":"required","reason":"終了コード 252 で終わる"}]},
+    {"id":"translate/list-languages","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:1987494246888672bafcf2048061cf88ab043d521fae2902e95dedecfbd6160a","gaps":[]},
+    {"id":"translate/list-parallel-data","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:7e9c5a247f97eabdb12ddc783e41ea0b6b14ad9a749c7ef1fcf1f2b4d42e47d3","gaps":[]},
+    {"id":"translate/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:385ff7b73d6ef84a0f8fb22227de09466d194720e95f33fa9f1855ba5a029afe","gaps":[]},
+    {"id":"translate/list-terminologies","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:33c2054e889326d89e88eef9c6d763d305c19d790b7f24ff7f6d43c501475f97","gaps":[]},
+    {"id":"translate/list-text-translation-jobs","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:579d0fc8ed8c14f159bae9e5780a649d919017a2714c5d52cef7860ad654cde0","gaps":[]},
+    {"id":"translate/start-text-translation-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2427d8311c2902c4e0c4b2e79844d99a06f1a54ffa49f99d459adb9b448412ad","gaps":[]},
+    {"id":"translate/stop-text-translation-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:94e200b31ccfac768dea9425e7738256a18a563c69fa5c6c31829ffa26c05847","gaps":[]},
+    {"id":"translate/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3aacbde452b0598c7c988435c6b439eed40d21282a5e3d66f417257f39b850b8","gaps":[]},
+    {"id":"translate/translate-document","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:932601b25dd822161eff7d52516286af761ea5791cf3d1befa504951bb184193","gaps":[{"id":"error","reason":"終了コード 252 で終わる"},{"id":"full","reason":"終了コード 252 で終わる"},{"id":"input-json","reason":"終了コード 252 で終わる"},{"id":"required","reason":"終了コード 252 で終わる"}]},
+    {"id":"translate/translate-text","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8f420ac9c39ae2107f0a6f88a9da4758853455d832ef964375a77835a72f3829","gaps":[]},
+    {"id":"translate/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1133f5c1dae564abdd814dbb87a6cc11c7f11d7016abf7011a266329a664c8a2","gaps":[]},
+    {"id":"translate/update-parallel-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:57ebf6a59c5d9e97dd2c10d70e3c84f1fdee47de89e4388cc643282c1bf15da7","gaps":[]}
+  ]
+}

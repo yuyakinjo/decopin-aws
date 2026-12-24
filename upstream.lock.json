@@ -14,5 +14,6 @@
       "sha256": "sha256:82cba68b676b33949cc3e5ba864e3f0f0aaf46609e18a267cbb0ee4dc641b6be"
     }
   ],
-  "ledger": "sha256:2e4f85d2d13d25f9e3e9d262156f6f43f47dac01bb99093d3a2c800d86a3cc9b"
+  "ledger": "sha256:2e4f85d2d13d25f9e3e9d262156f6f43f47dac01bb99093d3a2c800d86a3cc9b",
+  "cases": "sha256:ea152ac62b23abb23ddbdae99aada93d56e0730750b7e1b32680ac60a1b998ad"
 }

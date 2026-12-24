@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemakertrainingsessionruntime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemakertrainingsessionruntime/execute-sampling-operation","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d5ecba1cf65b8af41a64b5d1092704fda0d1f8d3f3bb44ffd86ca61fec5d78d0","gaps":[]},
+    {"id":"sagemakertrainingsessionruntime/execute-training-operation","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b0bcc19fea6a57a67f4a3a1946d2e49ce2c1206b7f99c1392b1bb087e5805a8b","gaps":[]},
+    {"id":"sagemakertrainingsessionruntime/get-sampling-operation-result","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:637385b9fab5f7cc2a8a8182980f50c515628caf32e6ecb26291792b9613b4e9","gaps":[]},
+    {"id":"sagemakertrainingsessionruntime/get-training-operation-result","cases":["required","full","input-json","output-2","output-3","output-4","output-5","error","missing","skeleton"],"digest":"sha256:eee0c364610f721d8e540148f320dcb09e0e9386cd2e78dd64ecea5e6ef496c0","gaps":[]},
+    {"id":"sagemakertrainingsessionruntime/sample-training-session","cases":["required","full","error","missing"],"digest":"sha256:66c29703dc35fc2b7fbcdd0f86f89dee70f256a3961e7b5e9ea4db70d4f67269","gaps":[]},
+    {"id":"sagemakertrainingsessionruntime/sample-training-session-with-response-stream","cases":["required","full","error","missing"],"digest":"sha256:82ed5ea390861fe63bfda2992cdc5d549ad74594d3a3750f55b2ab2065ad747d","gaps":[]}
+  ]
+}

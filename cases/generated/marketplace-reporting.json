@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplace-reporting",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplace-reporting/create-data-subscription","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:03a815a5b073324bce77605766514fab97c3e7d37a7c3d1efd7ed32be9af40ee","gaps":[]},
+    {"id":"marketplace-reporting/delete-data-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e3272d7e6c74551520242710388d6ed8b1ce084ed2dc5889184dccdf964a4510","gaps":[]},
+    {"id":"marketplace-reporting/get-buyer-dashboard","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:db9fe0ecf44752a6d413c6218663a973c82034c758310496b231f7265da92632","gaps":[]},
+    {"id":"marketplace-reporting/get-data-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:54fcd39295bda23ac1ddd53391afcc4f40522dc2757e3f53eaaab74033ad0a7d","gaps":[]},
+    {"id":"marketplace-reporting/list-data-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2c361b1c953c2a7bdff176eecbabaf530bbf952bda92af927f949615771d7f88","gaps":[]},
+    {"id":"marketplace-reporting/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3e494312acc2597d2a4df0b29eacca077ec2259b726ced8ff4b2a822bfd907cc","gaps":[]},
+    {"id":"marketplace-reporting/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4282852f019ec35ca7d6ea75b9046f9a8f9ca2699dca5aa056e1bbb31774a767","gaps":[]},
+    {"id":"marketplace-reporting/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a2cf3ea1b43c5bd75add1f20b807f1f25bd543a030f63aef3e61172066a45d4b","gaps":[]}
+  ]
+}

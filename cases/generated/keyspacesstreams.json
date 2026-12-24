@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "keyspacesstreams",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"keyspacesstreams/get-records","cases":["required","full","input-json","output-2","output-3","output-4","output-5","output-6","output-7","output-8","error","missing","type","skeleton"],"digest":"sha256:1fcdc7ceba2d9aaa4d355273c0ace6e51cd354e2ad1054c47ebdfd0b32a636f5","gaps":[]},
+    {"id":"keyspacesstreams/get-shard-iterator","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:08fe92e385babce1dcfc45967576c9569ba5f72040325f48d9ae85d9b253d5da","gaps":[]},
+    {"id":"keyspacesstreams/get-stream","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4f4f8f8ae4097f6bba4648e4d8f95f1e0b0b09cd9bad953f8167706510a57c0c","gaps":[]},
+    {"id":"keyspacesstreams/list-streams","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:830990d7dc23c9a30dcfd5beb000f6861e76aeecb15d064e77fef17697cd0e2c","gaps":[]}
+  ]
+}

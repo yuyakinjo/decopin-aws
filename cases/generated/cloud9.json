@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "service": "cloud9",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloud9/create-environment-ec2","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dc8ba2cfa75545501542a0a9b72332fc049c558f3e5b6be46aa5f76cb90e8fd3","gaps":[]},
+    {"id":"cloud9/create-environment-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2839c4102dfbd33e384d6c8bc42ec0a9579019ef5ce60a8cde4067e13c4575a9","gaps":[]},
+    {"id":"cloud9/delete-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:125cd24d411b5be6c14824169aefb1608d481ba69a086e8a1afd8d5d149cb5ce","gaps":[]},
+    {"id":"cloud9/delete-environment-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aa7780cac2238510116385eccfe904d25a1ebad748fdbea57510d09d8ec7a37a","gaps":[]},
+    {"id":"cloud9/describe-environment-memberships","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:62318ffa985ab7a63283f876405e514ea6126a1329be8650c6d566ff169d8614","gaps":[]},
+    {"id":"cloud9/describe-environment-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3e1792f126524ada63cf4a5f10eaea456ab1f84ff2ddf9f325ee71bf12ca4778","gaps":[]},
+    {"id":"cloud9/describe-environments","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a8b110541eaad0642e86a763df5dfceeaaf5eead107ac39944286c7f6a049d03","gaps":[]},
+    {"id":"cloud9/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8dcefb8a5425ea21c37628f72447dd9e771f7d6c4c817c9ded4cafc7bc3b5cc2","gaps":[]},
+    {"id":"cloud9/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:22d487d9a7b282c3d080eb9043d821b5f659563f6a2e4ce8d55ee170263252d2","gaps":[]},
+    {"id":"cloud9/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c3c54e09738a5dc4205c3c631ad0b096ef06926f9961ccee47740e487ba07fae","gaps":[]},
+    {"id":"cloud9/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:367f71190827b093c94afed8f867fd7b24d28857579b6bd59469fe49157d73d4","gaps":[]},
+    {"id":"cloud9/update-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a7f38c1290abbba9f973fdd342f69f978a93ee8258f057c151f9420bf661a301","gaps":[]},
+    {"id":"cloud9/update-environment-membership","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:122985570a8d88d5e90354c274a62e5822c9b68a7775c79e18a5a28cb2667b81","gaps":[]}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "scheduler",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"scheduler/create-schedule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a263a7f43d66e61be8b0b4f09920f64e2f1fee862261526c233fae0408b0578f","gaps":[]},
+    {"id":"scheduler/create-schedule-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a5b4b10dff95ff6b7d4507ed597c6612fad60d5acf01e6445aa2de4e105124c1","gaps":[]},
+    {"id":"scheduler/delete-schedule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8639d3740e23c9c55242648c262690bbf3a664c6450b7b548596015a5ac2cf2e","gaps":[]},
+    {"id":"scheduler/delete-schedule-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cb77668d165c3c606ebd580339ae26fc0de8bbf5e7a92a13823f81fe02fe7171","gaps":[]},
+    {"id":"scheduler/get-schedule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:61e18dbb5d818b2e025f29b608b5c8008c220734bfbdc0ae0714b6c5676f1c6c","gaps":[]},
+    {"id":"scheduler/get-schedule-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:85a6ed15547e3893c6efc407977b25655a643a1daaa6020858a4dbca9d415c8e","gaps":[]},
+    {"id":"scheduler/list-schedule-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3554a2d88a3cefbcc999eb06c8175d5c1add27bbd3d8efc01bcecca4568c6a36","gaps":[]},
+    {"id":"scheduler/list-schedules","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:a4bb14061e9e54e3a54732173641f9717bb56e8ceb3fe2875efb624f79298861","gaps":[]},
+    {"id":"scheduler/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7f346808a7af53012e4e9ef8ea883f622049da632a07cbf5834ebc23dea2f4f7","gaps":[]},
+    {"id":"scheduler/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9d5ed4d4f0ed0f30f2c2dfa72c735e616b460f8a80ccfea4dfcd824fc92d3e84","gaps":[]},
+    {"id":"scheduler/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:12de63a9d5d61d686b2db33b77e8cebab3d887812280ff986ad93c8955a1ac7c","gaps":[]},
+    {"id":"scheduler/update-schedule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b42d0e61e68f924b70d1290df092d7249c6d493b9a62950f1be8ee9600d827b5","gaps":[]}
+  ]
+}

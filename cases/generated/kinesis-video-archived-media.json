@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "kinesis-video-archived-media",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"kinesis-video-archived-media/get-clip","cases":["required","full","error","missing","type"],"digest":"sha256:cc71a451834fffd8a03c99e39c3f400bbe425d6b42a6668060b073c3d2db6688","gaps":[]},
+    {"id":"kinesis-video-archived-media/get-dash-streaming-session-url","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:b6d4ff3274d09fd629c181d971a467c17da48b5460fcba8bed66ec2367388efd","gaps":[]},
+    {"id":"kinesis-video-archived-media/get-hls-streaming-session-url","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:3dd372c74a15d3620449c7790366eaa4c71dcd40f0ee2179b205098abb0c9a40","gaps":[]},
+    {"id":"kinesis-video-archived-media/get-images","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c7052f18623d69e13f7e34e7a197d689028aabe87333918f6482c909db181486","gaps":[]},
+    {"id":"kinesis-video-archived-media/get-media-for-fragment-list","cases":["required","full","error","missing"],"digest":"sha256:e0b67421c701e3024925a0c091a073a662677d1da38c26c307828e5ee5fad4f2","gaps":[]},
+    {"id":"kinesis-video-archived-media/list-fragments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:fa1912dc2991d67ef46957ba7af71d026226062ef5765e101504a9f01b430064","gaps":[]}
+  ]
+}

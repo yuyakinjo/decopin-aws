@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudextensions",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudextensions/create-profile","cases":["required","full","input-json","output-2","output-3","output-4","output-5","error","missing","type","skeleton"],"digest":"sha256:87158617ab1117379d456138fb55375e7076a7848e6bbc1ad5b05519321a7dc7","gaps":[]},
+    {"id":"cloudextensions/create-profile-entry","cases":["required","full","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:6c2f8423bbc26cb063d0b99293f6d3956a06195fc60140588973700b1d478b43","gaps":[]},
+    {"id":"cloudextensions/delete-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c2954cdda83fe93d3374744d96e3caae09fa3600f2211e6eada963f7f449d275","gaps":[]},
+    {"id":"cloudextensions/delete-profile-entry","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0ab4d95ee96ef2e76016d472825c16d8cc6aaa3fe8694da27b92cff1099e2e78","gaps":[]},
+    {"id":"cloudextensions/get-extension","cases":["required","full","input-json","output-2","output-3","output-4","error","missing","skeleton"],"digest":"sha256:7673af88065c6fa9beb2784434455fa2f7d04656c95c9226d9fa627c3b2463c7","gaps":[]},
+    {"id":"cloudextensions/get-profile","cases":["required","full","input-json","output-2","output-3","output-4","output-5","error","missing","skeleton"],"digest":"sha256:1d497f764ee5a2b32ac517f72450af7830f295079c57c38f62a2fb8ee2f08017","gaps":[]},
+    {"id":"cloudextensions/get-profile-entry","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:925be452c04b418b5c32013f1a491afa5549f8ce285266d79ede2a87ed831a85","gaps":[]},
+    {"id":"cloudextensions/list-extension-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2b86ff25b9e4ac2c0113ab0e33424618ef704ee22ef8707c1aa7be6e86997953","gaps":[]},
+    {"id":"cloudextensions/list-extensions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:da853aa9222afc536893f20e3d14efd83e30418524f55c2f56b7a55cd773e4f7","gaps":[]},
+    {"id":"cloudextensions/list-profile-entries","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fc14b5a81c6b76ca0ba201e70fc2409d080a52f4d4c32ac64680698370e6687c","gaps":[]},
+    {"id":"cloudextensions/list-profiles","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:daeda7ce02271e1c8a2d3bea96e5230c7395df354e9548fda44e5ee8123e04a6","gaps":[]},
+    {"id":"cloudextensions/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2dea5d91ac339acd257ed0c7e353804da142b2b6db4a717e739bcdc2407fed14","gaps":[]},
+    {"id":"cloudextensions/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e3dc657b155d4f893aba32cb2fdd267e729c41257cdf069a71bf2ae4edd16af2","gaps":[]},
+    {"id":"cloudextensions/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e07b3f57ee1ce2a1115fc644e856beaabefb2f41133b99f742c343c655006917","gaps":[]},
+    {"id":"cloudextensions/update-profile","cases":["required","full","input-json","output-2","output-3","output-4","output-5","error","missing","type","skeleton"],"digest":"sha256:10115dc2ef631766326e55ff5521f5abd519eae1d88dbf7b7dadefe4acd9807d","gaps":[]},
+    {"id":"cloudextensions/update-profile-entry","cases":["required","full","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:e5cf95f37def062fd19708ce54cfc8913290f808a1ebd9ae941d6b8d2a3cf67e","gaps":[]}
+  ]
+}

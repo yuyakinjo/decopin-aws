@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "service": "pinpoint-sms-voice",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pinpoint-sms-voice/create-configuration-set","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:f1dfe889f72601c6480b4117fc652e7b3b1d231acffd399f31f72c704150f7da","gaps":[]},
+    {"id":"pinpoint-sms-voice/create-configuration-set-event-destination","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9f374a96fcd70dae565e35ff4bc0738fbadef1439d22830bb3a06fb02e07f0c4","gaps":[]},
+    {"id":"pinpoint-sms-voice/delete-configuration-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fc0c674122737596d126dc9797c7ca838be6dba0a94ae752fc866b0c9ef5bbfb","gaps":[]},
+    {"id":"pinpoint-sms-voice/delete-configuration-set-event-destination","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a793f103b95302fc3b2cd64d12da237d13cf0b6c13dbcaa7b98e98e64159343c","gaps":[]},
+    {"id":"pinpoint-sms-voice/get-configuration-set-event-destinations","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b88e35b7e9dfbd5912e14890c9c4092003ec37c1aa3724e6f01e01baeaabbbcf","gaps":[]},
+    {"id":"pinpoint-sms-voice/list-configuration-sets","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8a7b93b503d5d7a9af1d9836c3c3573767d28b9d28eed514c8223fb163ee0ba3","gaps":[]},
+    {"id":"pinpoint-sms-voice/send-voice-message","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:93640a2d676a3b0e2f28b8e378d194dd656e42308f8d9d64de50d8f4e9d2f79b","gaps":[]},
+    {"id":"pinpoint-sms-voice/update-configuration-set-event-destination","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:336d2e5f086975fb19a5fc8f4f2c144df356054cf40a199f112ab8aa1b14e09f","gaps":[]}
+  ]
+}

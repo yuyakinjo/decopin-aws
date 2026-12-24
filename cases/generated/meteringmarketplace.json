@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "meteringmarketplace",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"meteringmarketplace/batch-meter-usage","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d4b416604283447c7c85ef9ac0e21e322624a820e65813c2907b698bf5337f31","gaps":[]},
+    {"id":"meteringmarketplace/meter-usage","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1cc87a667071093525eb9f0fff890a2551e3cbffbd47eeb841844cba101a0bd4","gaps":[]},
+    {"id":"meteringmarketplace/register-usage","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:89bd691e03d0c57a945ebb79f89f226974a66e10792872ea10014db639aa00a7","gaps":[]},
+    {"id":"meteringmarketplace/resolve-customer","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1216c67d77bdfcf06e323428156ffacc17db88d32ff8f212c11e312fdad9228d","gaps":[]}
+  ]
+}

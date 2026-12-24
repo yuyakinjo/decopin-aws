@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "sts",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sts/assume-role","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:efa9b6b1ed7d183d9ada6b2634662bc1b12dd744e176ed167e9a4ab54596a9f6","gaps":[]},
+    {"id":"sts/assume-role-with-saml","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:255f323ec897547611525300f6c78c7946c2a9888e21287a45862fa5107c6a71","gaps":[]},
+    {"id":"sts/assume-role-with-web-identity","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a19007456fcb1d499d6cd130713088fcf7c5068576c6817b27ea73d399d58c40","gaps":[]},
+    {"id":"sts/assume-root","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e5de1f8181bd9fd3312f2adae5cb7b6818947214ab6e796eca7d5e816fc48e22","gaps":[]},
+    {"id":"sts/decode-authorization-message","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:98ae0c94aafc14db7b4e7cfdb84593adf5a52fb49b66925c9a352881f5d4bffa","gaps":[]},
+    {"id":"sts/get-access-key-info","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2441a610024eac4f3c14c2f776bca405cd2d0bda42230cec931e1c60da5c9d91","gaps":[]},
+    {"id":"sts/get-caller-identity","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:a5e6c9ef71709213f6332b4c3fa789f1c8af7961645500ce590f845a392ee36e","gaps":[]},
+    {"id":"sts/get-certificate","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b8163fa6dec41c419a891e5d507139b18c2a3725ba7337f7dfaeacd92bfba6a6","gaps":[]},
+    {"id":"sts/get-delegated-access-token","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:94c3f0035eeb9e8542dd9b7a951f3d9a47f7f9f71010816a5e4f9956f5e4af10","gaps":[]},
+    {"id":"sts/get-federation-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a5482bd23f3b35ecdcde3d60df34bd95988cbb4dfb0f489cb1cacab9670bf480","gaps":[]},
+    {"id":"sts/get-scoped-credentials","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:9694f3a43394be4575afd40169cda96a063865930ef0e0662c6afc8e4c73d31b","gaps":[]},
+    {"id":"sts/get-session-token","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:2a1028d6fd001d9e2ea575a937e98f62c1cdf70c8ef548c2823931b89bc9a24c","gaps":[]},
+    {"id":"sts/get-trust-bundles","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6250483e4f1fe0fcadc44e2826fc80c4980572a9e720b9bd5c769cde97f41dd6","gaps":[]},
+    {"id":"sts/get-web-identity-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a5faa65da724cab5343f5cc122141663cf29ab16da61b9d1c0fea3383cc0501","gaps":[]},
+    {"id":"sts/issue-workload-identity-context","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:151b20cdb6c6a6f8094bc07430a260c13a47804cdddf6d491ed2b6532524b8b5","gaps":[]}
+  ]
+}

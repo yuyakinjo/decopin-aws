@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "application-autoscaling",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"application-autoscaling/delete-scaling-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4d186d6bc32547b78208d401c6c478786405bac5388e404d3e2a64d2ab0f662d","gaps":[]},
+    {"id":"application-autoscaling/delete-scheduled-action","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b1d3c22e7900cbdad42018ef7e72744d9890e05bcc529995d2473265617ff2a9","gaps":[]},
+    {"id":"application-autoscaling/deregister-scalable-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:06db02b3cd0e5750a1c98739387e11afd01b635a356ad9ad10c6954b4fb91f70","gaps":[]},
+    {"id":"application-autoscaling/describe-scalable-targets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:27c8b520e5b828f84eda66ecfb1051cf4c2da17630f8f141429d52a5a523682d","gaps":[]},
+    {"id":"application-autoscaling/describe-scaling-activities","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e7a0a2882b9dcf7bce3d7b1c8308285109e0cbe986bb1ce9f1b8a5df1eda2018","gaps":[]},
+    {"id":"application-autoscaling/describe-scaling-policies","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b3428187017680752d423f8ae42c577e88d0e5420b6942d67d355866e2012105","gaps":[]},
+    {"id":"application-autoscaling/describe-scheduled-actions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4369044508836d8e2a6bd240fe33f46e46ae5d8a0d3297a739470ee21f69c00a","gaps":[]},
+    {"id":"application-autoscaling/get-predictive-scaling-forecast","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5846f810884c44752cb8e4c4af7ae4f74d1437b5bc263b6d969dbdad1cf46d5d","gaps":[]},
+    {"id":"application-autoscaling/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cfcb948d1f0cc863423568511fd48e7fdb7f76f713377f50926e1b4cbe3f3104","gaps":[]},
+    {"id":"application-autoscaling/put-scaling-policy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6b3b647905c8a7c1fb6b4bccb466667e48bf5a9e1905dacc83a2c8462f594b1f","gaps":[]},
+    {"id":"application-autoscaling/put-scheduled-action","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2eeda161c960b9bdaa4f0263c2d679270af9458b3943a4f3219c24cf773b612e","gaps":[]},
+    {"id":"application-autoscaling/register-scalable-target","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b96723b5c6f5d4cdd921fca3cc3bb3f1a4974a0ddc71e3b183b1bcefe0bdfef6","gaps":[]},
+    {"id":"application-autoscaling/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1bfdd9b3ceaf7601d064c150f8128924862f56d91d0b03e073450874f35e19a8","gaps":[]},
+    {"id":"application-autoscaling/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b6267e7a69d4857ce8840f9fb52af8faa8dc8c65ad44f35603b3fb4535593bdc","gaps":[]}
+  ]
+}

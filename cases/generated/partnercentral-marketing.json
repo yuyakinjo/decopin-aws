@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "partnercentral-marketing",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"partnercentral-marketing/batch-create-campaign-asset","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:65ab39f64db4fd155b4a87a506c1813df104cbb1102435f21270cd85569961e8","gaps":[]},
+    {"id":"partnercentral-marketing/create-campaign","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6517dd55a430951f4646a9c50460486d72bd631ffe507738df30132a7ad1c53b","gaps":[]},
+    {"id":"partnercentral-marketing/create-social-connection-authorization-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0a2849283b4c26dd6d1bcbbc93b2a528f0920c16b9a17a3c3f86bc60783d8cf2","gaps":[]},
+    {"id":"partnercentral-marketing/deactivate-campaign-asset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:802a6e327de1ad5982f9cf49bd393e6d40c4429d10e717bd5096eea6d26f9a66","gaps":[]},
+    {"id":"partnercentral-marketing/delete-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b0eef5c498551f7fe58e717d64c7b77d30fe23a1d61aca438ab728c09f01d1b6","gaps":[]},
+    {"id":"partnercentral-marketing/delete-campaign-asset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fd16df644cde6d3f32f47383b94b00a447cb13c48c5b5e3e87f5b68b49f6c34c","gaps":[]},
+    {"id":"partnercentral-marketing/delete-social-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2b7e54acd5a32b43fb55fbaf792e34db0062babf1019f68de51e7f24276a1cbc","gaps":[]},
+    {"id":"partnercentral-marketing/get-campaign","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e553e19e4c680f78691d10d0975ba0ffae29e26ac7c4a644afa0703c70aa92dd","gaps":[]},
+    {"id":"partnercentral-marketing/get-campaign-asset","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:0477507b87fab189387c1739cbffd97a9ba995211c1dcd73c08a3627bf9b958e","gaps":[]},
+    {"id":"partnercentral-marketing/get-campaign-asset-activation-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c0e75500652f77de09bcf906eb798136d6bbf10ae9dc380b9fb1b5a034d07cbb","gaps":[]},
+    {"id":"partnercentral-marketing/get-campaign-asset-export-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f588d72981afa67fc72fcebd086ec565965a69c7bf6c5775680479737767b03b","gaps":[]},
+    {"id":"partnercentral-marketing/get-campaign-template","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:fa8705f3a73a38f70731236fc1ba6f37c59a959f3ba5e7f18c2db721c34f1fad","gaps":[]},
+    {"id":"partnercentral-marketing/list-campaign-assets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ceb7726ea4e873cd139a4e8fdf0fa6ca7ed0ece3a01f69287a72b81267ae5a71","gaps":[]},
+    {"id":"partnercentral-marketing/list-campaigns","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:8118cff79f57fbb2f67782149b8e8e51a3ffa9e231a8f6b53b2ca2dca7ebd79a","gaps":[]},
+    {"id":"partnercentral-marketing/list-social-connections","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:51b8a612cd84ea47361b2f4a621e952d0935e88605297de8e5716417e951ed0e","gaps":[]},
+    {"id":"partnercentral-marketing/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d30ae90f23fe993f1a6133d413156c3ebf01b87c039049d3585627c49f91cb64","gaps":[]},
+    {"id":"partnercentral-marketing/search-campaign-templates","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:04846415d2005352fc502db4f38f219b950b3bb97426fd0adff35b01ccd8efb9","gaps":[]},
+    {"id":"partnercentral-marketing/start-campaign-asset-activation-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:accd191a05db993539d706a1ccbe75937d8c48b833d52b015f5e053dc3d237f3","gaps":[]},
+    {"id":"partnercentral-marketing/start-campaign-asset-export-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d3198893e35d1d75208d4240a01e444d2b7a2858ec4bb80ef3b9d16ca05fbf36","gaps":[]},
+    {"id":"partnercentral-marketing/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d26559dc6c68dfe51c70fb34457131c5f00753b77609ad6761ad548662237d8e","gaps":[]},
+    {"id":"partnercentral-marketing/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ec4387e30fdee6e27240d9d167e38ea471c2ba8ad369b38d448861187210a73f","gaps":[]},
+    {"id":"partnercentral-marketing/update-campaign","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d612a5dc3c57ce4ac224c97b5352a5f617a3213b113bd0378fcdc7d66a43ca7d","gaps":[]},
+    {"id":"partnercentral-marketing/update-campaign-asset","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3af56d3bdecfec6388873a3cbf4638f05942643d6c2fbb0d18fd629127936350","gaps":[]}
+  ]
+}

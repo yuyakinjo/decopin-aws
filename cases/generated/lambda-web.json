@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "lambda-web",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"lambda-web/create-web-function","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a47d8e9c72ecbb63a8e10c8752f4acf3cfdef577d45f40a5fa69bb621692d373","gaps":[]},
+    {"id":"lambda-web/create-web-function-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8e532a8c0502a8ae533e0241e315b68d33aac88437bf70c59e584871e573513c","gaps":[]},
+    {"id":"lambda-web/create-web-function-revision","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7c07cf1d49f6f4cd52fa784c7b4e7cef4442775b3d7cea0d4270830fed1f6e13","gaps":[]},
+    {"id":"lambda-web/delete-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fa8f59407f27fb3fba99694401ec6767e9150b397236004e8f5ae1cd4e8eef72","gaps":[]},
+    {"id":"lambda-web/delete-web-function","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f3c2ac1af4975d863f5c177103344da2cee9be9cb4f7eef36d403f45cdef9853","gaps":[]},
+    {"id":"lambda-web/delete-web-function-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f616b9139c26748717c3dd7a635c4641402c3e337af739aa7e52db560a3fe16e","gaps":[]},
+    {"id":"lambda-web/delete-web-function-revision","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c73d875fa07568b1ee202ce5092d8e28dc70a3d7b859e864cede9861657841e","gaps":[]},
+    {"id":"lambda-web/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:42f894da8fdacb2c5113ffc86ec97734a55f9463a6c6cf076628df17cbeac9e1","gaps":[]},
+    {"id":"lambda-web/get-web-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:685dce63b5c07d0485467297d87f1008903a2c41d39e0a57e68868e6ed038929","gaps":[]},
+    {"id":"lambda-web/get-web-function","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6be2572354fa763a656f2b3e1d9c69b0ba72551a6dd1c35ebbc353b535bcc8c0","gaps":[]},
+    {"id":"lambda-web/get-web-function-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:743bde8622a6f444d3811a0f8a8cb8fed05e410c02939f6dce54e2d6b3bd6be1","gaps":[]},
+    {"id":"lambda-web/get-web-function-revision","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6ef89eada5ded12ce02d03f573ad65242edcbcc3d246b133953ae9668ece0d3f","gaps":[]},
+    {"id":"lambda-web/list-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b82f8d2a4f37f2c3c44575bdea2417a7f93197dcaf91e88e9a579282d2bb3329","gaps":[]},
+    {"id":"lambda-web/list-web-function-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2ec2578bf8a652348f6def1d409539b7193f83c8d65e5c0e9b2606cd1f991fab","gaps":[]},
+    {"id":"lambda-web/list-web-function-revisions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:c166c9cbbae66f37f7363d7be792a08353134db0494fb795b2cb98c9024a418e","gaps":[]},
+    {"id":"lambda-web/list-web-functions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2bfa71c686d6224d38f4a4a436fdc9b0f4b1fcb5e672a0e9423741768c449fa0","gaps":[]},
+    {"id":"lambda-web/put-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ca607dbbea7cee2eb1bba685d66a17b4601fdf50dd9aecde93751c9331ded963","gaps":[]},
+    {"id":"lambda-web/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3dfeb00f63043e9877e5d1f4ebfd5ad24abba6a88ec4c087d90a18d1aa64c932","gaps":[]},
+    {"id":"lambda-web/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:544727b28b46e2d5db506e7efc32912460051b6aa90533c17c0e2c3544491184","gaps":[]},
+    {"id":"lambda-web/update-web-function-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b132d6562e6b1686903f95ebdd08a896464a9ff48a5061b88e35d2d99abaff59","gaps":[]},
+    {"id":"lambda-web/wait/web-function-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:963131e4fa5d43ca328184450b8d04629768d5c42020cf8a01cf9f7102cd5cb3","gaps":[]},
+    {"id":"lambda-web/wait/web-function-deleted","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:249c2d136bbfe0a6310cfc6a83370470d9e45dd1085a64901f401c5b59af57c1","gaps":[]},
+    {"id":"lambda-web/wait/web-function-endpoint-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:fdfa76f5aa2a7e8191b32cec199449c964b3721b8c4e33988c7940ab788fe625","gaps":[]},
+    {"id":"lambda-web/wait/web-function-endpoint-deleted","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4500108e992b214457de3608677934da6c18d312831f806c71464b25ff341ee7","gaps":[]},
+    {"id":"lambda-web/wait/web-function-endpoint-updated","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:4ccb1d924d33380a76a77c2fffa30cf8696cd3fd03eeb8b08c24ee9c26ffb73b","gaps":[]},
+    {"id":"lambda-web/wait/web-function-revision-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:e3cca169be645e4990c4dc12de43d5c16ef108d14070c4730f65c7ddeb846f7b","gaps":[]}
+  ]
+}

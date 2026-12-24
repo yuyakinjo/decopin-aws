@@ -1,4 +1,5 @@
-import { LEDGER_DIR, LOCK_FILE } from '../paths.ts';
+import { buildCases, casesDigest, splitCases, writeCases } from '../cases/index.ts';
+import { CASES_DIR, LEDGER_DIR, LOCK_FILE } from '../paths.ts';
 import { diffLedgers } from './diff.ts';
 import { compareWithIndex } from './index-check.ts';
 import { buildLedger, digestOf, readLedger, writeLedger } from './ledger.ts';
@@ -39,7 +40,12 @@ export async function sync(options: { tag?: string; report?: string }): Promise<
     if (moved) throw new Error(`${tag} のコミットか配布物が、記録したときと違います。上流を確認してください`);
   }
 
-  let message = `${tag}: ${next.ledger.commands.size} コマンドの台帳を作りました`;
+  const entries = await buildCases(next.raw, next.source, next.ledger);
+  const cases = splitCases(entries, upstream);
+  const count = entries.reduce((n, e) => n + e.cases.length, 0);
+  const gaps = entries.filter((e) => e.gaps.length).length;
+  let message = `${tag}: ${next.ledger.commands.size} コマンドの台帳を作りました
+ケース: ${entries.length} コマンドに ${count} 件。手で補う必要があるのは ${gaps} コマンド`;
   if (previous) {
     const changes = diffLedgers(previous, next.ledger);
     message += `\n${summarize(previous, next.ledger, changes)}`;
@@ -54,8 +60,10 @@ export async function sync(options: { tag?: string; report?: string }): Promise<
     }
   }
   await writeLedger(LEDGER_DIR, next.ledger);
+  await writeCases(CASES_DIR, cases);
   const lock: UpstreamLock = {
     schemaVersion: 1, ...upstream, distributions: next.distributions, ledger: digestOf(next.ledger),
+    cases: casesDigest(cases),
   };
   await Bun.write(LOCK_FILE, `${JSON.stringify(lock, null, 2)}\n`);
   return message;

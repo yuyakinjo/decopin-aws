@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "service": "iot-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"iot-data/delete-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6f2b12c5bbe805d1379d3c816264db161de168dcee8f95212fc2933b40da0c22","gaps":[]},
+    {"id":"iot-data/delete-thing-shadow","cases":["required","full","error","missing"],"digest":"sha256:2d3237da6625de130fc6c6b3d879bc7a735553d12297932e25839323aecd3881","gaps":[]},
+    {"id":"iot-data/get-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3d847fcb90007e6060c8a98f739646b6ea8610f87641956ead8c9f91d46013c6","gaps":[]},
+    {"id":"iot-data/get-retained-message","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:58ef31c9c40e85ca881e620210ffc543ef326723833b4e5270c9b1e29f08fea9","gaps":[]},
+    {"id":"iot-data/get-thing-shadow","cases":["required","full","error","missing"],"digest":"sha256:085cb1808b8361278bfdaac6dee3435dfae05d814b2e30e365d863b59b91c837","gaps":[]},
+    {"id":"iot-data/list-named-shadows-for-thing","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d82ddc51addc71838db5354569a06107acc59293783056dd851f72dc46dc188e","gaps":[]},
+    {"id":"iot-data/list-retained-messages","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ad082d95faef2ff47cd6aac81d1310ef0629ff40450a5446d26cba60d09d5d3a","gaps":[]},
+    {"id":"iot-data/list-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:aab2a3f11fafedd3619631faa09da2e3ece2f5c0c7990794fdf807c08a6bbfc3","gaps":[]},
+    {"id":"iot-data/publish","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7a6e5002f0010e893b85acf0c5a536b6f1606b8d443d3a08dd49fa9fc03e12df","gaps":[]},
+    {"id":"iot-data/send-direct-message","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cf5ab859b40822fc7a20e8e7ae765b2e853af3dd57d9c42e0cfe34f0d52f3f96","gaps":[]},
+    {"id":"iot-data/update-thing-shadow","cases":["required","full","error","missing"],"digest":"sha256:e94792425a11308e634145c8e5524842f213a0355fc3d8081c87e136e75ef01b","gaps":[]}
+  ]
+}

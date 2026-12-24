@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "partnercentral-benefits",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"partnercentral-benefits/amend-benefit-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:41713cfaaddc9ba3304397b5d35335e2ad335c425fa27d3f4e85870dac1d3c97","gaps":[]},
+    {"id":"partnercentral-benefits/associate-benefit-application-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea7c7f4f8502b5be8c9826151c4b0f247da45e33cb1605f9cd437e171c4d4a9a","gaps":[]},
+    {"id":"partnercentral-benefits/cancel-benefit-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eb71989248914dd874033630ba306d338ee70eb39c5cf1ec591579252d2427bd","gaps":[]},
+    {"id":"partnercentral-benefits/create-benefit-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0f154d4085e13933baf00ae5ea805ab478c7ece15ebd2ab7f6c6ec4eaaef50f8","gaps":[]},
+    {"id":"partnercentral-benefits/disassociate-benefit-application-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:42fc35699f5829e8779814495a7e91750e1f87463d126099331917efd74e3871","gaps":[]},
+    {"id":"partnercentral-benefits/get-benefit","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:31b6cbf35e0114f81c9518f65c7073e0d639affbbb7a9b3a1d7b4a7b78b58b52","gaps":[]},
+    {"id":"partnercentral-benefits/get-benefit-allocation","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:012a8f45b6b519ae8a25bf97c77854c3109e892bb9e10499dca90ebb5b9f6c45","gaps":[]},
+    {"id":"partnercentral-benefits/get-benefit-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:02a5e8d6631b631a61b74bc49ca1531ffb61087eaaf826c3ad6c3bcae382edfa","gaps":[]},
+    {"id":"partnercentral-benefits/list-benefit-allocations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:005fadf02c4d20752bd24bc5910149fc37ceccd0d35949cc12cd3b14829c3683","gaps":[]},
+    {"id":"partnercentral-benefits/list-benefit-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:639376d6adf16df1b8990989565a0589c1ab47f8312fc86eef9c9e588016dd9c","gaps":[]},
+    {"id":"partnercentral-benefits/list-benefits","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e1837b381b4d64c05ff1d8e459a0c8ebbaf24281a655284d397841891c8d8d0e","gaps":[]},
+    {"id":"partnercentral-benefits/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c4e2b0f438c37d8e552a442f0d96b8a33ac214ecee77b7d1b0b3b3ec42b9bd48","gaps":[]},
+    {"id":"partnercentral-benefits/recall-benefit-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f1342bb191142288753f94deebeebb87d79dcf17176fc158a81cec7eb0d83ee6","gaps":[]},
+    {"id":"partnercentral-benefits/submit-benefit-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5a559319781d94a7cd2c1576c30f62cc15fca5bf6d5db04fc43b612c2c0f2dc3","gaps":[]},
+    {"id":"partnercentral-benefits/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:90e56026cfd01f9e188355d7a5506cf8abb22c8ca39794630e47ed1c5ccac3a0","gaps":[]},
+    {"id":"partnercentral-benefits/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a6c7fadc31d581cc06a0022a348a02c653c8c7974ad369713bb707abfbc1c24d","gaps":[]},
+    {"id":"partnercentral-benefits/update-benefit-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dc3f51fe69b6d6bceebdba3da2052834ac324db77a7885f77655bbe54c86bb5e","gaps":[]}
+  ]
+}

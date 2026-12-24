@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "backupsearch",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"backupsearch/get-search-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ba9410030d8085675744650bc5e07d7cb2aded84ea990f4b0ccb3483704041ba","gaps":[]},
+    {"id":"backupsearch/get-search-result-export-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:33317eaf793e189854f531b0fba964516a4be11f63d63f7cc1e8bbf81cfa9254","gaps":[]},
+    {"id":"backupsearch/list-search-job-backups","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:bbf01a43f0a80673323cf659a7e8e451fd4ff79bcf964b7d6875b378efdffd06","gaps":[]},
+    {"id":"backupsearch/list-search-job-results","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:8ae140de2ca99acdbb55798b0ac444176d40c0975ab476fc73d8ce9dfef1c62a","gaps":[]},
+    {"id":"backupsearch/list-search-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0ad6ac052b318696ba35ac5ef046d25520af0bdf3971d5623211f226cb9b15cc","gaps":[]},
+    {"id":"backupsearch/list-search-result-export-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:36c035268635a77e424b383d7c25d8ffc92290a5536c50841b1a7af9c1a4be95","gaps":[]},
+    {"id":"backupsearch/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bc6a3c4848f4e9259167f85b337f11949da3ef7c0e6bab23d868a59ec857614c","gaps":[]},
+    {"id":"backupsearch/start-search-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a02405f3583b48412a2b0b70f6f421d60b1be388f3978bb1096f838ea8862aed","gaps":[]},
+    {"id":"backupsearch/start-search-result-export-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:04b655be1e1d68144ce85984aa506ca896613c8ef71ff4a6c14d409ccacb3b45","gaps":[]},
+    {"id":"backupsearch/stop-search-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dd33215278bd4b1822c689fd3688f1c78e7260a48a9688ac454b92f8dd2454f0","gaps":[]},
+    {"id":"backupsearch/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8553cda8da8946d9d9114df4a4369c82682bd6df54d636f113d6c8bbc923e4fe","gaps":[]},
+    {"id":"backupsearch/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5306994287e8cfd19021e1cd972345ff6517eb5ae8976941e918b82755bdc7db","gaps":[]}
+  ]
+}

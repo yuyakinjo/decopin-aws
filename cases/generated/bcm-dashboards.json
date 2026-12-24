@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "bcm-dashboards",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"bcm-dashboards/create-dashboard","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:79fff5d64d72dd74a5fd6be27153b7eca8c592eefa66a36d7ab3d0dbe7cd90ff","gaps":[]},
+    {"id":"bcm-dashboards/create-scheduled-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6c28c7a0b97fb2c8e838b0aedf06216cf2a1201a69c2fe04e45e0b9246233fa4","gaps":[]},
+    {"id":"bcm-dashboards/delete-dashboard","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4082ec9b0a9f7369d37a9b6a52312a74867d221d7eee7764778aea11c77a7589","gaps":[]},
+    {"id":"bcm-dashboards/delete-scheduled-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:728ec5fa4f7396817f250ccc141365a75a6beabb86d43ec5e2654f1db7261732","gaps":[]},
+    {"id":"bcm-dashboards/execute-scheduled-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:abeb63f2b97e536e17b8ca673c13385589854214d67decfedd6a4de6e064faab","gaps":[]},
+    {"id":"bcm-dashboards/get-dashboard","cases":["required","full","input-json","output-2","output-3","output-4","error","missing","skeleton"],"digest":"sha256:f0c783caac7cd1ba1822d47cc42ccf82c63b7aa4e70e7cbfaf1fa459ef7f86aa","gaps":[]},
+    {"id":"bcm-dashboards/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d135c59e779ec2dbf388f75c76d07a64f6eecbd009e97a7bef80f836899b8e6b","gaps":[]},
+    {"id":"bcm-dashboards/get-scheduled-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e3dc686a9417dc6841f4b19193ba39cc325eebb317863ced5f5ad66e41347a22","gaps":[]},
+    {"id":"bcm-dashboards/list-dashboards","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f59534b562f591a010f2f1fe2ed571f20877f9b7b79f71176fc9f15ad4805fea","gaps":[]},
+    {"id":"bcm-dashboards/list-scheduled-reports","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9b57a4e4e3b57871e68fa69fbe8ad5df7f684b9bd127f27cbcefdc8d21163312","gaps":[]},
+    {"id":"bcm-dashboards/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b460e51597be09c7a79289dbde3f20868521eedf847d8d9f332a3600d6ab7a89","gaps":[]},
+    {"id":"bcm-dashboards/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4ba97c22cb0f7829a9617ba4ae499ff21efde0a4a442638767e03f1e1db7a962","gaps":[]},
+    {"id":"bcm-dashboards/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7aeabc733219444f33de3cb45a8eff3c23e52556e4c9e90461a6240639ee20e6","gaps":[]},
+    {"id":"bcm-dashboards/update-dashboard","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:64cb68d70c052aaba868c258ee6ec66cec9f4e2628ef4e67fa08e301442639ec","gaps":[]},
+    {"id":"bcm-dashboards/update-scheduled-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a64c616928285e26a4fd454790e62e81d13dd1805506920726c0cebdde0863c6","gaps":[]}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "redshift-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"redshift-data/batch-execute-statement","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:daeb90fd93f37c9b5f42a1a0a5c6e8796246c7b6c1a37ca24e8f28c6f4140469","gaps":[]},
+    {"id":"redshift-data/cancel-statement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f44a6d7743eef028d10e079cd3a5120c06cc8b92aea2d4a7ec09d875754b648d","gaps":[]},
+    {"id":"redshift-data/describe-statement","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:15518542ebcbd3aae7d1b17b4b6187a5f2fcf55b9f6962dbff1eb6f39f72d6fb","gaps":[]},
+    {"id":"redshift-data/describe-table","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:f7a27804662ce48c80ebe95259a0347b1ae8eb7e4bf0d7a1f046197e320b5126","gaps":[]},
+    {"id":"redshift-data/execute-statement","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a0944cfd078adb7e18c7245fdf40d37889509da7f9315cf24af18d54fe140284","gaps":[]},
+    {"id":"redshift-data/get-statement-result","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2b60465f3ce9d99136f8657481c4ffd5fe8e2efdedb70ab7dfb4d287238ba3d0","gaps":[]},
+    {"id":"redshift-data/get-statement-result-v2","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:a31d510a5b0ea3c9c53220244df5c7b89739a348bfbfb6c2fe842c5f63dd7ea6","gaps":[]},
+    {"id":"redshift-data/list-databases","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f3bc53b7af2d7e40ed82de71a2ae6a811998af2efd41505f2ea23789eed6934b","gaps":[]},
+    {"id":"redshift-data/list-schemas","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:54fc24de49db283c3772f3d7108c24a9bca05d76a0e3f49c25ada70c9749b72b","gaps":[]},
+    {"id":"redshift-data/list-sessions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:67a49eb350b644ee174053d3f90b3a3df8fe218b502c6546804a927ac02ea4b8","gaps":[]},
+    {"id":"redshift-data/list-statements","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:12e0746eff577634534f5f73dc89e18c88b4d3fee0baa0c5d434e6cc132eedd8","gaps":[]},
+    {"id":"redshift-data/list-tables","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b39346f39dd57e9c60f10076ecfa1bb3e1ecf29b5eed0677caec0f7d3c80dde7","gaps":[]}
+  ]
+}

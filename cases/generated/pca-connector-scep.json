@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "service": "pca-connector-scep",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pca-connector-scep/create-challenge","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e7e4578fd49674f09cf174828f513ed7bcd3d88386178f0a935464deed37a668","gaps":[]},
+    {"id":"pca-connector-scep/create-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f7d10596c40e2f6f54b47f8731c980360b56ef95a76cf46f34e1e1ff0c5aa580","gaps":[]},
+    {"id":"pca-connector-scep/delete-challenge","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bb9638cc87a29192ac49a8c7268296893ad0a8e0726f3791431578c497d8104d","gaps":[]},
+    {"id":"pca-connector-scep/delete-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e4e79d80e3218a99275c0937181579fe11babc14f3f1308fc82c31b73b8a4fd3","gaps":[]},
+    {"id":"pca-connector-scep/get-challenge-metadata","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d0f12ef6ace21cb9ed48377c73976b0a0275f5b4f37ba2ec76e61843b4dcf10e","gaps":[]},
+    {"id":"pca-connector-scep/get-challenge-password","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c5c3d1049d4518c4fbe7e02192cf722f35b75cfb3325c8e357ed7ef30e76e486","gaps":[]},
+    {"id":"pca-connector-scep/get-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ab90895c5402f755888348b35089dfb419bccc6195ce565040de365f009080f5","gaps":[]},
+    {"id":"pca-connector-scep/list-challenge-metadata","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2a1fcb42a331de3f6d563a413524fb485f2512c6639204f92b3951142a48ed55","gaps":[]},
+    {"id":"pca-connector-scep/list-connectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:04fd82e1583ce3f8d0f94ccfe3ab05c74b447ff590962af5f6fe6c5b9cf9989f","gaps":[]},
+    {"id":"pca-connector-scep/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6fbd3f37ecf58cf0d6be87b253513e7f98aa0862ce80eecab10e94cac3640728","gaps":[]},
+    {"id":"pca-connector-scep/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:655674f491ebfdbbe2bac2f30969fc28d3f28bf0bbb3eb7b5eebf451d20ec5be","gaps":[]},
+    {"id":"pca-connector-scep/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e454be1eb8d7b1b3b443a77d2343f3b5f4cfafb06c1c4053dadc5bf4efb5cbd8","gaps":[]}
+  ]
+}

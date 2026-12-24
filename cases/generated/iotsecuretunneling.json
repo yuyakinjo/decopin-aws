@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "service": "iotsecuretunneling",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"iotsecuretunneling/close-tunnel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bcb50fd24bdf3eff24cdb0e56e0e29a336ed28bbc28bd1d549aef91664b25aed","gaps":[]},
+    {"id":"iotsecuretunneling/describe-tunnel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d5b6aa3f97eb8f6a223bee1480fae486b03d28afbb40b36848a2d10a7ab56abd","gaps":[]},
+    {"id":"iotsecuretunneling/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:05e58ba040512f7d2b653b4dbe1d0bc24b84b69dac36f39a46e2d21024a2ba3d","gaps":[]},
+    {"id":"iotsecuretunneling/list-tunnels","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:f44c7b8a819f16cf7076f1320ea931088b235a0eec895a09e6f941fb3326574a","gaps":[]},
+    {"id":"iotsecuretunneling/open-tunnel","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:4b09460ac5bc1e54adc422b872930b82266fc6c88af43670df768db8706d9f50","gaps":[]},
+    {"id":"iotsecuretunneling/rotate-tunnel-access-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1dec30cc156bbac87ecdb133859ae5dc140826ef0efc009d2a809eeb7b0e7105","gaps":[]},
+    {"id":"iotsecuretunneling/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:56a5b871e24c01218dc99d5c06cc984a38856db54d3410fcd7213adc1b1507df","gaps":[]},
+    {"id":"iotsecuretunneling/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5244b72d90fe4499a1a0a2f2a6acae6d7a06a1a2c637f413210eea95426bca6f","gaps":[]}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "sso-oidc",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sso-oidc/create-token","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f354a2a25329ad52c6d0cf81a43a0b8aeafee47ab31c8338d22d28a47c4d9ccf","gaps":[]},
+    {"id":"sso-oidc/create-token-with-iam","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d20b4bacbccd413630c0cef0233a99159a1dda244de994f2f7ecd8f7059c1035","gaps":[]},
+    {"id":"sso-oidc/register-client","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:597e466f1711d6947f2c92f074d66a1200424a47558ceb4aa77b0ae4162a35ff","gaps":[]},
+    {"id":"sso-oidc/start-device-authorization","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f3252155b68b86a752f34c1bdc74532e72488be38b700d9090ed9617f9b17c44","gaps":[]}
+  ]
+}

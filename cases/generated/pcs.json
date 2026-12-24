@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "pcs",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pcs/create-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:eb3fb5c76ea7053c080de0e9d0dbcee77af50e8c76f6c2a18eb529c0fbd12e2e","gaps":[]},
+    {"id":"pcs/create-compute-node-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6d0f27689918fe6ed7f8806dd3c80f1a92e6765db687ca20b987463242f038e1","gaps":[]},
+    {"id":"pcs/create-queue","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f4df040f482f282b5e78fadf217e52ce070a137b800272132e1cfc9520ee2230","gaps":[]},
+    {"id":"pcs/delete-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5792a493ebb0ce617f18f21ac1b832d270dfeb640abc53bd6eec9dd528281daf","gaps":[]},
+    {"id":"pcs/delete-compute-node-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f7f1fee69d6910baf8f45cbe555a180790959105cc90674bfcf60c0630577167","gaps":[]},
+    {"id":"pcs/delete-queue","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a458b81602446693a7ed5b64f78eb0391e6b6d0052b9edf8898b2882d5853e53","gaps":[]},
+    {"id":"pcs/get-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ede1ce6fbc6401c9c652de102c169512cdf1dc7c529294eb2e9fcabaaab7460c","gaps":[]},
+    {"id":"pcs/get-compute-node-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:018f5d72dbdeb78d7052931037b7506f1a9faee6881e4e239f8d7277053e1f61","gaps":[]},
+    {"id":"pcs/get-queue","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:423c6aa6355df654b1e98338b8784cb5c4cb89c557ab741fd6f0990411ceee66","gaps":[]},
+    {"id":"pcs/list-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:99aac8c4a9fcb8929210043de5393114e7de35581826cc2cb26f56df071d9315","gaps":[]},
+    {"id":"pcs/list-compute-node-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:36087d823b15c958d28d32057243091db44b3f37961f7ecb35ba363c30e294dc","gaps":[]},
+    {"id":"pcs/list-queues","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2094f0d323ebe1e6310bab2a9ff3f2a6ce9d9c85b865c3cb7332deda2f50f500","gaps":[]},
+    {"id":"pcs/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:81b72d523a9c264499f5ce6f32c780bafdc39671fbba51aeea56d1ddd96cfeb1","gaps":[]},
+    {"id":"pcs/register-compute-node-group-instance","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c04b7de6125315ac357e2a914084729c178485b1906229f1c1624eeb9f406c30","gaps":[]},
+    {"id":"pcs/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:20cfe08fc198ae535cce1afccaf335f68d9c355b71c16fbb72fed29360d3d43b","gaps":[]},
+    {"id":"pcs/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cd151416e96a50ef0d9c2e039b77024e50ad561c21e623dad73a802ba87e7aea","gaps":[]},
+    {"id":"pcs/update-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c97e10c173c2b855031c242b08f628f928b9b37ade2fa84c3154f3c90e892bd7","gaps":[]},
+    {"id":"pcs/update-compute-node-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:96e354d79c2bc44b4284e5e587a2bcfd06cb3ebb2930f51ce844d56922835f35","gaps":[]},
+    {"id":"pcs/update-queue","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e60d565503f4def0b0dd927cd9efad6cd86a3177549f685acde7e8232cc6ab8c","gaps":[]}
+  ]
+}

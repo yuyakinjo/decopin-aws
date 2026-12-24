@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "dsql",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"dsql/create-cluster","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:fe41ea473f73c15b015ffb4d03c65023fac4759e661bf2a001b30c4df16a187b","gaps":[]},
+    {"id":"dsql/create-stream","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:769aedfd5b39a54c37be965efd610575b7a59d6462e72bafa101c0612eb1012e","gaps":[]},
+    {"id":"dsql/delete-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e252ee9e635f39fe8d6d1c7b1d58ed796b0d3c704924675e64bb905f20af7b70","gaps":[]},
+    {"id":"dsql/delete-cluster-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1b22b9bcac32b0440ab0615befa43d8e13de339ec70e32d673cae59117c13485","gaps":[]},
+    {"id":"dsql/delete-stream","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e8aff438fc174c4b62f90a92ea415a30f2e616b6265dbfcf7a0673782c232f42","gaps":[]},
+    {"id":"dsql/get-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6eba819b81abfb15118cbba9864948e2d1788a0b5e3a3d8109101aa4e3534ddc","gaps":[]},
+    {"id":"dsql/get-cluster-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:63d49b89e6c7054e6b80a35266aec09e4b68c2ab01e496b9439d27c5c4e8e905","gaps":[]},
+    {"id":"dsql/get-stream","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e226ec44f992fe34530da990649a7d09a61589d249e9ec5a4ed0e973ed452792","gaps":[]},
+    {"id":"dsql/get-vpc-endpoint-service-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8e36db72692649bc933db8cc59122068464ecf827d4a69f20db5ba160794cb82","gaps":[]},
+    {"id":"dsql/list-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ab4ec5c0d755f5469dbd170dcabe596ca4595daac7838455cb1a7d40d3f1e473","gaps":[]},
+    {"id":"dsql/list-streams","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9a1603614dc1916aa6f3f840b835cdb03d0e46ffcfe9dab9e27a45432bdeb0df","gaps":[]},
+    {"id":"dsql/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eff613454f5a7f6070f391032a57fdcf8a8f470e17314acf20b1d007a2085ab4","gaps":[]},
+    {"id":"dsql/put-cluster-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1d22a4812dcb9b8941c209dd7257febdb2e1b003478673fe16925ea3f8078de4","gaps":[]},
+    {"id":"dsql/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3bf69a93e62160f1f2f47133a8636aa66451f591a25b19d036acc4df60400e08","gaps":[]},
+    {"id":"dsql/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fb95ef9dc8f5b2319cda47ae1c7c908ae1f18e4946b94c3da238b42d2bf9b337","gaps":[]},
+    {"id":"dsql/update-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bd43ab9e3a50fb9eb73f9681e65fd13dc482151bd1cf4869660aa2583e36308f","gaps":[]},
+    {"id":"dsql/wait/cluster-active","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1c30c908ddedac8bccf21126eb4da2ecdc699a1bb47dfa9626bebab9b607cf04","gaps":[]},
+    {"id":"dsql/wait/cluster-not-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d61f19b259a7dfc2d4ed4625a2e3fa1948b26227d13ced67760d1c05f9927128","gaps":[]},
+    {"id":"dsql/wait/stream-active","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6cc6745df743467edccbb9b5073b334b85ccf1fc6d26afa618ef166be517b985","gaps":[]},
+    {"id":"dsql/wait/stream-not-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:340bb086ef6ea5487c77826a5b24203fd78a8d8d338cd84ec4e709d5218c6465","gaps":[]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "codeguruprofiler",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"codeguruprofiler/add-notification-channels","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:983d89239060022ac86c5f8ba95316b10c3379afed509965f495ee3758bc2dd1","gaps":[]},
+    {"id":"codeguruprofiler/batch-get-frame-metric-data","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e1d43f94d6b8b047e94affa98a9e2b9d1bb69e6b83c13aafa4fd04fef2e624a4","gaps":[]},
+    {"id":"codeguruprofiler/configure-agent","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:727a0594552d1828d5ff756b5acff846645425d18876c7c278f21344833125dd","gaps":[]},
+    {"id":"codeguruprofiler/create-profiling-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:17ee61f5a6712a56514511bf7ef8fcec6f6c63822482436945c9ef6f295daf51","gaps":[]},
+    {"id":"codeguruprofiler/delete-profiling-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:924ed2faab8bbe7579813d04c815d3cbe22a9c539661ac614c70b437ef20d79c","gaps":[]},
+    {"id":"codeguruprofiler/describe-profiling-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:10c52de84dba19dfcc563939c9001e8958ccec1104303821c4d38d0e5fb97547","gaps":[]},
+    {"id":"codeguruprofiler/get-findings-report-account-summary","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:f5b4ebacb5a7923a14fb4b6113911f18043471949380089f6cdcd462ce5751bc","gaps":[]},
+    {"id":"codeguruprofiler/get-notification-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a42fc3ac97b929aa8b0dced3477139594222f96a174bbc229baa03ef4f48dffc","gaps":[]},
+    {"id":"codeguruprofiler/get-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:549fdd9439f0a87b4a859b6cfb2b0def5064528d18146231072515e11f0151ff","gaps":[]},
+    {"id":"codeguruprofiler/get-profile","cases":["required","full","error","missing","type"],"digest":"sha256:cc39dd1896a5acfc1664d09a8ed496e7453e071bb96b14160747279af75325f0","gaps":[]},
+    {"id":"codeguruprofiler/get-recommendations","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7384388144424044ad95304c07f28304691bb8550228cf6ad751360f37ea8af7","gaps":[]},
+    {"id":"codeguruprofiler/list-findings-reports","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6959cd674705a94ef74b0a2b17707d09f6701234cbebfed1855de3370ee9c83d","gaps":[]},
+    {"id":"codeguruprofiler/list-profile-times","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2ea8160ecd18f12d8736bf0825585db6206dd48b770fdcc10b8486f42e63c84d","gaps":[]},
+    {"id":"codeguruprofiler/list-profiling-groups","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:a2d9f0af3f0bd9bcc5d33d36732ad22440b98653d2920226d7ef620333c140d7","gaps":[]},
+    {"id":"codeguruprofiler/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e59f29c7e62cf365a99bde5a81e0fe01e91cca761fb3f237f08634e81c62b0fe","gaps":[]},
+    {"id":"codeguruprofiler/post-agent-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5b2f0641d8d9319612167483dff89272a2a686fa58149b0d9c6f266693f3ea97","gaps":[]},
+    {"id":"codeguruprofiler/put-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9c160b13844d5df306aaac11959b6b4ac166de944387ec731f1c19606f7cebb6","gaps":[]},
+    {"id":"codeguruprofiler/remove-notification-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:837cd82a158c2603fe9afb5ab9a4cdd56c4c217fe6006f1c76a9ad61b4098b71","gaps":[]},
+    {"id":"codeguruprofiler/remove-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f1105abb4dce58396167672bebb143e32fb163440ef5275f862b616ecec70730","gaps":[]},
+    {"id":"codeguruprofiler/submit-feedback","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c9b506c1a2a74435401406da35c4cfc987d664cad9c8932045366079e7dd12ad","gaps":[]},
+    {"id":"codeguruprofiler/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a47f6f3b5f8fbba0e9dcaed490e341150222f62137cac8ebfaf6ea769c34da6f","gaps":[]},
+    {"id":"codeguruprofiler/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:46b6d374b2e5c80ccff81fdf8b7d6daf6b3405d8869689f51d82863b4875de58","gaps":[]},
+    {"id":"codeguruprofiler/update-profiling-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:074434e59b328ece5dd947c56a511f132239269bf9c42704a956121c313e62ad","gaps":[]}
+  ]
+}

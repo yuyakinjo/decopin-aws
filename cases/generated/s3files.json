@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "s3files",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"s3files/create-access-point","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:183f8959112cfea7bfb3e362b0481f1f481ab123cccd6abb2ae0a68f14c787d9","gaps":[]},
+    {"id":"s3files/create-file-system","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5455e1c8fe86ee5b6e377a6790ed9cd1fb4efa9fb0a6e45d6e80c84d8ccc01b2","gaps":[]},
+    {"id":"s3files/create-mount-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e1de4bbdd27bfbc5afd5195158ffa63547856928900b4613382ccd0c1ee15d8","gaps":[]},
+    {"id":"s3files/create-mount-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0a7b9d624e667f158e99085f4f26b127fa90069be01028903208c958a495e73a","gaps":[]},
+    {"id":"s3files/delete-access-point","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8efa129a37d2a98954af2f0f234d98eea54fd009904d7aa9a43a2350bf867437","gaps":[]},
+    {"id":"s3files/delete-file-system","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bd4fdf78be397fc73067377c157e98afe4ef839a1e7ce9d59dc3c31070700093","gaps":[]},
+    {"id":"s3files/delete-file-system-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d0d2911921237a199980b4d4383b542360675ef19df5857951f645dfa6609900","gaps":[]},
+    {"id":"s3files/delete-mount-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:84a2ca668664572db4e2200e8ae29d2d69dbc5ee47ca53e10de80b93349b0e12","gaps":[]},
+    {"id":"s3files/get-access-point","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c3c53a0717559538fd3e25b07bf9cea8093c849af2e8adcf0b9181d9aa3adb39","gaps":[]},
+    {"id":"s3files/get-file-system","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0a67e1defda38e16138491c5a941d8384e357efa2ef97b4587a4c170d21de324","gaps":[]},
+    {"id":"s3files/get-file-system-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5bf3c41ad056bcba0e56b37e430d32fb625b9d070eb4fffa63232333a2fe9153","gaps":[]},
+    {"id":"s3files/get-mount-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d734799e649ffcc283cae01f9dcdbc646d7901ba19f78f364184daf9ef3cd342","gaps":[]},
+    {"id":"s3files/get-synchronization-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30e51c3fecc91150d8ad18bf37a9cdc2370c23e1f96e66ae3be430c9dfdd265b","gaps":[]},
+    {"id":"s3files/list-access-points","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:2e0866ed5d093f20108268debb69f2c6eada8bf4165c524477d5fb3603eb1f11","gaps":[]},
+    {"id":"s3files/list-file-systems","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:58ec16b468892c91f577288263ef550c03d54d1ca888018be342ea7e7d322a7d","gaps":[]},
+    {"id":"s3files/list-mount-targets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:47c6022c6dde096aa5ed8b86e4743329c1d8c54000e2a2f982dfa45cb711fd3c","gaps":[]},
+    {"id":"s3files/list-tags-for-resource","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:d2099666594dca49cfa93ef3bff996601831853c591c96313f55f6ee8e27e5bb","gaps":[]},
+    {"id":"s3files/put-file-system-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:99fe7469a0fe62ba18d7fd8a2dd1a68ce4024caa7531c994de83e60eeeccda31","gaps":[]},
+    {"id":"s3files/put-synchronization-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3957aff4d5dd69ca2e9ba1124f9f6ee0662bb6d0cc64f6a66ea3b16250134e57","gaps":[]},
+    {"id":"s3files/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9f3b35864d69d2be76ff758932de5413cd55a74fe23f0d7b0298114cf3ae08e6","gaps":[]},
+    {"id":"s3files/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3a58a8d79717537ebc70da2882fdeee8d4b0aea5d7d20a66112b5b50a41db631","gaps":[]},
+    {"id":"s3files/update-mount-target","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:88f8b687e46efc1e41c9cf0ba9891b56e36969f0d1afd8bf1c7b6a1ed45deb87","gaps":[]}
+  ]
+}

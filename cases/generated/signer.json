@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "signer",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"signer/add-profile-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:74fa0c27f58e34b784f0ade768ee6f975aba5e9d1fcedf3d0007e98a4d4d3d76","gaps":[]},
+    {"id":"signer/cancel-signing-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3f43ebf9b8df1807c470586839a8239cb76c4e39b77550e07b71567f06cfe53f","gaps":[]},
+    {"id":"signer/describe-signing-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:109b6fdc8ac17fa43e37d546fce8047cbf9841ddfbf70ad5db81797bd9a77564","gaps":[]},
+    {"id":"signer/get-revocation-status","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:796e536b9dd3c6df551ca94d4f115f6900ba811c191c231b45bcb20da812069c","gaps":[]},
+    {"id":"signer/get-signing-platform","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:05cef2be71f266cc9b785886458e003f354b4db9d8f4ec5a10382dc99bd3fee7","gaps":[]},
+    {"id":"signer/get-signing-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:85548a47e0bf591bbb7a18e20b12f6ca8ee856bfc2b09f33d6ba49a512861467","gaps":[]},
+    {"id":"signer/list-profile-permissions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b0e82893f66abde7f8f65587232e19446582ae06d90b42b21ae5f5f342586dc9","gaps":[]},
+    {"id":"signer/list-signing-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7e5639c7d12551306a16c2da71fb3fc9ccd80688c875626629cc5dbe5d6067a1","gaps":[]},
+    {"id":"signer/list-signing-platforms","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:07ee6ecaed0e2324c33cb33c0e9a8d415b0dd52b7784a9967775b14bef1287bc","gaps":[]},
+    {"id":"signer/list-signing-profiles","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9ca9fd04f4e49d7c045dc11ea3f74bbce5a6a861a044504d212230b460bf54f8","gaps":[]},
+    {"id":"signer/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:23979f03fbe01cf62c1d41930544cc26cb6b260f1cabf61d6e9150cbdc4fb3f6","gaps":[]},
+    {"id":"signer/put-signing-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d407f36094a27dd12cbdb5a52e5dde0394d40efdd3cf968c3a5e6e8cde2e1457","gaps":[]},
+    {"id":"signer/remove-profile-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:94964aa7111e3d334a85cbce5a28cffab7df19543410ebe58dcdc0c6c6e798b8","gaps":[]},
+    {"id":"signer/revoke-signature","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04d6eacd124acfca3652286d2fac46992d2cd167fa783740a7d593fdc54f12a7","gaps":[]},
+    {"id":"signer/revoke-signing-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bad889a06a2741112e40c38cf3b73baf529c8c1cdb82026d80ce1e5d96ccc079","gaps":[]},
+    {"id":"signer/sign-payload","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c5eac3c7f0f5b95ee5cb303fac076436c97288de6d8051aec119d2bd90b677c2","gaps":[]},
+    {"id":"signer/start-signing-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a3f55f80fcc1efc9f03a37d1d7da13f5844821e885c17748074b5152382d0368","gaps":[]},
+    {"id":"signer/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e9ef033d9241b593f507b29deb22bbf9ea1219030024084fd065991019e61efc","gaps":[]},
+    {"id":"signer/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed8a36f78125a92d0839809b97689668beb8a8726a9ce9cb7128819d1fce3575","gaps":[]},
+    {"id":"signer/wait/successful-signing-job","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:7a1c53ad7faf6833ceb3c9c4c265efc750fbbca96f0d21e7c8d9a3b2b8fa0b72","gaps":[]}
+  ]
+}

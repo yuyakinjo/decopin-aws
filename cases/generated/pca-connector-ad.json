@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "pca-connector-ad",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pca-connector-ad/create-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8e746c159d7b32984dbed32416f872bbf3553fc8f3b7316cbad846d163c2eaa7","gaps":[]},
+    {"id":"pca-connector-ad/create-directory-registration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6f0ec3f2a5dfa6a7c96777fa98e38a8f3e30243ebcff80b987de4e5dafda42f0","gaps":[]},
+    {"id":"pca-connector-ad/create-service-principal-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:50132521ef0324763623f4aa1779a3a7d24aeaced5af09c0afca45ba86512f8c","gaps":[]},
+    {"id":"pca-connector-ad/create-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b8594d8c6a7a3ee1e7a993c3a328a746e8f3bb4714a86743b947bb37cdf970b5","gaps":[]},
+    {"id":"pca-connector-ad/create-template-group-access-control-entry","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:790726466993ef6f301a5a76669fb863e16e4f30ab693b03ee698716d62d37b1","gaps":[]},
+    {"id":"pca-connector-ad/delete-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9b3f6b5279c09f075041955360cbba8bf80c187b119b049fc0eca2a494364cc3","gaps":[]},
+    {"id":"pca-connector-ad/delete-directory-registration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:501c0f5ae536496f2dd5e082de0d362cf2c73903e02f5157fca762beb6601d1d","gaps":[]},
+    {"id":"pca-connector-ad/delete-service-principal-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:da1aec97c5e8de8f775cbae07eefec1c4a380789a8decac41647de1b2db5682a","gaps":[]},
+    {"id":"pca-connector-ad/delete-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13f369b43fa97dafbfaccbcbee8e215b3e346f6cf15777ebcdf4e32c3cb4c875","gaps":[]},
+    {"id":"pca-connector-ad/delete-template-group-access-control-entry","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:44ec3a9e698ed6425e92a05e7178b9945c490d46ebbfc7a51a60e81e4e3228a3","gaps":[]},
+    {"id":"pca-connector-ad/get-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4434cb2e7079b672fe775454949aa1fe160364cba39c2aa450269da93b8ea12d","gaps":[]},
+    {"id":"pca-connector-ad/get-directory-registration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b761f0af918b09ea44940492e93200fd8427e163dc4f15510ec0aca074043d7c","gaps":[]},
+    {"id":"pca-connector-ad/get-service-principal-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c6cd2dce5376f12334f00abc10a16bcb127e7cccbb7ba16578ed5ac29526557b","gaps":[]},
+    {"id":"pca-connector-ad/get-template","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:cc3aa889b80d7cfe09d5ecff40c36a989ccb9a1d7d11d64af80f02b0279eb324","gaps":[]},
+    {"id":"pca-connector-ad/get-template-group-access-control-entry","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ab38bf6b74e020b05cbbcee7f39cd99ff6b38c65119aa8405f5c894d93306a9d","gaps":[]},
+    {"id":"pca-connector-ad/list-connectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:64cb0c5082194db185d60f9671b88b912d9d822730266bf09802476e9bcc9448","gaps":[]},
+    {"id":"pca-connector-ad/list-directory-registrations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0371e958d128b21e655f65a050bdbd3666ce2f0a1ca655e9de75bb29e9a51c59","gaps":[]},
+    {"id":"pca-connector-ad/list-service-principal-names","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4fc00d6dfde37442d614df76cc7db96abe559c8c7ed8690bddbfe3b8268bac4a","gaps":[]},
+    {"id":"pca-connector-ad/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c924793923946895f2b0d67ebf56556965b4bba0244ea8b1ec247bccc5df9b54","gaps":[]},
+    {"id":"pca-connector-ad/list-template-group-access-control-entries","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:864f332df93e93d681e339fd4c91679972cc2787c1fc2b39136bad0ea94d9bf6","gaps":[]},
+    {"id":"pca-connector-ad/list-templates","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:5c8290bec0836232b1631822d7ddda0aa53705f47a6abc5d897501349d075833","gaps":[]},
+    {"id":"pca-connector-ad/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:874e545f85e9616299ffd798890f4845286d399a89666078fd618ee786a61f8f","gaps":[]},
+    {"id":"pca-connector-ad/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:306fe1fb01b3d3b15eb75934c964b0e32167af48ae3ceac5fc5ecfb3b478926b","gaps":[]},
+    {"id":"pca-connector-ad/update-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:695b84af7a93ec37e7b34fa791b186b872e538025bea862522787dad3bf002a2","gaps":[]},
+    {"id":"pca-connector-ad/update-template-group-access-control-entry","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:003674b08a8af23e3b04b462924aeefb5799e4c94c226c4326b5833706c0eefe","gaps":[]}
+  ]
+}

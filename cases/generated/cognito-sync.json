@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "cognito-sync",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cognito-sync/bulk-publish","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0f6cb3d34d4a91d44bd8ce998587e4ec2b0d88c02a5130234b9430144d3dd9b9","gaps":[]},
+    {"id":"cognito-sync/delete-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4635fc14c49e64fdbe8bba5860ca826e903cb72e28b1b8f64c03797767dceec5","gaps":[]},
+    {"id":"cognito-sync/describe-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:880c65db25e7fe9ca378f20c89e403cb92cd1c74e898421bc2d15a0dc48d2ffd","gaps":[]},
+    {"id":"cognito-sync/describe-identity-pool-usage","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:96113aa1251273774e59e7a08ef8553f9216d131464b5ef1cdb50795fab2e177","gaps":[]},
+    {"id":"cognito-sync/describe-identity-usage","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0a958598da858e1d88333e56e6d0596eca5047d7a62763ea6cf1aebe29e02c03","gaps":[]},
+    {"id":"cognito-sync/get-bulk-publish-details","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6fcfacfa20c34c99ba10c9cc3dff765ecc6069191a180a46df2be59337d96c83","gaps":[]},
+    {"id":"cognito-sync/get-cognito-events","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2b40deae8c4e218770ad5e1c052a4315b87addb9fc6b959fcfbae13a252df227","gaps":[]},
+    {"id":"cognito-sync/get-identity-pool-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:85725bcc097d6374eaee8812ee6e7ba592cc78881b6cea2296bb8d7f9573224e","gaps":[]},
+    {"id":"cognito-sync/list-datasets","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f77d781c3ade1997033b0e5839bd1a4804d04e11ad08a639d20df7e0ea85d69e","gaps":[]},
+    {"id":"cognito-sync/list-identity-pool-usage","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:2653af3e50ac39490240d3e8e3c3a68d4882eb8843bdde4305a77b6baa50cdfc","gaps":[]},
+    {"id":"cognito-sync/list-records","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d834a18cc5ec6cbb7057c3cf289f8d0232360a5d60bc8735f95e67f1dd9ce57a","gaps":[]},
+    {"id":"cognito-sync/register-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:693a19ae0bb2103a8d899aab6de4fb3f439ff9eeaccc86e395771a3d5232874e","gaps":[]},
+    {"id":"cognito-sync/set-cognito-events","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:036c3921012661e0dd31a35140c008c1c03764fe444613887088d8e699a9a9af","gaps":[]},
+    {"id":"cognito-sync/set-identity-pool-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4c835ebf62cb937ce2de3564b43cac1a9dd5021a312ee5d6f027908fd0b60753","gaps":[]},
+    {"id":"cognito-sync/subscribe-to-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:044f5336278210bc2967aea6dbca7e1e11f612884ca5c788cb897babdd8ab254","gaps":[]},
+    {"id":"cognito-sync/unsubscribe-from-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e3633f35f94a4ae2ffd09228cbf86c4fc58fa4040b463ad119dccf5d1fa0d2ec","gaps":[]},
+    {"id":"cognito-sync/update-records","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3ee65ddc36ed3fc0c893be829b6c5c0fbc86f6435f5ef9209c547853e22815f9","gaps":[]}
+  ]
+}

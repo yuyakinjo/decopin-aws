@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-featurestore-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemaker-featurestore-runtime/batch-get-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5e94d2e53a915027c880ee3849d58ff4eedca32c408b548934b92a3267e9b076","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/batch-write-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4a09660516e2335b54253166e1c21a51b8a4f23561c399769d1dad86857a2f98","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/delete-record","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3bff32b0b881c527d2119abf0f9ff3c14bb352527d8ccd1849d329af61e6a41c","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/get-record","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d5272294e525e50a6d6fbb1ef9f05deae4e524f736474eeee1d935841a6b5024","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/list-records","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9b825156b6d6d9c841ec956a668973b5729258c0f20022088506e12d11be392b","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/put-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:17860b6fba498ef2fc1fa9f30caabad42d6af74e337537c358be697b8ac2c259","gaps":[]},
+    {"id":"sagemaker-featurestore-runtime/update-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:26b88cf62da5281557390db77c56d01beeae07d2ceff8ae3c4f0450d91fe0cba","gaps":[]}
+  ]
+}

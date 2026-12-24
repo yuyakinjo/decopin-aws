@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudsearch",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudsearch/build-suggesters","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:834df52f86cce27ad385ff83741c3eac4bc9abc4cb78fbd8b59a080de97de786","gaps":[]},
+    {"id":"cloudsearch/create-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e54f694e2214677c38feff14bbca624187e6a6bd7bf7449a28f77f138d037d05","gaps":[]},
+    {"id":"cloudsearch/define-analysis-scheme","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:515f09c86cc013255ee5146a801395e10c8744467b178c35091d7a59f7a55dcf","gaps":[]},
+    {"id":"cloudsearch/define-expression","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:025d77f1d07647f9623cf245cfb4ea58ebeefd85a1a22355a21a5a9697069009","gaps":[]},
+    {"id":"cloudsearch/define-index-field","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30cf6cd1f162831173da252a60014a60f4ab39547f4fcbd97de3d6c97bfbcd6e","gaps":[{"id":"full","reason":"終了コード 252 で終わる"}]},
+    {"id":"cloudsearch/define-suggester","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8e6789970299541ebbe956a73c049b68f77fa792d5ebce4758ce19561e21ef25","gaps":[]},
+    {"id":"cloudsearch/delete-analysis-scheme","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d498e0d45d7185d85b287ea7b5d89ba64b6d317d43923a748c5e261a84bb7e2d","gaps":[]},
+    {"id":"cloudsearch/delete-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:10eb0a73683edc244bca643674c9bf7ead27e8debcaa69a16102413603b2d6b8","gaps":[]},
+    {"id":"cloudsearch/delete-expression","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:98585bb12f46ce9b8d6884c55e26c791e53afd69c41718a233eca4bdbc254db8","gaps":[]},
+    {"id":"cloudsearch/delete-index-field","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a89376b7f2d21aa89f59f63a3317cf958c69575dfddb4da862e75835ccfe7c52","gaps":[]},
+    {"id":"cloudsearch/delete-suggester","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4687d29f66badd00474ad3fa89ff2f747baecea338431b49de2e2833accb99c0","gaps":[]},
+    {"id":"cloudsearch/describe-analysis-schemes","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d9833251b134a07c6402b0c901833471027182eea3644f9255c5e53f9d301c42","gaps":[]},
+    {"id":"cloudsearch/describe-availability-options","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f0230ed7c4700f51b50b8836467e34c7e8db1170235c33836ee54ba0edc7be4b","gaps":[]},
+    {"id":"cloudsearch/describe-domain-endpoint-options","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a4ee7bfa5b59b0c4e633039001967c294239a0761e4fd367fc0d070d080fd98e","gaps":[]},
+    {"id":"cloudsearch/describe-domains","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:7efb941aaef90ba4bad84dadbd23b8dfbd6be00c5ea056d7436778485cf69e85","gaps":[]},
+    {"id":"cloudsearch/describe-expressions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cce09f2d3c7521970322fd28b98d1ffaf1da839709f35ff0ddb3ffb7643ed840","gaps":[]},
+    {"id":"cloudsearch/describe-index-fields","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:50bc0e428719d83f466fc80fe00a59261718be094a9b75c5e5cf0663ad876f56","gaps":[]},
+    {"id":"cloudsearch/describe-scaling-parameters","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f991197a474332c01997f185ff31855fc1f472a0f16a2f8a6657d515a24d6343","gaps":[]},
+    {"id":"cloudsearch/describe-service-access-policies","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:103fc7e0dca5f981a97c6bda6f582b8466cea1d005d7f4d9a06f01db1328759e","gaps":[]},
+    {"id":"cloudsearch/describe-suggesters","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9d7006940f2afd88c2ae379eb2da6d947dee404f235bc3635cbbc80b14b85672","gaps":[]},
+    {"id":"cloudsearch/index-documents","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d733e02ff8e4c08a54f0f9ad4d12c38b48f23125ef57eae47897d834fc259058","gaps":[]},
+    {"id":"cloudsearch/list-domain-names","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ea0cbe37af0f2674a1aafd8dc76c8a30d484972719fb8af1052cef7d2e005baa","gaps":[]},
+    {"id":"cloudsearch/update-availability-options","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6e941127788f4532bc6fd65977dfa58cc691e322eb84d85b6dec8a7aa70e3b2c","gaps":[]},
+    {"id":"cloudsearch/update-domain-endpoint-options","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5fd2c7f4ce02f499afe455540a1725f2ecfce4e3237ced517742797f2b74ffaa","gaps":[]},
+    {"id":"cloudsearch/update-scaling-parameters","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1edd85fbf6db444263cddd81f42537166489196a836c7753c3be8f71aa3db534","gaps":[]},
+    {"id":"cloudsearch/update-service-access-policies","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:57da70d018edb1155ac06c969b1b00806a455c3781025383b7f3ec5b71669a79","gaps":[]}
+  ]
+}

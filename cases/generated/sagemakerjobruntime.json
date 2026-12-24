@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemakerjobruntime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemakerjobruntime/complete-rollout","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6c5afc267e9fafb70e51a8310e8ccfe1e23109a8299008d36b838c6b8750f88e","gaps":[]},
+    {"id":"sagemakerjobruntime/sample","cases":["required","full","error","missing"],"digest":"sha256:9b94e1393148e8d99b1d3ef65596a2d00db897cccfdf3f9b162b9630a2121270","gaps":[]},
+    {"id":"sagemakerjobruntime/sample-with-response-stream","cases":["required","full","error","missing"],"digest":"sha256:0b49abd21397468c43cb5c1b19f9e877037d59de98acbf72d504e384ddd1d181","gaps":[]},
+    {"id":"sagemakerjobruntime/update-reward","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a09cb681b377f426e7d0f1e885050c53c47e6c96e0617ff04d6bb88b6912b72b","gaps":[]}
+  ]
+}
