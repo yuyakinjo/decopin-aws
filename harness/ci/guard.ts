@@ -8,9 +8,10 @@ export type Area = 'implementation' | 'ledger' | 'unverifiable' | 'neutral' | 'c
 
 const AREAS: [Exclude<Area, 'criteria'>, RegExp][] = [
   ['implementation', /^(src|test|cases\/manual)\//],
-  ['ledger', /^(ledger\/|upstream\.lock\.json$)/],
-  // M2 で再計算できるようになるまで、正しさを確かめる手段が無い
-  ['unverifiable', /^(evidence|cases\/generated)\//],
+  // flow sync が作るもの
+  ['ledger', /^(ledger\/|cases\/generated\/|upstream\.lock\.json$)/],
+  // 再計算できるようになるまで、正しさを確かめる手段が無い
+  ['unverifiable', /^evidence\//],
   ['neutral', /^(README\.md|LICENSE|NOTICE|\.gitignore|docs\/decisions\.md|examples\/.*)$/],
 ];
 
@@ -23,7 +24,7 @@ export function areaOf(path: string): Area {
 export interface Plan {
   /** 人の承認が要る */
   approval: boolean;
-  /** main の検証器で台帳を作り直して照合する */
+  /** main の検証器で台帳と生成ケースを作り直して照合する */
   ledger: boolean;
   criteria: string[];
   problems: string[];
@@ -36,7 +37,7 @@ export function planFor(paths: string[]): Plan {
   if (criteria.length && by('implementation').length)
     problems.push('合格基準と実装を同じ PR で変えています。PR を分けてください');
   if (by('unverifiable').length)
-    problems.push('evidence/ と cases/generated/ は、検証する仕組みができる M2 まで変えられません');
+    problems.push('evidence/ は、検証する仕組みができるまで変えられません');
   return {
     approval: criteria.length > 0,
     // 台帳を作る仕組みごと変える PR は main の検証器と結果が違って当然なので、人の承認に任せる
