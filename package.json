@@ -1,12 +1,13 @@
 {
   "name": "decopin-aws",
   "private": true,
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "flow": "bun harness/cli.ts",
     "typecheck": "tsc --noEmit",
-    "test": "bun test test/unit",
-    "test:upstream": "bun test test/upstream"
+    "test": "bun test harness/test/unit",
+    "test:upstream": "bun test harness/test/upstream"
   },
   "dependencies": {
     "ajv": "^8.20.0"

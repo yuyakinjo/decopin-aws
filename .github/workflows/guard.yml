@@ -1,0 +1,104 @@
+# 合格基準を守る検査。main の検証器で判定し、PR のコードは実行しない。
+# PR はこのファイル自体を書き換えられるため、LLM には Workflows 権限の無いトークンを渡すこと
+# (docs/spec.md の「人の承認」)。
+name: guard
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: guard-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read # 環境の設定を読む
+    outputs:
+      approval: ${{ steps.plan.outputs.approval }}
+      ledger: ${{ steps.plan.outputs.ledger }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      # github.sha は、main に PR をマージした結果。1 つ目の親が main
+      - name: main 側のコードに切り替える
+        run: git checkout --quiet --detach "$GITHUB_SHA^1"
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.5.0
+      - id: plan
+        run: bun harness/ci/guard.ts HEAD "$GITHUB_SHA"
+      # 環境が無いと、保護の無い環境が自動で作られて素通りになる。先に確かめる
+      - name: 承認者が設定されていることを確かめる
+        if: steps.plan.outputs.approval == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh api "repos/$GITHUB_REPOSITORY/environments/criteria-approval" \
+            | jq -e 'any(.protection_rules[]?; .type == "required_reviewers" and (.reviewers | length > 0))'; then
+            echo '::error::環境 criteria-approval に承認者が設定されていません'
+            exit 1
+          fi
+
+  approval:
+    needs: plan
+    if: needs.plan.outputs.approval == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment: criteria-approval
+    steps:
+      - run: echo '合格基準の変更が承認されました'
+
+  ledger:
+    needs: plan
+    if: needs.plan.outputs.ledger == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: main 側のコードに切り替える
+        run: git checkout --quiet --detach "$GITHUB_SHA^1"
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.5.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: 0.11.16
+          enable-cache: false
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - name: main の検証器で台帳を作り、PR の台帳と比べる
+        run: |
+          tag="$(git show "$GITHUB_SHA:upstream.lock.json" | jq -er .tag)"
+          bun flow sync "$tag"
+          git add -A -- ledger upstream.lock.json
+          git diff --cached --stat --exit-code "$GITHUB_SHA" -- ledger upstream.lock.json
+
+  # 必須チェックにするのはこの 1 つ。飛ばしたジョブは成功扱いになるので、必ず実行して結果を調べる
+  guard:
+    needs: [plan, approval, ledger]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - env:
+          PLAN: ${{ needs.plan.result }}
+          APPROVAL: ${{ needs.plan.outputs.approval }}/${{ needs.approval.result }}
+          LEDGER: ${{ needs.plan.outputs.ledger }}/${{ needs.ledger.result }}
+        run: |
+          echo "plan=$PLAN approval=$APPROVAL ledger=$LEDGER"
+          [ "$PLAN" = success ]
+          case "$APPROVAL" in true/success | false/skipped) ;; *) exit 1 ;; esac
+          case "$LEDGER" in true/success | false/skipped) ;; *) exit 1 ;; esac
