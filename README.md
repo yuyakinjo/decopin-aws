@@ -3,7 +3,9 @@
 Python 製の [aws-cli](https://github.com/aws/aws-cli) v2 を、Bun / TypeScript と
 [decopin-cli](https://github.com/yuyakinjo/decopin-cli) で置き換えるプロジェクト。
 
-**現在は M2 (検証の仕組み) の途中で、ケースの生成まで。置き換えたコマンドはまだ無い。**
+**検証の仕組みはケースの生成まで。置き換えたコマンドはまだ無い。**
+検証と並行して、実装を `unsafe` (実装済み・未検証) として増やしていく。`unsafe` のコマンドは、
+`DECOPIN_AWS_UNSAFE=1` を設定したときだけ動かす。
 
 ```sh
 bun install
