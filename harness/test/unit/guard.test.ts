@@ -31,12 +31,13 @@ test.each(['src/a.ts', 'test/a.ts', 'cases/manual/a.json'])('合格基準と %s 
 
 test('台帳は照合する。作る仕組みごと変えるなら承認に任せる', () => {
   expect(planFor(['ledger/s3.json', 'upstream.lock.json'])).toMatchObject({ approval: false, ledger: true });
+  expect(planFor(['cases/generated/s3.json'])).toMatchObject({ approval: false, ledger: true, problems: [] });
   expect(planFor(['ledger/s3.json', 'harness/ledger/extract.py'])).toMatchObject({ approval: true, ledger: false });
+  expect(planFor(['cases/generated/s3.json', 'harness/cases/generate.ts'])).toMatchObject({ approval: true, ledger: false, problems: [] });
 });
 
 test('まだ検証できない場所は変えられない', () => {
   expect(planFor(['evidence/s3/cp.json']).problems).toHaveLength(1);
-  expect(planFor(['cases/generated/s3.json']).problems).toHaveLength(1);
 });
 
 test('合格基準を src/ へ移しても、元の場所の変更として見つける', async () => {

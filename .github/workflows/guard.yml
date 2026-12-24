@@ -79,12 +79,13 @@ jobs:
           version: 0.11.16
           enable-cache: false
       - run: bun install --frozen-lockfile --ignore-scripts
-      - name: main の検証器で台帳を作り、PR の台帳と比べる
+      - name: main の検証器で台帳と生成ケースを作り、PR のものと比べる
         run: |
           tag="$(git show "$GITHUB_SHA:upstream.lock.json" | jq -er .tag)"
           bun flow sync "$tag"
-          git add -A -- ledger upstream.lock.json
-          git diff --cached --stat --exit-code "$GITHUB_SHA" -- ledger upstream.lock.json
+          mkdir -p cases/generated
+          git add -A -- ledger cases/generated upstream.lock.json
+          git diff --cached --stat --exit-code "$GITHUB_SHA" -- ledger cases/generated upstream.lock.json
 
   # 必須チェックにするのはこの 1 つ。飛ばしたジョブは成功扱いになるので、必ず実行して結果を調べる
   guard:
