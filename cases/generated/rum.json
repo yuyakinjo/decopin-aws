@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "rum",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"rum/batch-create-rum-metric-definitions","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b9f2988eb1258c304cbb6bc3773a338690d16ac28fb029b072a2f662e7d81f63","gaps":[]},
+    {"id":"rum/batch-delete-rum-metric-definitions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:77897086cc13d12111ddb802409601b2cb7f1042150b461c740cbc372a9425d3","gaps":[]},
+    {"id":"rum/batch-get-rum-metric-definitions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:692afb7e7c9d8502f66c1664953b59506a6d19907ded7bd478e43f486f0e70d7","gaps":[]},
+    {"id":"rum/create-app-monitor","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d1067d069901505e0628f22b813c276ba31348ee06395a3d2bd6054fdb9fc3a5","gaps":[]},
+    {"id":"rum/delete-app-monitor","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e2e5fe5bf1976dcce26ba180497220ae6f5e3ebf81eaa7e3f249ef2e7a54928","gaps":[]},
+    {"id":"rum/delete-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d4e64342ba1ab3caa438280bbe0985460a6a19c608aa9431bc901b9f095a1176","gaps":[]},
+    {"id":"rum/delete-rum-metrics-destination","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0f6b483980b15a053d7236513e9c380b733c27c366e96735ed7673408e3de5e0","gaps":[]},
+    {"id":"rum/get-app-monitor","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:03c79626603a953af5c155334bacd2f2b0b07a37f6531a5061e1574c597943b8","gaps":[]},
+    {"id":"rum/get-app-monitor-data","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e96bace81a2dbe8f6f5156000b39a5df8f0f248ad3ebf2a4d49952660f027733","gaps":[]},
+    {"id":"rum/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d8ac4855b443e9efc2d75ed76685f22fc8a107fc390e53bc34844ceec605ae17","gaps":[]},
+    {"id":"rum/list-app-monitors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:44f23cb1d9b2170015383b3f83435e64a3d57053193cf0b841e64160e72a989a","gaps":[]},
+    {"id":"rum/list-rum-metrics-destinations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fea9390ea14148c12365ec6674a1e356f55a459627d5dc048ff8cf1e76fa5445","gaps":[]},
+    {"id":"rum/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:12b97fa41d0a484fe9417312db81ec683313fdc4244ffc77d612e78c7d32e094","gaps":[]},
+    {"id":"rum/put-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4ed719691f538412a65df26157baa760bfeb7ab8dda61f0f130e33c02b71e047","gaps":[]},
+    {"id":"rum/put-rum-events","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:805fd6f516cd9f1cbdad1eac16cbfd6590338a6a83b69bdde339ae3c82e12f8a","gaps":[]},
+    {"id":"rum/put-rum-metrics-destination","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aef433822f11b4cb17917b1b54533937a341d0c15b224d2e76ad6f785cbc8512","gaps":[]},
+    {"id":"rum/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8c94d10bff2ed25839ca7cc3e6e533e80457df6bdb2edaaba7fbde8671f95448","gaps":[]},
+    {"id":"rum/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d89ea575166ca7431c31b560dc384b14bd38b0df34770c34c4de32e44b1a1167","gaps":[]},
+    {"id":"rum/update-app-monitor","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:191a8baf9e401f6afefa907a7711160435e223fc0df7d01f61c311edfdbf5fde","gaps":[]},
+    {"id":"rum/update-rum-metric-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e13f945b313e03ab3bca16dfe23e928b73c69396a28f5f7badb7fcac64c1f44c","gaps":[]}
+  ]
+}

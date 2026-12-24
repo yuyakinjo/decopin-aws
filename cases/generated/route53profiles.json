@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "route53profiles",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"route53profiles/associate-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3c6fc6b667ecff6d55c765e293ff3fb18f45de37f35bc0dc7f12ddf43843f4f7","gaps":[]},
+    {"id":"route53profiles/associate-resource-to-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dd16cb1a3aadff6a70cd9d9656202a1a955c0267a435f10cc0ba06dc397fc6f9","gaps":[]},
+    {"id":"route53profiles/create-profile","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9c95f6d838edd8c73d1a7af39b145f268a3ae76f1f8558f47d74eadf1064a21f","gaps":[]},
+    {"id":"route53profiles/delete-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8d7eef7e2d3c7a7e457bc84d5a7f18716e069c4b0939d89d8c5a4095346016cd","gaps":[]},
+    {"id":"route53profiles/disassociate-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:66d8b449a4714065d5855ff221d21bbfdfe99a76718162fe8cab704e77fab6a9","gaps":[]},
+    {"id":"route53profiles/disassociate-resource-from-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c3cd79c3f8d120cf10106778606c52142d05b2747ce1ccf0014d374c0e5da357","gaps":[]},
+    {"id":"route53profiles/get-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6840c84452f7cd4c9c9084f6d0e9adce80fd1b781997dbc86244acb4c5e94aca","gaps":[]},
+    {"id":"route53profiles/get-profile-association","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:25e62d610f9d0467f2b681f32e241457f57919912f0b1e7d54b73a4fc239a617","gaps":[]},
+    {"id":"route53profiles/get-profile-resource-association","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c66743d6db50711486b83b35e8253d14cb6a8f4e7dbb8e5024d1c8995537f7dd","gaps":[]},
+    {"id":"route53profiles/list-profile-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:aa2746cd0daf4eb86aa42964ef1051acff77d51e322d74d9aad372191d55170f","gaps":[]},
+    {"id":"route53profiles/list-profile-resource-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ce0a7dc875dece360800e40558ace4197deb9a56390e125ffd4d97d27cd05909","gaps":[]},
+    {"id":"route53profiles/list-profiles","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3577adafdd4064d4dedf7bb07b57ee5b73816d851b7828c29cefcc1d9737fd0e","gaps":[]},
+    {"id":"route53profiles/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d735fe62adb5de9753e949826e9811003841197641635bf36221cbb3755927c","gaps":[]},
+    {"id":"route53profiles/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:705baf912675cd93a68fc40d8397215dd9ae63608ee71162f1fc5f5b45945cd0","gaps":[]},
+    {"id":"route53profiles/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f6353c9e2d3675d2d8b9ad980466eb0613944d04af59f26d74aee1160e86f797","gaps":[]},
+    {"id":"route53profiles/update-profile-association","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2afb708281b10cae8438af71d72763ad88e62bd1c85fac64656936976836a764","gaps":[]},
+    {"id":"route53profiles/update-profile-resource-association","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13461bb63569e6d680f2bd0cd3bab99d3b5d6f2153ce108f690e442af80d65f8","gaps":[]}
+  ]
+}

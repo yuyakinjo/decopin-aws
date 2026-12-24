@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "service": "pipes",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pipes/create-pipe","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6671fd2b0a96218c1848d5a3bdbabb32f39219f142471c43364718c66a9d8f04","gaps":[]},
+    {"id":"pipes/delete-pipe","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1986fccb90353ada407afe450ac196aef203a9d3b3823ff0309e05ae3692f99d","gaps":[]},
+    {"id":"pipes/describe-pipe","cases":["required","full","input-json","output-2","output-3","error","missing","skeleton"],"digest":"sha256:b329b18b4e7d864964467782b7629944d52a218cd92550579f2215cb238a2831","gaps":[]},
+    {"id":"pipes/list-pipes","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:740f2e622d397b2ff7fb0f8b834cad871bd5c64c9031dff8bc4ffbff5e6c9b80","gaps":[]},
+    {"id":"pipes/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e229719e86d83dd2b1ab3b0a57427d046bcd5d67ebbc6bb585683b6ae91a5f91","gaps":[]},
+    {"id":"pipes/start-pipe","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13e529862f90456bb3715831e058b350da6474e3376ca1cdf03fa50b6a610571","gaps":[]},
+    {"id":"pipes/stop-pipe","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:df281d6c1994c698826d9cb618051b04b53d323453bc9ae8f2ae43468d10c144","gaps":[]},
+    {"id":"pipes/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:57ebc04c4f427664fc3f89ede6e7e47ad7ec20257637dad3b112d22c78863811","gaps":[]},
+    {"id":"pipes/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:072dfd67b057412e1abb86249f1c9b0f4e1a5e130a3be018405f5e7999227e4e","gaps":[]},
+    {"id":"pipes/update-pipe","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:da1f94303e7d8bb47f4c7e0db4205d69f330b009e1a375bc9fdc8d6528e4b8c4","gaps":[]}
+  ]
+}

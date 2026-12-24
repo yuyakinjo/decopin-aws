@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "service": "marketplace-deployment",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"marketplace-deployment/get-deployment-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f91ea500f62dd404d8cb8dab79bd9b908b5cb359a6104287c9ca08b4923b8353","gaps":[]},
+    {"id":"marketplace-deployment/get-deployment-configuration-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed3570b625bbe768e16ae3a0d492929efafd7b0eca56be25aebe8ac65d86e984","gaps":[]},
+    {"id":"marketplace-deployment/list-deployment-configuration-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:60cf73ea8b1e1655112f25525e81a837cddfc0f842d51a2b1c971879b62ab276","gaps":[]},
+    {"id":"marketplace-deployment/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:60a0f69a779994f05310e4a0743101d5d05cc6f28e68ee8d116b13e2ae14aeb7","gaps":[]},
+    {"id":"marketplace-deployment/put-deployment-parameter","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e4d075fdb7f28b02d23c0bf13b05af1fd5a4f7f376c77c8e80f58e12f0bae335","gaps":[]},
+    {"id":"marketplace-deployment/start-deployment-configuration-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f548dad5047887365bfbb1e10699485c85d7bc23e767a7092397b6f38ab85082","gaps":[]},
+    {"id":"marketplace-deployment/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d4ec8f58a086ad397637817c1fb7f91f785f22406770c401388199ca4649a209","gaps":[]},
+    {"id":"marketplace-deployment/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e1659a25912d05ca2e04b7b33469fe1516c8fa40195337310d72413ccbed0471","gaps":[]}
+  ]
+}

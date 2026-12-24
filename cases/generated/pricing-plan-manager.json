@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "pricing-plan-manager",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pricing-plan-manager/approve-paid-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e877c7d1651f069aa98e63636068f06076e7deca9f647298b8c93be88f351fae","gaps":[]},
+    {"id":"pricing-plan-manager/associate-resources-to-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cacdf3a05e64fd7fb84f79c8de335240eef2ee7b19fca567ff4030c2ac1fd4ee","gaps":[]},
+    {"id":"pricing-plan-manager/cancel-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5c98ce9474c21939cade08431793b83f204b18a25c09c36b27505ae69b8a2e76","gaps":[]},
+    {"id":"pricing-plan-manager/cancel-subscription-change","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5a371486c24dcc06609d3f69735f4e582042b6852338b74a53d47383b3661f90","gaps":[]},
+    {"id":"pricing-plan-manager/create-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:97d0e8568f6268dbd6f0dff6092eaabe9a023343c9990ae72b33fe1991ce42c2","gaps":[]},
+    {"id":"pricing-plan-manager/disassociate-resources-from-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a5132306402ae8118e847e0ca9fd8fd8ccfc627123fbde5c06b08ac2dd003077","gaps":[]},
+    {"id":"pricing-plan-manager/get-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f7b6a2fa43d9628bca3c6c1bf35664a21f299de97fbf41510832350f55ab237f","gaps":[]},
+    {"id":"pricing-plan-manager/list-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:457391720bf2a30fa73632b3c0cfb3375614eb4887486d7e2eac6b09d8af895a","gaps":[]},
+    {"id":"pricing-plan-manager/update-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b77632391ae4a9333ac5edd79b337309e096f0eab33aab331632e10d4321955b","gaps":[]}
+  ]
+}

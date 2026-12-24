@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "ivschat",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"ivschat/create-chat-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6af709ada2dad21c9610ce1378f334322149d3458763dea24edf030e6f44311f","gaps":[]},
+    {"id":"ivschat/create-logging-configuration","cases":["required","full","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:97927a1689a613fba0221f25022efeb58962b240bd58753f5fb0ad04a24b7f02","gaps":[]},
+    {"id":"ivschat/create-room","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:a7466b550127f1698bfad62952ee55a160a441b488df5869a0044463b1e753cf","gaps":[]},
+    {"id":"ivschat/delete-logging-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e0f286074c983199e76072b786f70c65d32c0482ca995e3842183d4f6858f9a0","gaps":[]},
+    {"id":"ivschat/delete-message","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:41955ac77b5bef6ee55b002fd02356f201da910a32bdd536b8bf6d7b7403e2a0","gaps":[]},
+    {"id":"ivschat/delete-room","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eccba800012e0e190b6da6d7eee3b149f29348c2c37e13a06f87d17edeee5472","gaps":[]},
+    {"id":"ivschat/disconnect-user","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6dc7eab749e5dac24d8539bff873b4d1b669ea36c34fc2364a44c8039c697149","gaps":[]},
+    {"id":"ivschat/get-logging-configuration","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:0b7b740e662bb75ee8f4232499c8e31158f4d9c86baa2a754dd0bd93f60bc2e6","gaps":[]},
+    {"id":"ivschat/get-room","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a373538bf80f62078ae78a37b23c5a28496db50ff5191421123332f35bee0137","gaps":[]},
+    {"id":"ivschat/list-logging-configurations","cases":["required","full","input-json","output-2","error","type","skeleton"],"digest":"sha256:cf369e41ad63de7e2a593e0a50b39bc0864580971fe547df717079fe0ef73169","gaps":[]},
+    {"id":"ivschat/list-rooms","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:0173bea209dd657a1e60a2bdc3be467e19621aa5631bfbced10d27f6b8242778","gaps":[]},
+    {"id":"ivschat/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2642705438420cacb7b6c3860cbeca51d0f1e231d3698b11378d46ff6ead02d2","gaps":[]},
+    {"id":"ivschat/send-event","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:79d68ab3890c753259e21b49f94b91941f36f8635c7c5e858f2af9031934b625","gaps":[]},
+    {"id":"ivschat/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a5a76b3d4e8827b93d737b4af98fb257870afe4c468bf25f5e1c1e59cf8d4a9","gaps":[]},
+    {"id":"ivschat/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7120cf14b1792ed3ba332545bbb7b97075f81b1c2cd05b1730ee4aa4a5f4e1c3","gaps":[]},
+    {"id":"ivschat/update-logging-configuration","cases":["required","full","input-json","output-2","error","missing","type","skeleton"],"digest":"sha256:5876048779c26e2d20c142aba66fe3bfb409074a8053702fb5755e79e3637e2b","gaps":[]},
+    {"id":"ivschat/update-room","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:35eba95bdf241237316503e47dd3d31dfffed8bda072b5536134fc4f01be7ea9","gaps":[]}
+  ]
+}

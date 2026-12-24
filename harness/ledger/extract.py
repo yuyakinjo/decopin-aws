@@ -6,6 +6,7 @@ usage: python -I -B extract.py <aws-cli のソース> <出力先> [並列数]
 AWS へは接続しない。呼び出し側が HOME と AWS_* を空にして起動する。
 """
 
+import argparse
 import ast
 import functools
 import hashlib
@@ -176,6 +177,45 @@ def arg_docs(table):
     return [[n, str(getattr(a, 'documentation', '') or '')] for n, a in table.items()]
 
 
+def inline_shape(model):
+    """API 定義に無い、カスタマイズが作った引数の型。"""
+    out = {'type': model.type_name}
+    if model.type_name == 'structure':
+        out['members'] = {n: inline_shape(m) for n, m in model.members.items()}
+        out['required'] = list(model.required_members)
+    elif model.type_name == 'list':
+        out['member'] = inline_shape(model.member)
+    elif model.type_name == 'map':
+        out['key'], out['value'] = inline_shape(model.key), inline_shape(model.value)
+    elif getattr(model, 'enum', None):
+        out['enum'] = list(model.enum)
+    return out
+
+
+def bindings(cmd):
+    """引数の書き方と、値の型。ケースを作るためだけに使い、台帳には入れない。"""
+    from awscli.arguments import CLIArgument
+    model = cmd._operation_model
+    members = model.input_shape.members if model.input_shape else {}
+    out = []
+    for name, arg in cmd.arg_table.items():
+        # 値を取るかどうかは、上流が実際に登録する argparse の設定から読む
+        parser = argparse.ArgumentParser(add_help=False, conflict_handler='resolve')
+        arg.add_to_parser(parser)
+        action = parser._actions[-1]
+        item = {'name': name, 'flag': action.nargs == 0,
+                'positional': not action.option_strings, 'many': action.nargs in ('*', '+')}
+        serialized = getattr(arg, '_serialized_name', None)
+        shape = getattr(arg, 'argument_model', None)
+        if isinstance(arg, CLIArgument) and serialized in members \
+                and members[serialized].type_name == arg.cli_type_name:
+            item['member'] = serialized
+        elif shape is not None:
+            item['shape'] = inline_shape(shape)
+        out.append(item)
+    return out
+
+
 class Walker:
     def __init__(self):
         from awscli.clidriver import create_clidriver
@@ -289,11 +329,11 @@ class Walker:
         raw = facts.raw['operations'][model.name]
         row.update(operation=model.name, service=service,
                    protocol=model.service_model.resolved_protocol,
-                   readonly=raw.get('readonly') is True)
+                   readonly=raw.get('readonly') is True, bindings=bindings(cmd))
         if type(cmd).__module__ == 'awscli.customizations.waiters':
             waiter = next(n for n in facts.waiters if n == cmd._operation_caller._waiter_name)
             row['docs'].append(facts.op_docs[model.name])
-            return {**row, 'kind': 'waiter', 'modules': [],
+            return {**row, 'kind': 'waiter', 'modules': [], 'waiterName': waiter,
                     'waiter': sha(clean(facts.waiters[waiter]))}
 
         row['paginated'] = model.name in facts.pages
@@ -490,7 +530,7 @@ def main():
             reach[c['id']] = sources.closure(frozenset(seeds))
             for f in reach[c['id']]:
                 users[f].add(r['top'])
-    own_files, commands = set(), []
+    own_files, commands, forms = set(), [], {}
     for r in results:
         for c in r['commands']:
             cls = sources.file_of(c['classModule'])
@@ -504,6 +544,9 @@ def main():
                 model = [s['common'], s['ops'][c['operation']], c.get('waiter')]
             row = {k: c[k] for k in ('id', 'kind', 'operation', 'protocol', 'readonly', 'paginated')
                    if k in c}
+            if c['kind'] != 'custom':
+                forms[c['id']] = {'service': c['service'], 'waiter': c.get('waiterName'),
+                                  'bindings': c['bindings']}
             commands.append({
                 **row, 'arguments': c['arguments'], 'sources': own,
                 'model': sha(model), 'code': sha([[f, sources.sha[f]] for f in own]),
@@ -518,6 +561,7 @@ def main():
         'commands': commands,
         'nodes': [n for r in results for n in r['nodes']],
         'files': sources.sha,
+        'forms': forms,
     }, open(sys.argv[2], 'w'), ensure_ascii=False)
 
 

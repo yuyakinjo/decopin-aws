@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "pricing",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pricing/describe-services","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:5fbcd6941568f280c423f237a6c618cba19b876e60c02f92ef1bc4632329716b","gaps":[]},
+    {"id":"pricing/get-attribute-values","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:acf536cbfb825d49f280fbc9f11957c62eb6d34fed56400bd2ad3699689e7cbc","gaps":[]},
+    {"id":"pricing/get-price-list-file-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b55fe39fa186f79b2fde3a31762472f8c45e8d8295337aaeb6ff0068f36ad65c","gaps":[]},
+    {"id":"pricing/get-products","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:be7f0eb4b8cc8bbd7e5061554451e8b6d25849693e462c223d04f94a37d657c5","gaps":[]},
+    {"id":"pricing/list-price-lists","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fa349f689a8a6aa317b8875517dc4d9de374e1ddda7ac9ed4f6d38b90d31110b","gaps":[]}
+  ]
+}

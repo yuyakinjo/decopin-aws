@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "osis",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"osis/create-pipeline","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e7573f6d6bec2e9d8f146198740474957248457bc82f65c8034706381fb276c9","gaps":[]},
+    {"id":"osis/create-pipeline-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:86f192a6976f39e5392811a77071d531477ec52cdfe118d327e01e5478e78fa7","gaps":[]},
+    {"id":"osis/delete-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:86c36da13313d111719379276ae449976969ee897357e483313ddf5df8c28457","gaps":[]},
+    {"id":"osis/delete-pipeline-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:860db8cd7be75033c44ae6be2cded31a1b5243a7be35cbbcc91fae1eae621520","gaps":[]},
+    {"id":"osis/delete-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d0a073eac4931af6a10ffca2872891b859f910e5d02793dec6c82814257713f","gaps":[]},
+    {"id":"osis/get-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:71515bc51f80d5cca1d1f4674f80657aedd1cc37b8f62c9d4b61fc963b89ca09","gaps":[]},
+    {"id":"osis/get-pipeline-blueprint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13b4c66dea1b451e899a9b31431ff651eb4af8afc4c95c08d8f729e49c508e73","gaps":[]},
+    {"id":"osis/get-pipeline-change-progress","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e994b0c997cc75a69bf2dfaa1f708f8333a65ac57def91f3477d0e502a68bc86","gaps":[]},
+    {"id":"osis/get-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:90a71b5fd72d3bb87146378489c3ccc94a9cfffd512dfea5122c65f869817aec","gaps":[]},
+    {"id":"osis/list-pipeline-blueprints","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:95534e81c187093c58f088dbfe74369b110fd621a5fbb4f62714bf1775fccb6e","gaps":[]},
+    {"id":"osis/list-pipeline-endpoint-connections","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:afdb4097e14a7cb117ffa0cd3ea075d8dbfe964f7f3aafaf027078d9d1352199","gaps":[]},
+    {"id":"osis/list-pipeline-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:21ef9e1cbcc93710a3f49c810a6e9a0057077ea03bf544c0fb51591e162285d6","gaps":[]},
+    {"id":"osis/list-pipelines","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:42ddd35850ba856f5e51aa4e622a4123ff0ea14890a92e4df9a5f34c4396cf12","gaps":[]},
+    {"id":"osis/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4b548a769779a8cfcdfd0e47cb7da6271438f5f13c5ad9b0a20796de3cbd1e14","gaps":[]},
+    {"id":"osis/put-resource-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d9cd10574ea09fe29f80830eb2e6a0635440adab62fe4a59327f5e91049c82b7","gaps":[]},
+    {"id":"osis/revoke-pipeline-endpoint-connections","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2e28c27cf8f0acc4d01f8b8b7e2873a2f4aa26132bb608431a65d0a1ef043d78","gaps":[]},
+    {"id":"osis/start-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:066cd61ccfe746aeab043cf31467d6234330866438c8b981a1575b4519c97e05","gaps":[]},
+    {"id":"osis/stop-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7bab6333a827ef2eb105ad0dfb552edc4ea22bd1e71a12ae1d463bab06f63feb","gaps":[]},
+    {"id":"osis/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cc7f2e0ade62c0d6997aa286dd58af51fc8fe910d603bd4e6638963396ac2d2f","gaps":[]},
+    {"id":"osis/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:127ff4f424a829437fadccb3b2754a7d621371fe5cfa9762f1705e8e8b19e1a6","gaps":[]},
+    {"id":"osis/update-pipeline","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1e32586bf8c6ab9dc1aadd8142121664131df86fa07d76442afd7cee3c1b3c78","gaps":[]},
+    {"id":"osis/validate-pipeline","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e50699bb922493b2d2e9fff528f56e5fcb1e7604bb19a4e41930e74602789248","gaps":[]}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "appintegrations",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"appintegrations/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d30bb49b43d27c10a1186ada7b82aebbe31e84e3c88e19fd70ebefe0403798eb","gaps":[]},
+    {"id":"appintegrations/create-data-integration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:52422b9a3789c6b4ed7e9bdb4560c57352bf517280d363bbb450a49d907ae6e7","gaps":[]},
+    {"id":"appintegrations/create-data-integration-association","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d9e1dfdfc829c0823ce09625866bd857df7aa9450190dc36ae6203b78a536764","gaps":[]},
+    {"id":"appintegrations/create-event-integration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e8ee2c23fc68976e148885d418148dcc0645e46829647502e4382aed6b4b160d","gaps":[]},
+    {"id":"appintegrations/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:10ce69f70d0b1519b94847375c018aaf55b717e2957aec32c4f8c319761ce902","gaps":[]},
+    {"id":"appintegrations/delete-data-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:08372b1253316667b8f4fb77fb8a13ecd01d64d2bfc5e4658ddb3bcd976d0f51","gaps":[]},
+    {"id":"appintegrations/delete-event-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7cbfc5244627a7dc7a87fea2d3548ebc3c2cefc1f43f7074547b7e878c388368","gaps":[]},
+    {"id":"appintegrations/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:76f05fbf5ebd5081ac4c186dfba3402a97d1ec41b7cff1225acb22b1b4559f3e","gaps":[]},
+    {"id":"appintegrations/get-data-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f31b63d81fd848ca79350b0ccee54efc1eab4ca97dd9eb8177f5d207d90efed6","gaps":[]},
+    {"id":"appintegrations/get-event-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:41a80987d84b44a5090269b3c1819002ac0216d13d92c78b05edcecd771590bd","gaps":[]},
+    {"id":"appintegrations/list-application-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:d4e3c175ba774e78e3f53fd8615a5eca929ef57ccdf652e5edb1231b7dbd0509","gaps":[]},
+    {"id":"appintegrations/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8aecaa417c35305ab7824264138f0b2abe231f8de2f58162fecbfff1a600877d","gaps":[]},
+    {"id":"appintegrations/list-data-integration-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:b001e2ba41e6135d849cf1f3905bf1572fabcb0b79e1406cb4178ff5f32e7bfa","gaps":[]},
+    {"id":"appintegrations/list-data-integrations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:bfc25719ee564162e7fe7ec62bd88529d63feb6b844d55766956559414de3f76","gaps":[]},
+    {"id":"appintegrations/list-event-integration-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:85e570d12f39983ab2c3bc0cce6586c35f2ea3ecc1dbf4edb0cb396a4270457c","gaps":[]},
+    {"id":"appintegrations/list-event-integrations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:c64fb590a36ce59d74f7dedee24472ef428dd98869fbb141f0a2974d775afc2d","gaps":[]},
+    {"id":"appintegrations/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:987856dc0c60c3669f6808dee0b69547ac574902bc580dd089986746ec45330d","gaps":[]},
+    {"id":"appintegrations/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0de0cdd23c353382b6513c5cb27ca83b0743243b0a5991be9ad6409933271dd5","gaps":[]},
+    {"id":"appintegrations/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dc311a54a47bf58162e47819dd9f648f17ae48119fc1f406ec3381a0d03533d8","gaps":[]},
+    {"id":"appintegrations/update-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c08fd0f2c5003d2ea0725a252d83cfcff7210f38e244c81fc3cd31f25aad5cd9","gaps":[]},
+    {"id":"appintegrations/update-data-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1907d3f128783dd99148d40c0ff98b18847893a3d21fc627a99d68be28e309a5","gaps":[]},
+    {"id":"appintegrations/update-data-integration-association","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e58809cd5000a6002afa4798124c0e1390685201fd2be50027b5ccefbd0f34a6","gaps":[]},
+    {"id":"appintegrations/update-event-integration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:87c19b82f638d4d735b9a1f753e732a7a8ae42eebdd9fc2b9e4c1e75ebc8aa45","gaps":[]}
+  ]
+}

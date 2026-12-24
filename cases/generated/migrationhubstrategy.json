@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "migrationhubstrategy",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"migrationhubstrategy/get-application-component-details","cases":["required","full","input-json","output-2","error","missing","skeleton"],"digest":"sha256:9e03f444352ac2f53ab33607f47646199651c2b6d72d88e67ca5dfca9a142daf","gaps":[]},
+    {"id":"migrationhubstrategy/get-application-component-strategies","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:058032ad24f81b0cfac26dafa076ce65e4786af377a8ebebab2119ab5ac55dd0","gaps":[]},
+    {"id":"migrationhubstrategy/get-assessment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:af1cdf6a33fe79631bceca8e2b64473c10f40c1afc928e3d900919d515352df1","gaps":[]},
+    {"id":"migrationhubstrategy/get-import-file-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bc7e8f4fe4edc7579451d439b606d8ceec14f23b913c5e025e2783d59eb20914","gaps":[]},
+    {"id":"migrationhubstrategy/get-latest-assessment-id","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:f71da4ee76fcd4da51e2a6ef1d8f86353bf272419f6ae6b5d177c06e077fffaa","gaps":[]},
+    {"id":"migrationhubstrategy/get-portfolio-preferences","cases":["required","full","input-json","output-2","error","skeleton"],"digest":"sha256:51a18be8d353d63e4d79ddaebf0c5ae4338e90283ccd831af32d62695e27544f","gaps":[]},
+    {"id":"migrationhubstrategy/get-portfolio-summary","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8089ac6feda3da74696c7c7cb92f3e64fec6f5bf15610ad19bcbee78d6e58cd5","gaps":[]},
+    {"id":"migrationhubstrategy/get-recommendation-report-details","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c00d228e5578255155109417fed7089155f2c327b1f779a9194f7977d9193f9d","gaps":[]},
+    {"id":"migrationhubstrategy/get-server-details","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:16c2acd48e0fb3ec38bd309d4d373a297a3f944e95c93384ee01d4d9248c5653","gaps":[]},
+    {"id":"migrationhubstrategy/get-server-strategies","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3c743f66427dd1f641a36d078b1e53554fe9fb87b63e9ed21b40af99654b0fb2","gaps":[]},
+    {"id":"migrationhubstrategy/list-analyzable-servers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f4ac5c3e0731e4c1ef286d1fa66e4d2bdff915b1754b945e2a97ec3e9118ce24","gaps":[]},
+    {"id":"migrationhubstrategy/list-application-components","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d3806f07d74298a4471db0cf5eb91c7e71292e8049e3cd6c77c326c40b9ed8e8","gaps":[]},
+    {"id":"migrationhubstrategy/list-collectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ee9d36bf1982ed2964246195ab18a5e71e93ddcd6ab7fa13b82d3d95ee3dc684","gaps":[]},
+    {"id":"migrationhubstrategy/list-import-file-task","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9f91937edbd4346a30349e0db1cbfb86688b29325afb489ba4f1c2b89199a645","gaps":[]},
+    {"id":"migrationhubstrategy/list-servers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0fab395d97505eb27e2978eccd0fa94533d64c51cfa7b3e9856f15421996d08a","gaps":[]},
+    {"id":"migrationhubstrategy/put-portfolio-preferences","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:7c8ce0e55212baedc18ea47ebc776b677b2277446a0a7ff914bbc3466915b5f9","gaps":[]},
+    {"id":"migrationhubstrategy/start-assessment","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:ac5894d03de984684135dd247a3b6ecc5461c0376c3b97021818ba42a8c2e468","gaps":[]},
+    {"id":"migrationhubstrategy/start-import-file-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8feed4488d4bd1bef0bd6f5bfb88167d0f6e5cafda3f9d7c5be844d9f9b6b4fc","gaps":[]},
+    {"id":"migrationhubstrategy/start-recommendation-report-generation","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:97396897ad1089698de44f53340da67a67a9f444f7a9e7496f8499e5e59adc21","gaps":[]},
+    {"id":"migrationhubstrategy/stop-assessment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:01d2cd1053a9391a9637688c858a599802c1c117c56ca068959e16a0bc7a1b80","gaps":[]},
+    {"id":"migrationhubstrategy/update-application-component-config","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7264ce152d706529101cfae9bebcff7a4d5a506a0714e2ef6686aaa01ce125bc","gaps":[]},
+    {"id":"migrationhubstrategy/update-server-config","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e46d34b0896e450c7b78bee582ea0b9774872910d88b36cce926a00b64e8f0e8","gaps":[]}
+  ]
+}

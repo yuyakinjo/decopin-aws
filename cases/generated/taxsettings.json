@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "taxsettings",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"taxsettings/batch-delete-tax-registration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d7fde0063b6818097ba809d15cc09ac59b9810f53bca768ff24236bdc33efcae","gaps":[]},
+    {"id":"taxsettings/batch-get-tax-exemptions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3d0f78e175884a9a5611f17599f50b646f6ab49ce6647892dd9115533ac0f330","gaps":[]},
+    {"id":"taxsettings/batch-put-tax-registration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:91ddaa6dd5f44025b374a015e57c581a55d729b8b345df2a98fd12db632e468b","gaps":[]},
+    {"id":"taxsettings/delete-supplemental-tax-registration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ca7e3acb4e031ac0cdf32b0a1f24bcdec7fe74a24da62acf7d367ae81917df7f","gaps":[]},
+    {"id":"taxsettings/delete-tax-registration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8efba9876a0f7b943d8d12ec6650765fc1fde7e0be9f7dd588a1e6513b1b22ba","gaps":[]},
+    {"id":"taxsettings/get-tax-exemption-types","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:fdb851aa8bf78466abff73ccc2ee4667b18f848a6ec41047ec64ee1d608ec42f","gaps":[]},
+    {"id":"taxsettings/get-tax-inheritance","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:fe35b5f4d751c9b8bc3c4a76b90bd518f40a53bf39a1e3322ed2607b49355e3f","gaps":[]},
+    {"id":"taxsettings/get-tax-registration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:a41cbdb6d8b77dee49738100886bc3ea23ce76373033e20f099e253dc4352b32","gaps":[]},
+    {"id":"taxsettings/get-tax-registration-document","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e07cf7ec38b9b38890bf2186c78402b38a0601a78034b98db73943126d93e3f8","gaps":[]},
+    {"id":"taxsettings/list-supplemental-tax-registrations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7a5831cb6a95413670625ff97a281146fa0c61cfc5f7ce470aa0578ba3062a8a","gaps":[]},
+    {"id":"taxsettings/list-tax-exemptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3008eeb3ab57b1548a5c277859edd3fff7536094061e6eae2aa352dafd0e91d5","gaps":[]},
+    {"id":"taxsettings/list-tax-registrations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ee7e26528d3cb7d12259d6d63f5bd4f839d675517ee1fb323494501bfe697dd2","gaps":[]},
+    {"id":"taxsettings/put-supplemental-tax-registration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9f043f90dc00364a821f53ce597d643eee4224fdc777f1eaefdc32e025eaf9df","gaps":[]},
+    {"id":"taxsettings/put-tax-exemption","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:86fe0bde45acc524c129b331c0704fe031c81d774a6874763055af16a0555c2b","gaps":[]},
+    {"id":"taxsettings/put-tax-inheritance","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:bfd490247574d3551bb4ef0d62263ff06beaf2c311bf26ded3bde92110e27e3e","gaps":[]},
+    {"id":"taxsettings/put-tax-registration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:455bf7691bf66fede0072b72769e8e0d371ad9d1d03e71f672df1710f2dca4d3","gaps":[]}
+  ]
+}

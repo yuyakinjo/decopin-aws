@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "service": "servicecatalog-appregistry",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"servicecatalog-appregistry/associate-attribute-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b39fc73aebec988f69a7c9c8d82663e8e93c16d7ca82690354884d8ff15e4438","gaps":[]},
+    {"id":"servicecatalog-appregistry/associate-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1298956280d2a52a3cff64d0b4ae54cfb8a0eed340a6cc364fc9bdf91b605dd2","gaps":[]},
+    {"id":"servicecatalog-appregistry/create-application","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cd4dcb6c4e48958c387e39619ea69cb761dd573e49938e35809e058968d2288a","gaps":[]},
+    {"id":"servicecatalog-appregistry/create-attribute-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:794acbdc7c88d61b94c9490a93b73fa8ea1bf563529853271c3fc8b0c7ab3e8a","gaps":[]},
+    {"id":"servicecatalog-appregistry/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:38b2051d4ac0034b1f346c54b2883b3d0003e891330dd2fa769afad79858e47c","gaps":[]},
+    {"id":"servicecatalog-appregistry/delete-attribute-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:67aa69eacbc6582016dd6f83cc6ac643da8106c30becaaaa10277ec27216cafa","gaps":[]},
+    {"id":"servicecatalog-appregistry/disassociate-attribute-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:85fd5a941d2879ef91ad83087b3a6876f26b91851d2da6546d0391ffbc90b701","gaps":[]},
+    {"id":"servicecatalog-appregistry/disassociate-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0dc718bd080456b408f0bffcc433c66732d4e25d2324c9cf958a96ecdd7ef267","gaps":[]},
+    {"id":"servicecatalog-appregistry/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:829238d14d211e3b834a8e6f2d78a2df670ea9f157c35741385edf98a2aab361","gaps":[]},
+    {"id":"servicecatalog-appregistry/get-associated-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f6932547e967d516dd81ee7ea715420752c14cf7d69c08daa2669d190cfd7d0d","gaps":[]},
+    {"id":"servicecatalog-appregistry/get-attribute-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d19414362bd770c41d4bb3fb4792d8a5e50b54ec06fadc6f12413d434343d978","gaps":[]},
+    {"id":"servicecatalog-appregistry/get-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:d0ac0d9682436f680706e183a1a0f990696c64d271a45dbfca627f8566b7d266","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e1935e34ae1fc69f9371764b733838256f77380bfc0b6d920b0c097804f9b3b0","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-associated-attribute-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:efbb0120f2e6ae715431d0c96cf8c936c5d628ce09300b2d4e8187010bcef763","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-associated-resources","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:745d4b51fa010fffe05493092eab3247292fdedf0ff03682f423c794ad691bef","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-attribute-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:03a33099f3a1dfbf3417d05098c719412b3b8e27852b218c6a64efccb77ae4f3","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-attribute-groups-for-application","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7bb27a67b936de5d8c394b389fc1b816ceacb2ab29cea5c31673df9dc279d4bc","gaps":[]},
+    {"id":"servicecatalog-appregistry/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a19a630ebc7d67dbee103ba664bc40168389a34d7b033bafc2a4c272adf001a3","gaps":[]},
+    {"id":"servicecatalog-appregistry/put-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d8a0d78d634d4fe788580291f5eae59c8a1ef18dea9757874886928a664be159","gaps":[]},
+    {"id":"servicecatalog-appregistry/sync-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:05d92848d7e8e0c6e676420869b4096d33287f5493ed887f41e472d1e3332798","gaps":[]},
+    {"id":"servicecatalog-appregistry/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:974778efe9b181586d581a187f18e3a506a00b3e3e7f2af3259d29c77cddd509","gaps":[]},
+    {"id":"servicecatalog-appregistry/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:28ebcf7bc783c10e6e3cc60dc933a141d2a901942d953ac697067dacea3b5c44","gaps":[]},
+    {"id":"servicecatalog-appregistry/update-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:18fd1c35551f81054d32ff6965aeedd384d16cfd120c4fadb71705afd59d8939","gaps":[]},
+    {"id":"servicecatalog-appregistry/update-attribute-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6f19a90df96d9ab7e3a34d94e74b95d60c0c01acc9be3e11099e3a44d2ac783c","gaps":[]}
+  ]
+}

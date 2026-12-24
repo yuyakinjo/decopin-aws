@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "account",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"account/accept-primary-email-update","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c442d1c161f7a7410f347cc746ecdaf2a9fc43f02a81c28c1c95f59fabbddc9a","gaps":[]},
+    {"id":"account/delete-alternate-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27e8c7ac0f640379c83b6a40ef05b38e9413c31f484c1e7b8de0a678c86c5fe5","gaps":[]},
+    {"id":"account/delete-mpa-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ef31f1eec9545197cd89026ff4d0289a2ac534465e82da95041288b8486722c9","gaps":[]},
+    {"id":"account/disable-region","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b38fd192119490daf8c680f5deb4263b8ead0db61fcd0b4ab68dffb2f7085d12","gaps":[]},
+    {"id":"account/enable-region","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7838e59b4832e4e248dcc01e5927a3aee864cf5daa27499b020dfa6ad01ab11e","gaps":[]},
+    {"id":"account/get-account-information","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:e3a0a5bbd001a817a936f1b2d19899adf80e3bc0382300516e1f0dd47c1514ba","gaps":[]},
+    {"id":"account/get-alternate-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2e805fcc5128853e2fffeb987d68bd49cd495d7c6c57bdb3d666f49e59af666e","gaps":[]},
+    {"id":"account/get-contact-information","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:89f33459f5f10fa99588a6d2a9d90c37676c5b7032790d519ad4b3e843de70c1","gaps":[]},
+    {"id":"account/get-gov-cloud-account-information","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:f29ddbcf0e73574bb55d64c66860e9dc6b23a06b86db8df295f73f78454730c3","gaps":[]},
+    {"id":"account/get-mpa-configuration","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:1a3b6bcf4f9b5b935fb2f71aec9d93ea3617731bac96351b848db45cc55fa2ac","gaps":[]},
+    {"id":"account/get-primary-email","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:34c68994571329de7003b8398003e4aa51f1329882c69fd5e1e665236a8bbb0d","gaps":[]},
+    {"id":"account/get-primary-email-update-status","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:8e9ce1e3bf171fe164959eb4bd4a729837494ab311e8794824d68aeb9a855492","gaps":[]},
+    {"id":"account/get-region-opt-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:05b2de73d43a6e2329a4174ab10a2d9f93bce4a68b5797ac77b0a1d79380ae86","gaps":[]},
+    {"id":"account/list-regions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7942ea73e7864920b1be7c01b51555be91be80fc42c639ab5dfe753c14b07d89","gaps":[]},
+    {"id":"account/put-account-name","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d9caf9dd5d0695ddd3e2a204d92c8aa6124fd171ae8bb12dd8c485dc410a826e","gaps":[]},
+    {"id":"account/put-alternate-contact","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2d52d74cae436be65ab64e9279f635170537a1e8b8b7e628d34b4eb90f0204a6","gaps":[]},
+    {"id":"account/put-contact-information","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e6127ae0834e5c11b8110dc384cf67267a626bf6a508522374f32738a79218a6","gaps":[]},
+    {"id":"account/put-mpa-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:994e063757f4fa4e813afcbe6c868a98bfd2011ffb3cdf3112e7812345d9a59a","gaps":[]},
+    {"id":"account/send-phone-number-verification","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:2b3a8c3a626f54ac03716484421aed2d3703161990da5232c121fcab05ab026d","gaps":[]},
+    {"id":"account/start-primary-email-update","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7a8fcbe8cc813152c34c66e50ba9adc3d055a0028ee0fb3a3fe64ade2cc7595e","gaps":[]},
+    {"id":"account/verify-phone-number","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8c685f610a89da9cc18d39a8bfd57523c8c89c3ee6f5d4345eada88f47555089","gaps":[]}
+  ]
+}

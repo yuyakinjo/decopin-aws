@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "artifact",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"artifact/create-compliance-inquiry","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:259e045a32800c60a383aaf5121d3c3c9c5159fe33e010cd2bbc2440692acee8","gaps":[]},
+    {"id":"artifact/export-compliance-inquiry","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:82173bbd6e34d499965647f158ee43ad7cd3e1f14270ca63ae756071a9ecd1bc","gaps":[]},
+    {"id":"artifact/get-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:b5956a5a438ec4619eb62bb35ab052c08e14b2b1fb8f9dc36a2ce50d70e2d6d8","gaps":[]},
+    {"id":"artifact/get-compliance-inquiry-metadata","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7e2bbbe94f4d0cde9811a2b7c1719275a2c3ba403c37aa4648f414a131f51e6c","gaps":[]},
+    {"id":"artifact/get-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b04a8a6f65afafe545447e32163883c1da9c517cfd96ecf2a8f442a14834591f","gaps":[]},
+    {"id":"artifact/get-report-metadata","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:59326b6e56d22a4a51d7cba5f0471fccbcbd1d3e17a547b962f97b08070b4119","gaps":[]},
+    {"id":"artifact/get-term-for-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e7bf2f8dd67c8645aee96b2943378a5b58834bad853595cd3294727c12646544","gaps":[]},
+    {"id":"artifact/list-compliance-inquiries","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:24c2f31bfa564407e7c2ff6b1fe403429496ea462676266783bd4bf7bdbbc1d8","gaps":[]},
+    {"id":"artifact/list-compliance-inquiry-queries","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:42885312639c006679ce67aedf30b835d5410f1c3f581682a4f7886fc6395962","gaps":[]},
+    {"id":"artifact/list-customer-agreements","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f720bbf3ed3f6a601fc43bd279dcc2bd3cef6f80aac1b4d2f3b1b493374966ab","gaps":[]},
+    {"id":"artifact/list-report-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9e2cad6abca6e779e5a1e2e4a1c73bd26cb967ef6268d75fea4cfb3a1e26feea","gaps":[]},
+    {"id":"artifact/list-reports","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d088daee3ee2fad6360c2479345037ead0d48f05b7280ba6debc890b8aa570eb","gaps":[]},
+    {"id":"artifact/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a7310338fad1ca516124e7ad2039732ff9584ab41ac7ddf6edaa4520ce0972b0","gaps":[]},
+    {"id":"artifact/put-account-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:e59b29bc1657479a48fbf0456742b945037b1e155a6f707fe096d31f10e096bf","gaps":[]},
+    {"id":"artifact/put-compliance-inquiry-feedback","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ba4843126caed1ee32eeca89c1f5852d258cd66a646e05e6125fa3332244d39a","gaps":[]},
+    {"id":"artifact/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dffb13b0952bd07b61ee29ec4e75dd001390bc57fb85a15051e2cc6d45728a85","gaps":[]},
+    {"id":"artifact/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:60cc8ae85eb7248a3c47388bf72e6959f808574d1fc9629e31fdd7d6232c094d","gaps":[]}
+  ]
+}

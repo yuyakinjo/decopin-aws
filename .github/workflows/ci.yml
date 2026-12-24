@@ -28,7 +28,7 @@ jobs:
       - run: bun run test
       - run: bun flow check
 
-  # 本物の上流を取り込み、既知の変更の分類と、台帳を同じ内容で作り直せることを確かめる
+  # 本物の上流を取り込み、既知の変更の分類、生成ケースの働き、台帳と生成ケースを同じ内容で作り直せることを確かめる
   upstream:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
@@ -45,8 +45,8 @@ jobs:
           enable-cache: false
       - run: bun install --frozen-lockfile --ignore-scripts
       - run: bun run test:upstream
-      - name: 台帳を作り直して比べる
+      - name: 台帳と生成ケースを作り直して比べる
         run: |
           bun flow sync "$(jq -er .tag upstream.lock.json)"
-          git add -A -- ledger upstream.lock.json
+          git add -A -- ledger cases/generated upstream.lock.json
           git diff --cached --stat --exit-code

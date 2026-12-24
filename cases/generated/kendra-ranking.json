@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "service": "kendra-ranking",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"kendra-ranking/create-rescore-execution-plan","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b2e91eb459efc2a6ad233e0ae0e5b04f7f793ec31a45445c166e9b355b179e57","gaps":[]},
+    {"id":"kendra-ranking/delete-rescore-execution-plan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c45e00a6c9695eda46e5d9f63b672a7b06e5484b846b3d9d2ef34fbe39bb2b06","gaps":[]},
+    {"id":"kendra-ranking/describe-rescore-execution-plan","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7cafe6f4130f60685dcb1ffbc9dfd43376cd2e9b6918df4413e22e870480eae9","gaps":[]},
+    {"id":"kendra-ranking/list-rescore-execution-plans","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:a63529262a0a5cc7779956e9a2ef237ab3e80e7ad4a0ff97a2b20f031867ea11","gaps":[]},
+    {"id":"kendra-ranking/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5b351c3b17e7453307096d094a713d29a85f886842407a127736b8a194808814","gaps":[]},
+    {"id":"kendra-ranking/rescore","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:31c34b929df32445eab32c2d26147aaae4e147db36adde36ec9d771f629c6129","gaps":[]},
+    {"id":"kendra-ranking/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0dd478c006da7601b7c1b99521f47df029197ef2d0ca5d1e1b24949f3beec347","gaps":[]},
+    {"id":"kendra-ranking/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0b0e340804a6d336f6911c6b87b752c4fdf819bba26bad20431c7fe5a7d70fc1","gaps":[]},
+    {"id":"kendra-ranking/update-rescore-execution-plan","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2bff08bd4c7a7ac5549dd6e1874e1c1fbcf0ef97dea83e90b8e78fcf7ca390fa","gaps":[]}
+  ]
+}

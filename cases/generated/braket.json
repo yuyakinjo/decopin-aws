@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "braket",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"braket/cancel-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:28302f5f23ef12e53e87aba53852587529631f128bb47689b330e7caae13eacf","gaps":[]},
+    {"id":"braket/cancel-quantum-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d3db861486194fff54f296cfed05fae15f65c9b1f98e2014f1f32fba31b68d20","gaps":[]},
+    {"id":"braket/create-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:761f341efc99861bab612b2fd427161cdb0cd8d59994c0e3e89838b22af7909c","gaps":[]},
+    {"id":"braket/create-quantum-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6035a8fcedef6fb2212eaece8541f0d4f0678fb3110e2480a77e607c658bb192","gaps":[]},
+    {"id":"braket/create-spending-limit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dc06f9d27e24eb7c8f646edf4c3d39d20d10db2507700b271c9920190e8e5046","gaps":[]},
+    {"id":"braket/delete-spending-limit","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cee60903641f2feef057420f51823b7a7ddfe34fc97b3c1214487b0a031dc517","gaps":[]},
+    {"id":"braket/get-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eac74ad14234002ed837d6df6ae98dc98ee0f0d8cb8ca2004a751c9a5f413194","gaps":[]},
+    {"id":"braket/get-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1faa71af823887989b98455ce3b28f2c2c1fda066f00e857b6edf74148b8ef77","gaps":[]},
+    {"id":"braket/get-quantum-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8154a0ca9f87cbc2139d7654d6d39668d347de612337ae8a1263e33265803fd8","gaps":[]},
+    {"id":"braket/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f49426bf18a5c860d7005ecfe9117d6251260779bcd5b1d896a70e35ec99b65b","gaps":[]},
+    {"id":"braket/search-devices","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7203ffd7af63a8ccb6190aab6f0486bf41c861c48bfadb75a599648403bbb7bb","gaps":[]},
+    {"id":"braket/search-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:bd69d2f5a802bbf9a7e6c5f90213212cd14e4dd80be093a4cc80664bb019f692","gaps":[]},
+    {"id":"braket/search-quantum-tasks","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:d27b5e44d2ee4e00c9575b8852b66b3db7cd03d713ceb0fdaa609eb28621efaa","gaps":[]},
+    {"id":"braket/search-spending-limits","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8f8308330f14c637dbc07eee28cdd0d1f6bbc562871c080f2cd87590e2ecddb1","gaps":[]},
+    {"id":"braket/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a1c1efb504eca72b88ac56de0970fbc5d49068c403d58b84adeb8a33f6f82a5e","gaps":[]},
+    {"id":"braket/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1e50ae2f502c0e682848b1d59b1716148147af86d85d989c79fd0d97264ce914","gaps":[]},
+    {"id":"braket/update-spending-limit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:78581b1d5f8d77541fc8830d7647d00f970baa2d766e58162ca8ee191287ac3b","gaps":[]}
+  ]
+}

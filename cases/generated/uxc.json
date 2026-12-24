@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "uxc",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"uxc/get-account-customizations","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:6147aea52b677bfb6224e7f0d455d73117c593a0f10f44f2e108b8c82b5098b4","gaps":[]},
+    {"id":"uxc/list-services","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3c38e878d9343a384765fbb57a4aeaa2d116068a2cbf88a586db6bf8c395eb90","gaps":[]},
+    {"id":"uxc/update-account-customizations","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:4245a7ce1ad029003f3c05d8cfbbc0cf535c421b1d76d6f85bfd2f1bb24afbbf","gaps":[]}
+  ]
+}

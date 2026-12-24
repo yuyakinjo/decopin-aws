@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "service": "launch-wizard",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"launch-wizard/create-deployment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:66d2a6cad056dbd92efd4f1438f889d15bc76fa11fb623f0f3b47b6c3191dd07","gaps":[]},
+    {"id":"launch-wizard/delete-deployment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ef5abe63a0101408a814ab7383cacbaa132421198e2cb4215bed406ab26f7936","gaps":[]},
+    {"id":"launch-wizard/get-deployment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d3595342df0912598df2ebe3b7780b55f9f8f601597052f46b881e2c63d5bb9a","gaps":[]},
+    {"id":"launch-wizard/get-deployment-pattern-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:11eee986e73b681e2cd98bc2114efeb3240e3bcbb4d78e1a1ece9bf6e1854203","gaps":[]},
+    {"id":"launch-wizard/get-workload","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d07931776896de828fca6893000a28d3ec8fd11ac8a1ad907111b77f3fcb712","gaps":[]},
+    {"id":"launch-wizard/get-workload-deployment-pattern","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac7a4c4a0812666241901f68379959f2ecdac8bc9a8b91e5099ad58686967470","gaps":[]},
+    {"id":"launch-wizard/list-deployment-events","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:889f3035e138e55a634479da321f03bbbb6e9327f63495ad4b75f36870fd2998","gaps":[]},
+    {"id":"launch-wizard/list-deployment-pattern-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:60cee2eab354f3b860f873cd48e1629887b11ee6a9c24ce4932d53b626d1970b","gaps":[]},
+    {"id":"launch-wizard/list-deployments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9ec8e185b8bee66f23c032e512b838103511c0f37620d9dafd9044348fa42928","gaps":[]},
+    {"id":"launch-wizard/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aefab3313c09b179165c0ff9e443ce6d850aeeb5b96c37ac2423935097bca9a3","gaps":[]},
+    {"id":"launch-wizard/list-workload-deployment-patterns","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:6e216743c097ecf4bb15d221c0b5d4649be7f91385b5e72235b2c2ddf00f3f35","gaps":[]},
+    {"id":"launch-wizard/list-workloads","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0d575819fb405519955bed6563db3d1d3a87a6f53ac7be9697d607f1402fc06c","gaps":[]},
+    {"id":"launch-wizard/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e15b023a2dcc487e80b059475ccac497191ad8507f67017d33628a8b2236bd67","gaps":[]},
+    {"id":"launch-wizard/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ad2188959207bc89f4b28275dfd8ceba9e9b4085563193eba85adcdf45d0f228","gaps":[]},
+    {"id":"launch-wizard/update-deployment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bce1e81260357083d0b5e14f4719431b85728dd2321b61519aca8b8d16f2bc88","gaps":[]}
+  ]
+}

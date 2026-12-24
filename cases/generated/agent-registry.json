@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "agent-registry",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"agent-registry/batch-get-discoverable-registry-record","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6feb9e89fc6eb6aad496fb08791003d01051a81082b51233520b5abaca613328","gaps":[]},
+    {"id":"agent-registry/list-discoverable-registry-records","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7d0e504ed97e6eac1ac1951adcbeb3d4ba2520462a6b52bef5bb75d917e746d5","gaps":[]},
+    {"id":"agent-registry/search-discoverable-registry-records","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:7c934ba4ec27a1437352d78fb86f5bd48bf66b002baa62334c3c3f37e9b9c020","gaps":[]}
+  ]
+}

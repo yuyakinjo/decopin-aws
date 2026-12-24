@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "service": "mediapackage-vod",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mediapackage-vod/configure-logs","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:161f0a2957e962c0d1e2ef04b69a63be72578f6925bdc5c135a7a548368ab933","gaps":[]},
+    {"id":"mediapackage-vod/create-asset","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:03b9aebf11dbb902b6a9d7f3318f14bb493c3a6f4b4eebc62930946ee9168cf6","gaps":[]},
+    {"id":"mediapackage-vod/create-packaging-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c23645317ddf0d3bd8d5685fa89f40bbfdc8b658d1a85c83c9c41eeebbc95bb1","gaps":[]},
+    {"id":"mediapackage-vod/create-packaging-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:42f2c16ed51632465ed3382c81eae81c0708828aab3a282de9fc290a0ce5b4cf","gaps":[]},
+    {"id":"mediapackage-vod/delete-asset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8e06bd23a5238f3173087f314c428058ddf167c1cdc388a5ed04c653e17d402e","gaps":[]},
+    {"id":"mediapackage-vod/delete-packaging-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:195c41f6c6c54003eecbd912ba7b17a5aa2ffb54d239292112f2460dc685cd9c","gaps":[]},
+    {"id":"mediapackage-vod/delete-packaging-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c8ff2bcc2a1d4dfe01e8dbaea3516a119c7ac60f782271dde87395ecb5c8f165","gaps":[]},
+    {"id":"mediapackage-vod/describe-asset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:30e45036655380521ece8c6b4e5094fa05e689b6153faf0d611114b253281491","gaps":[]},
+    {"id":"mediapackage-vod/describe-packaging-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:429362e608106cdefb2c0af39ccf0729d1b179d9ec39028bee487ecc061c6ddd","gaps":[]},
+    {"id":"mediapackage-vod/describe-packaging-group","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0cdb571e9f8f389582b26043c2839f83e155d40f92e968e672737bbb4dc28a39","gaps":[]},
+    {"id":"mediapackage-vod/list-assets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:75265defbe312783a0b9dab2324deb116fa6492bf10116bc69ed510bbc13c527","gaps":[]},
+    {"id":"mediapackage-vod/list-packaging-configurations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:2f6b3afef66eec3e2092115c0f4a12807c03631d41a6823dc32f6db2d5ced9ff","gaps":[]},
+    {"id":"mediapackage-vod/list-packaging-groups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:c849db63db3b93f11700262d1fb69b81e5593c7e4aa443e1433e04ec70a5e011","gaps":[]},
+    {"id":"mediapackage-vod/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5eb06388a965673f4e3c527f91537bc03d534e2f993a847a7afd04106f196a3f","gaps":[]},
+    {"id":"mediapackage-vod/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3619e8752822bc96497fea36fd92665aa0447f22b0311b771342412ab4e21b9c","gaps":[]},
+    {"id":"mediapackage-vod/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:225a7846b6097e995fb9d1250d80f512ea6c940dca6c381269fff096284d061e","gaps":[]},
+    {"id":"mediapackage-vod/update-packaging-group","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:72debc94e7bb10113ddac04452746e75fb442ff97bdbe924da179336d124b1ac","gaps":[]}
+  ]
+}

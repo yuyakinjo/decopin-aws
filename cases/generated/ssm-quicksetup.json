@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "ssm-quicksetup",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"ssm-quicksetup/create-configuration-manager","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0564bed068803a0275a23686410cc1794d2f62ebab4e95006bcdd8dd35f9736e","gaps":[]},
+    {"id":"ssm-quicksetup/delete-configuration-manager","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:eecc83f0d6000a9aef5d56c90a131ae40687ca735143f5ab70f3569390d66e11","gaps":[]},
+    {"id":"ssm-quicksetup/get-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4c4b7a1f50d0dc952ecb7f30c9b40f827789799095322526dee3cd0b229c3a3b","gaps":[]},
+    {"id":"ssm-quicksetup/get-configuration-manager","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:36e58052a19cdb85e38c08f58388cd3d3efecffb4c773c286c0883136a9bbe7f","gaps":[]},
+    {"id":"ssm-quicksetup/get-service-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:aba8e9d92d6e6c022dbe12e12b231e0dd49a93e705a3ce18edbf9770efc53c31","gaps":[]},
+    {"id":"ssm-quicksetup/list-configuration-managers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:68dd6ec710bca83e4fc247a88b6bf419ad4685082be093addc5721485a196b5a","gaps":[]},
+    {"id":"ssm-quicksetup/list-configurations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:dffa414a5b7a41cd2ccbe09d3a7ada00a728fbc1334816207f18f8be42d991b3","gaps":[]},
+    {"id":"ssm-quicksetup/list-quick-setup-types","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ef07c7a5b2ffb11e7223ada1b67f26553b2eeb46ab97069573cbf596d027c7ee","gaps":[]},
+    {"id":"ssm-quicksetup/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:49f0aadd680e0ea071a953efdc8c627687f9ccb73b77833efb20d1a016a79f98","gaps":[]},
+    {"id":"ssm-quicksetup/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a7d22372d78b913781dc1a1a3f7df731012ac5ed69068f249593932a173b3cd1","gaps":[]},
+    {"id":"ssm-quicksetup/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:858577e232a8d226bc87f0e16e60f72d0eff15328250cfe2f7b1731a65058368","gaps":[]},
+    {"id":"ssm-quicksetup/update-configuration-definition","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:fa1f9725d9d79cb07bd9e2287c5f4d2675ef0a55aca8781679db8fe16dfa8634","gaps":[]},
+    {"id":"ssm-quicksetup/update-configuration-manager","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7f7a0c3d518dcab7fea87762cc9a4400808b5ca4288a4f49292bdc5e469a94fd","gaps":[]},
+    {"id":"ssm-quicksetup/update-service-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:e67b81b465059aa0fa5e4c1c05909f1787c99c286e08055297475ec281599658","gaps":[]}
+  ]
+}

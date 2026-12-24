@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "connecthealth",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"connecthealth/activate-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2f44fbaa1e3d9f4c4ec631b961e3e528cc22a117081673a486d5c528b4594cef","gaps":[]},
+    {"id":"connecthealth/create-dataset","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7223b57028f234d5b0497f9c28e4eb72a696aa4ca411f4b8b0963897bc5c066a","gaps":[]},
+    {"id":"connecthealth/create-domain","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b012a977c4801042644cb06d3c5587afa644c2a076e0ab23d9c6bf2618b474fc","gaps":[]},
+    {"id":"connecthealth/create-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6ea083cd5f72962141f9bca49c25bb8c7bce8e508592affe1db973bee79f2d89","gaps":[]},
+    {"id":"connecthealth/deactivate-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c6ef8621e508a275c1f24752ecf2fd2e5a68af605e27a58e86e0e3d19efea011","gaps":[]},
+    {"id":"connecthealth/delete-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f5ef806a4af230cdfdbb599b725008b0da8dc7738d6ce87cc49f1cb1e3087d21","gaps":[]},
+    {"id":"connecthealth/delete-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:93d38320c4274976f66ce7defab3eb24223fad403d9cb833e1b4cf43ef2dc1b9","gaps":[]},
+    {"id":"connecthealth/get-dataset","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c688b5b6c018e5775c3c6d59839537964a71eabc6940f9825cf14dc78ad884d7","gaps":[]},
+    {"id":"connecthealth/get-domain","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dcfc78c05247ef1237eed02a781d1db2e533a1e4e34fe278f7449ab533a96525","gaps":[]},
+    {"id":"connecthealth/get-medical-coding-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:87d44972b85e009024062e0558af8690612d87a448a100bbd3f922f8d5e607f5","gaps":[]},
+    {"id":"connecthealth/get-medical-scribe-listening-session","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:76151624f86d38cf3090f7b6c5226f40d991a0f5e82745efc02856d39a98258c","gaps":[]},
+    {"id":"connecthealth/get-patient-insights-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7cdcaeece747b67f30c200648d9838fe3477c2579657e59c425c5a57ca5c97ed","gaps":[]},
+    {"id":"connecthealth/get-subscription","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7e2c14fb5a935667d036d76d831c63a540b72848407b052e4f957cc33f02d7b9","gaps":[]},
+    {"id":"connecthealth/list-datasets","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:89f2550dff1bd9bcbe821ebe0095ac211b145c4b66c120e41954d6572c1db5e8","gaps":[]},
+    {"id":"connecthealth/list-domains","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7577695d88471fce752b4c9d50e728afa939c1c7ddd2cff698f1baaa437beb3a","gaps":[]},
+    {"id":"connecthealth/list-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:487f5da26966ac2e337506732effb069ae23d1eeb16e50ec80f8a4da0d8f3417","gaps":[]},
+    {"id":"connecthealth/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:23f68fd239def3863f23eacc5a65a3da23fe2a9d69184cea678c6423a97bc9af","gaps":[]},
+    {"id":"connecthealth/start-medical-coding-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6e48bb439d6d581820364dd1bd892f4fe99a3f7ac3356b715ccc1d2a3346eb81","gaps":[]},
+    {"id":"connecthealth/start-patient-insights-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2cf21f437935a5d1326dc387343557c8f9020fe4363b9ff5318d2f9c2746559e","gaps":[]},
+    {"id":"connecthealth/submit-feedback","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:05a6c82df45188b2f969a030f0226b3e2a77000c1a6651bb31e0190f311567fb","gaps":[]},
+    {"id":"connecthealth/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7456332d3cd457ea78d7fd75222ab8b81299cd7961a01ee859a30b7e8b62ae31","gaps":[]},
+    {"id":"connecthealth/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ef3b584cd1b447fac12895a64e3da96db09d5b7bf4c221e801961bcbdd25d005","gaps":[]}
+  ]
+}

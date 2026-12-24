@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "emr-containers",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"emr-containers/cancel-job-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5a83e2ef3139e22138600499afb029fdc8327c495a288171cbabfe55da1ab82e","gaps":[]},
+    {"id":"emr-containers/create-job-template","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3f9496cff503dd486909727e928a334e0be42952e1134c1dc2cb10721c4596b2","gaps":[]},
+    {"id":"emr-containers/create-managed-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:155864e04892338b4b660974daad9fd91537676bcdcd6e7690bd0dae629a1533","gaps":[]},
+    {"id":"emr-containers/create-security-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:07aa6c599f1a36c7124f0f627de5fdf91b32a48bff9ae57200051414a960757b","gaps":[]},
+    {"id":"emr-containers/create-virtual-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f4f432988f7a340798e1977e4c4a6696a6fbd59405377c8d492406144c5a514e","gaps":[]},
+    {"id":"emr-containers/delete-job-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:04398b7f6ec1b5449c9950cf8a1ceb384645f805f35c39bba17df89a9f24c3f7","gaps":[]},
+    {"id":"emr-containers/delete-managed-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d97005b0fc7f93bff5da42bae6e058f4ad30db07a7e9d88ed1022a1712893050","gaps":[]},
+    {"id":"emr-containers/delete-security-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:69e3fc9c1594433250a5b1963df5d2757b8ba6e18f1a26473fc6ed4d8ff4b8db","gaps":[]},
+    {"id":"emr-containers/delete-virtual-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7c402e702316a8de754b4958977c7245c01bfd236e7ae7d8291626bc2785a3f7","gaps":[]},
+    {"id":"emr-containers/describe-job-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:415201700c0d406b02f4e525d058ddb3a7b54da1deff8f02fa5d8ffc3f078846","gaps":[]},
+    {"id":"emr-containers/describe-job-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f3de81f3c3e047550164cf96b0c6a8d0f91f249493dad85279a1532a3cf628a2","gaps":[]},
+    {"id":"emr-containers/describe-managed-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1df9502a0da8162650f72c79420aee8b7e278fee94bade1e199775d4b9ddf507","gaps":[]},
+    {"id":"emr-containers/describe-security-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:99516646614ecf2a2816e719133851e690f3c4a4d537c32f434c3dc8d0e288f6","gaps":[]},
+    {"id":"emr-containers/describe-virtual-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:442c0e2b64fa6d547b08e8875ff3138d3a75413cc150a6d39f3193d7b5ac165b","gaps":[]},
+    {"id":"emr-containers/get-managed-endpoint-session-credentials","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8caed31da0230d747880ab7dcada7016f4d4bb08f25106fbdccb285845cf2cdc","gaps":[]},
+    {"id":"emr-containers/list-job-runs","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4506c3d23d8d2f1db03bdb6f8f5a4c6e80e288000124417d62dec6eca67f7605","gaps":[]},
+    {"id":"emr-containers/list-job-templates","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:819daa44eea6859c4545a70f069e9aee25fdf21786dca1374880273f677b8103","gaps":[]},
+    {"id":"emr-containers/list-managed-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:9d77b39c25e67b40c9067cf992155179464810e1bae4dbccaed0b6e210d3149b","gaps":[]},
+    {"id":"emr-containers/list-security-configurations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9641fb40155003a0334195324e70266a52468fba95e69be2635f075a5204709a","gaps":[]},
+    {"id":"emr-containers/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:15516141944687194c508ff6eead77279c7578677bd847407a6ea2bb29dcf9c4","gaps":[]},
+    {"id":"emr-containers/list-virtual-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:f439324b87fea06dbb897a5996e636c79c23df39e4d4f0d21c1c76b1921e9620","gaps":[]},
+    {"id":"emr-containers/start-job-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:489bd3decf0e98bc1e691ca4d4f07b3794f0a753f501717c0f74364b59668d12","gaps":[]},
+    {"id":"emr-containers/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:41f335cf75cf2fa9533bfe1975eff37105de1ea91d4a04ce0040ec96e2a659f4","gaps":[]},
+    {"id":"emr-containers/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fcbc77c36e338ef1958474f45fc91b253cca332375084e7ec56dd90b2c78ad70","gaps":[]},
+    {"id":"emr-containers/update-virtual-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6a2dc6bbc35d9d34d5ce9a5b3ae5b3399868e5d463a1712a0a1f704b12ef96b7","gaps":[]}
+  ]
+}

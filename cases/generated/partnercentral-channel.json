@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "partnercentral-channel",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"partnercentral-channel/accept-channel-handshake","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:903a40125da4f4a067f452849d0c668bc26fef589d8379a017e20c689a229e7c","gaps":[]},
+    {"id":"partnercentral-channel/cancel-channel-contract","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7d3447fc7b7aed07ab7d0f6f25a8aa64fc7365c2a642c2fc6c65785e5c86686e","gaps":[]},
+    {"id":"partnercentral-channel/cancel-channel-handshake","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9edb186dbdef129dfa74e188c61eff507a10e6870365fd980bc64cbaca800caf","gaps":[]},
+    {"id":"partnercentral-channel/create-channel-contract","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ca5328e3a1c93c39ed0f8105bfcadf48c6840289c82aebf1d89fb2226c031d43","gaps":[]},
+    {"id":"partnercentral-channel/create-channel-handshake","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:09adbcf871f861a593c8088380da425ad487b507c433a7304b4b7420f53fe875","gaps":[]},
+    {"id":"partnercentral-channel/create-program-management-account","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4c7b62c32f58d7684925fe76bfbc2bffdb4804cce08997650966f2552e738412","gaps":[]},
+    {"id":"partnercentral-channel/create-relationship","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6fb3a5ad8fa27f20508ef4338ea8a920d1b5006c95423cc995533d5eb90526ef","gaps":[]},
+    {"id":"partnercentral-channel/delete-program-management-account","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e72af1e809affcd33a0f3f531c9eeb256239f0dee75b12a0b34afc66b3ac719","gaps":[]},
+    {"id":"partnercentral-channel/delete-relationship","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e29d6f060d32a5b5529c423fe123f29371ebcc49f8a581152b53186a44452ce","gaps":[]},
+    {"id":"partnercentral-channel/get-channel-contract","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d0696da9f4ee86331a6d7e9320d54b2c809615f1f890f8b57386f41c1ea456a1","gaps":[]},
+    {"id":"partnercentral-channel/get-relationship","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bc963ae7271504348f69a77a9cf540ae82ad3f847d3d4115f7bd30b652991086","gaps":[]},
+    {"id":"partnercentral-channel/list-channel-contracts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:0f4b34f640106ab85c315cba4a1f3c1e11a4e92cded2d967863c2456497621ac","gaps":[]},
+    {"id":"partnercentral-channel/list-channel-handshakes","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:110fd64d34d04528c6c48657f243b81c5267e1397453662f0ce8e035724b9396","gaps":[]},
+    {"id":"partnercentral-channel/list-program-management-accounts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:efd78698d60beddbb372b775471caefe246e09a3615b63f9df38a5574123e46f","gaps":[]},
+    {"id":"partnercentral-channel/list-relationships","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:f73cff781b61cd0287f7802cb123f93ffd9f84625aa77c7c3d878f3f44b16f31","gaps":[]},
+    {"id":"partnercentral-channel/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5671f320462e6cbb3afafa9d5df4e032cc3b5c4f20577e65bf3d0917d9a72e17","gaps":[]},
+    {"id":"partnercentral-channel/reject-channel-handshake","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d03e356dfc2bb055412b65e24dbe54a5dcd95967dc6a88b65700cc957c5c1b6d","gaps":[]},
+    {"id":"partnercentral-channel/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cebb4d63b1dbdc788d30e6f08e92b64248786371058c803b168ce604994d0e30","gaps":[]},
+    {"id":"partnercentral-channel/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cd63559767b911f756c1d483964f243a9741c57b362c0a139abc0c11c5053fd6","gaps":[]},
+    {"id":"partnercentral-channel/update-program-management-account","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d1f1e17e1c886f764e14358f078edf8a2bb03e1cb48f678a2ad5d3576fc0cab6","gaps":[]},
+    {"id":"partnercentral-channel/update-relationship","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c94f1fae05d0cba577348a44b4466f6b54483aa75be9322ef1b50fff71e0d2a9","gaps":[]}
+  ]
+}

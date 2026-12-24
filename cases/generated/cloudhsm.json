@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudhsm",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudhsm/add-tags-to-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:59044716e824d1d7645e618947d4522df4a83c1d6f22b47d8465ee193d5f9ad5","gaps":[]},
+    {"id":"cloudhsm/create-hapg","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:695c5114478bb41a0b119c120805965ffec5d8b7c6afb8c30645974075f85f17","gaps":[]},
+    {"id":"cloudhsm/create-hsm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aa4d44a8c65e848ea06056655bbe9cd9660c0246ba7741525dc6877d749dfb41","gaps":[]},
+    {"id":"cloudhsm/create-luna-client","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:be3cba0fca49d933743577717e870588b9902d212be74a85f4f5f3423c2e6e01","gaps":[]},
+    {"id":"cloudhsm/delete-hapg","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7f9c1392571b4dba0a734b3a3f6ae61208e140768595aa072ab500fc0656dc17","gaps":[]},
+    {"id":"cloudhsm/delete-hsm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:060c9ca0605fd864375a8ba7dc9e70437be1ee9b92a6773bf2b7aa0e5e4cd35e","gaps":[]},
+    {"id":"cloudhsm/delete-luna-client","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6ee0a0196747ba196e965dad65f95a9478fc756cdeac5a058fa9085e7fb8f5af","gaps":[]},
+    {"id":"cloudhsm/describe-hapg","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ead6e73325a7e0ef523ba8b5c6d2f663286f606c9b3581243e39e94d329d2ab1","gaps":[]},
+    {"id":"cloudhsm/describe-hsm","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:86f1b46ea60f39cf41ecb57e1181f63ed1436aa9e9e71d66656ed846ce4bf818","gaps":[]},
+    {"id":"cloudhsm/describe-luna-client","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:81f1804786cdcaade116a17d1cf11cadc853c87fc82bbd3109de1d90fda99b5f","gaps":[]},
+    {"id":"cloudhsm/get-config","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4614d738a0fe318b3bd5f6d997bb2b36d3beb31486e76c5419d4ae1137bc244a","gaps":[]},
+    {"id":"cloudhsm/list-available-zones","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:9fbdd52f4b5d05ce0f96225f7d69461cbbb4b975740cb53a78433716b8147b63","gaps":[]},
+    {"id":"cloudhsm/list-hapgs","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:c733313ff94c2ab499c152451067cdf79ba35bc904d9311e84b0957492f11a9d","gaps":[]},
+    {"id":"cloudhsm/list-hsms","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:9173964b8c057f83f8eb0b2fa23f5e581ca3a08f6ffd72256d1c3f1be2ccc92a","gaps":[]},
+    {"id":"cloudhsm/list-luna-clients","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:3dfb5697d4607f555e60a4dfdcb8d6cca196e0345a5bc0176bea7e091a8c6411","gaps":[]},
+    {"id":"cloudhsm/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:63067b153863e23c630578f76e456c6e3276997a76b22d2459c82662740ea075","gaps":[]},
+    {"id":"cloudhsm/modify-hapg","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:944dd98fa85ceab36005e061ccbc4c50019d704f3fb44cc15f8927acd402a1b1","gaps":[]},
+    {"id":"cloudhsm/modify-hsm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:21299b125fe14afcaf2746457bf173a5a45b8cc1ac697bdc5a9563ca7cb58274","gaps":[]},
+    {"id":"cloudhsm/modify-luna-client","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2ccec0f975c4a728a66d35ade2112c8f002aef9facf1e4e53fc003d478136e96","gaps":[]},
+    {"id":"cloudhsm/remove-tags-from-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1d615f829957927c7f74b927e4e86fedce69fba63a4220a4ded56cf014bde66f","gaps":[]}
+  ]
+}

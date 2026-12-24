@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "service": "sagemaker-gateway-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sagemaker-gateway-runtime/invoke-global-inference-gateway","cases":["required","full","error","missing"],"digest":"sha256:550f0640dff4641fffac6ba83daf56162abb5e8d136bb1b3118af2e46c9482a1","gaps":[]}
+  ]
+}

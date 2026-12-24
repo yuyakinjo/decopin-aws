@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "service": "sqs",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"sqs/add-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7f24441b6ae0077ae10c35df994ed8669b12d37dd50a27a3be6de3103de12f58","gaps":[]},
+    {"id":"sqs/cancel-message-move-task","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:266678f960644c324b71743e548dce280dc1eb9bd6e50cf31e163297264a9860","gaps":[]},
+    {"id":"sqs/change-message-visibility","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:522ebcc1cda75fb6a4490b2b4a57e62b2a120d7ee0e9aafeaaaee6297c2bcf25","gaps":[]},
+    {"id":"sqs/change-message-visibility-batch","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:60e42211686d28ccbdf3f54f4cc425d789ad2ed21edd7c6ce7a0bae30a3a4bee","gaps":[]},
+    {"id":"sqs/create-queue","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a9fd5d36a4ceeaba168579bf2880d8a0f06e4815fc40db487aaf3a81dfc115e7","gaps":[]},
+    {"id":"sqs/delete-message","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4267c39f90560999a717592f8f3d8d2491852d317650ea979e13e80c2bbbd81a","gaps":[]},
+    {"id":"sqs/delete-message-batch","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:364432e5ac4a3496f6f2035929e9db6f5c26e2154035559feb22bf12ea923527","gaps":[]},
+    {"id":"sqs/delete-queue","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0761b7d86918553eb70205418ce55750b5dd7219c4b21edd2846f75abd7b0f57","gaps":[]},
+    {"id":"sqs/get-queue-attributes","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c19a28ee781f2205a6a11d7e89aceab78abdef935c3b409004b8204557224857","gaps":[]},
+    {"id":"sqs/get-queue-url","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:753ad3e9047d89170ee474aa9655d75ac598c63d24b06d97a1110e597aa3ac15","gaps":[]},
+    {"id":"sqs/list-dead-letter-source-queues","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fb86db8222c32f3f4398a334c694b7743b3b210379f8110ea48a586513fbb422","gaps":[]},
+    {"id":"sqs/list-message-move-tasks","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4e6b918749ef24b3b2ef703c6154a047a828fa0bf342b479db36f28288202241","gaps":[]},
+    {"id":"sqs/list-queue-tags","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4abd05ed0588a95a77300c29e241c0025f8d02a2b48cb24964c3f5494a4e56ca","gaps":[]},
+    {"id":"sqs/list-queues","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:8e20c6e9a475bc579775588e79204a1d0ec8e86ab6c48389a9f59f7dd8dc0197","gaps":[]},
+    {"id":"sqs/purge-queue","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea7acb05ad1971df10d160d959cb1f8b89d2c3a58a272f5c0a044b1f14bad20a","gaps":[]},
+    {"id":"sqs/receive-message","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:01e9c5c345206e70453dccb7be62c78096eeda2305446fc9c99b06dd14110512","gaps":[]},
+    {"id":"sqs/remove-permission","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0e3658e980eba6eaeadc4c76f21df45ff9860ae16540c6584926d6d9094445ad","gaps":[]},
+    {"id":"sqs/send-message","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:69f267021e9aa9ad25f1bbac510c1e2bbe40b81597fb49fe65339e9a8a4895cd","gaps":[]},
+    {"id":"sqs/send-message-batch","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:dacfbc0e7ba843f7d89cc5c8492e263de741cdf00f0baf33fa4beaaa26a5bc68","gaps":[]},
+    {"id":"sqs/set-queue-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:171b3663ca26aae9b8f0b1fe74deab44d8c7b59e0393879b2c5d15d93824a3f6","gaps":[]},
+    {"id":"sqs/start-message-move-task","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:87e93d3670889ffae702760fdb9c31f8ab265a41ae250482247b20fe7604322c","gaps":[]},
+    {"id":"sqs/tag-queue","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ac437fc5a5ec73640885925d65319349a4a1e3020ef9f12f5edd53de3088c31a","gaps":[]},
+    {"id":"sqs/untag-queue","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0879ab10cd2eff51ffa50ab6279e35e4782cda012c8161a99e2a90cad8661dcb","gaps":[]}
+  ]
+}

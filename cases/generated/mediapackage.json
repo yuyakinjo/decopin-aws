@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "service": "mediapackage",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"mediapackage/configure-logs","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ca8cec07590266177840723444c8f13ef3a180893b9c4605182e7926fe574c2e","gaps":[]},
+    {"id":"mediapackage/create-channel","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:0e5c037d3e7a9144e67bebd32d17d4e91eaedea995321c32f17c92302275f146","gaps":[]},
+    {"id":"mediapackage/create-harvest-job","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3de7514267d9c98e47cfd5604cc02a16bddca16d6725d94f79c55d7caf5acdda","gaps":[]},
+    {"id":"mediapackage/create-origin-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e5017cdd07cab0e5d88589169caa4ed578d1d6b3bbdbbf79832172e0d9404aa8","gaps":[]},
+    {"id":"mediapackage/delete-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:55397fa8931bed53f5d250d937b42f28312db86bb284362870df2b9f544d2a12","gaps":[]},
+    {"id":"mediapackage/delete-origin-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a6bba30a2b14aad51b747c00796739d9564a0a3a18fdaa9bc1e00938def448ef","gaps":[]},
+    {"id":"mediapackage/describe-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ca82429e158cfb4b6962dd94ef598cb99311896265c168d5e6cee68621637811","gaps":[]},
+    {"id":"mediapackage/describe-harvest-job","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c8e78a970f0efeb37ad3bd2842b44acd32b6caf374275d1d9ecfcb4abf319141","gaps":[]},
+    {"id":"mediapackage/describe-origin-endpoint","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:184b5ab476053e318592ef0267ff6166998ef6e64b9f45c05ec58acf83edbd13","gaps":[]},
+    {"id":"mediapackage/list-channels","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:472243a590ea5f5f6a5fefdc76cf3a7c2772fb79fe9d18997698170d90e02777","gaps":[]},
+    {"id":"mediapackage/list-harvest-jobs","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d44873c89d150849312e2b19584a9fd48d1f5b1a2499949d38ee71a3e90c6b8c","gaps":[]},
+    {"id":"mediapackage/list-origin-endpoints","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7ffeb5a8702491db19702fe6d7256c2cb35e2b1730892d13c913f06ccff1a71f","gaps":[]},
+    {"id":"mediapackage/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:af750b63311228f99f0fb619748083eb288fd85838d732a8ab1b0b9f6c02f132","gaps":[]},
+    {"id":"mediapackage/rotate-channel-credentials","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7c4146865773bb56072a318a430f04c4fa954ec3387f0a862e21314d99c569d4","gaps":[]},
+    {"id":"mediapackage/rotate-ingest-endpoint-credentials","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0a5e4c40a9019b3dcd808dc479ab5e79ac91d42568b6d5b467bc31b5e67701d7","gaps":[]},
+    {"id":"mediapackage/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7dbe90cae62712a4c19348727f71b508095231c56ca4e2e1850195d3436d5487","gaps":[]},
+    {"id":"mediapackage/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d5e0797b6f1c4e4f2aedf6f3ec6dc1fe298b1bd588468fd9e8b8b5db92c1b3a9","gaps":[]},
+    {"id":"mediapackage/update-channel","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e56776fab26c63128eaf604edaf78a548ece166ba5cc738091f0cb1158b553b7","gaps":[]},
+    {"id":"mediapackage/update-origin-endpoint","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d46882275f2258a5011560e1f9c41ccbc9c0ece1cdce9734834a165f59d96764","gaps":[]}
+  ]
+}

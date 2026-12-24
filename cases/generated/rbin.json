@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "service": "rbin",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"rbin/create-rule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:005611032565fa597603b50f1014881a7316e72fe646f432dbf6db50550fb030","gaps":[]},
+    {"id":"rbin/delete-rule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f0a97e568e3e49a0c7888599cd254a06dd0f5d924242a5975bc1ccdc0dfc7ffd","gaps":[]},
+    {"id":"rbin/get-rule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:884df25649086ab7414d86a5e01947580e61786fe6fd9fd712159e7ae74738de","gaps":[]},
+    {"id":"rbin/list-rules","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:4e6c1bb8f1b6574fa5acdb9b019dff48629304c94f125c16e1faf74b2fa230b3","gaps":[]},
+    {"id":"rbin/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:835f329e5fd5d6e32378195fe2b4a660ddd996b45de8e37ace8b870785bc0df8","gaps":[]},
+    {"id":"rbin/lock-rule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:822b8c59b630764bc6b0054881dcc0c535a4bf13c9f7bb224ec09a251b1ee140","gaps":[]},
+    {"id":"rbin/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:51bfef5737ab62e4e154837b4243059511474832a9aaba93e188b08e56f701ec","gaps":[]},
+    {"id":"rbin/unlock-rule","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:adf1cbc6932471896df46be7339aea40c8a57b2d341726e395efd2f553404234","gaps":[]},
+    {"id":"rbin/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1ce41d4ea8f83af141a50bf5169b28bc3308a16c91bfd2d2a0a3ad6ea4c3791b","gaps":[]},
+    {"id":"rbin/update-rule","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e5f6d289e8969d0b5546a74797981307b27e0e04a35de6ea54a1bd7e387c9833","gaps":[]}
+  ]
+}

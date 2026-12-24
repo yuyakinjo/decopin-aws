@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "service": "license-manager-linux-subscriptions",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"license-manager-linux-subscriptions/deregister-subscription-provider","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0efec717be426b776fceae9e42001bc8d8e7ab20b9b1f8e46c34a04942e4a470","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/get-registered-subscription-provider","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7862d60139ed476ae3fe6c02d723e46b78ff95dd0fd70c499791bfb834983e37","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/get-service-settings","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:da6f4f4405409b83ffd37ae4eba9405c024a8655e7c0592ead334420e267586c","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/list-linux-subscription-instances","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:10f4071a14b35ceab357a48397a99e924b228ca648b1662ddfcbfd9029583c83","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/list-linux-subscriptions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:0af38e66c603b46b7a99b63a5664a8368262f82e43929b309df5457e813baff5","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/list-registered-subscription-providers","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:aca9919ba102635733bfce29a7c3828555c877da95e13270f76cc4396aac6df8","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:259feb0a32b6475b5cf57b2569c378c34155941b0197630983e8be90a033069e","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/register-subscription-provider","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b4e417530443f07ddde41417ba757d8396e03da8eb1fec7d98436b0a443fbbdf","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:09c1f7b4a0d010b6bcda9fe03e0ba9ee8d2f45ca0db6a89c548c9b1e48e747c8","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:67d094e869c1df153987be54983f3f72d867896099f2bb1c740a7db87143e8f6","gaps":[]},
+    {"id":"license-manager-linux-subscriptions/update-service-settings","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b7a6fe17dc933c677c35e1cc4227a4ea9ab5a6f8bb18133ba24636dfe710bb48","gaps":[]}
+  ]
+}

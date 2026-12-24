@@ -41,26 +41,26 @@ export function splitByService(ledger: Ledger): ServiceLedger[] {
 }
 
 /** 1 コマンド 1 行にする。git の差分が、そのままコマンド単位の差分になる。 */
-export function render(s: ServiceLedger): string {
-  const head = Object.entries({ schemaVersion: s.schemaVersion, service: s.service, upstream: s.upstream, shared: s.shared })
-    .map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)},`);
-  const rows = s.commands.map((c) => `    ${JSON.stringify(c)}`).join(',\n');
-  return `{\n${head.join('\n')}\n  "commands": [\n${rows}\n  ]\n}\n`;
+export function render({ commands, ...head }: { commands: object[] }): string {
+  const fields = Object.entries(head).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)},\n`).join('');
+  return `{\n${fields}  "commands": [\n${commands.map((c) => `    ${JSON.stringify(c)}`).join(',\n')}\n  ]\n}\n`;
 }
 
 export const digestOf = (ledger: Ledger): string =>
   sha256(splitByService(ledger).toSorted((a, b) => (a.service < b.service ? -1 : 1)).map(canonical));
 
-export async function readServices(dir: string): Promise<{ file: string; data: ServiceLedger }[]> {
+export async function readJsonDir<T>(dir: string): Promise<{ file: string; data: T }[]> {
   const names = await readdir(dir).catch((e: NodeJS.ErrnoException) => {
     if (e.code === 'ENOENT') return [];
     throw e;
   });
   return Promise.all(
     names.filter((n) => n.endsWith('.json')).sort()
-      .map(async (file) => ({ file, data: (await Bun.file(join(dir, file)).json()) as ServiceLedger })),
+      .map(async (file) => ({ file, data: (await Bun.file(join(dir, file)).json()) as T })),
   );
 }
+
+export const readServices = (dir: string) => readJsonDir<ServiceLedger>(dir);
 
 export async function readLedger(dir: string): Promise<Ledger | undefined> {
   const services = await readServices(dir);
@@ -70,11 +70,12 @@ export async function readLedger(dir: string): Promise<Ledger | undefined> {
   return { upstream: first.upstream, shared: first.shared, commands };
 }
 
-/** 台帳を書き出し、廃止されたサービスのファイルを消す。 */
-export async function writeLedger(dir: string, ledger: Ledger): Promise<void> {
+/** 1 サービス 1 ファイルで書き出し、廃止されたサービスのファイルを消す。 */
+export async function writeServices<T extends { service: string }>(dir: string, services: T[], render: (s: T) => string): Promise<void> {
   await mkdir(dir, { recursive: true });
-  const services = splitByService(ledger);
   const keep = new Set(services.map((s) => `${s.service}.json`));
   await Promise.all(services.map((s) => Bun.write(join(dir, `${s.service}.json`), render(s))));
   for (const f of await readdir(dir)) if (f.endsWith('.json') && !keep.has(f)) await rm(join(dir, f));
 }
+
+export const writeLedger = (dir: string, ledger: Ledger) => writeServices(dir, splitByService(ledger), render);

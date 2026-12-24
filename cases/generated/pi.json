@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "pi",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"pi/create-performance-analysis-report","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:914a76be211bd6238bc101abe9c2f8e49c0937db8b5bc9e76eb4dd9bbf5aad49","gaps":[]},
+    {"id":"pi/delete-performance-analysis-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e977916f14e32fc21678885942d5ded62e92d503a4f989de8be2552384244b2d","gaps":[]},
+    {"id":"pi/describe-dimension-keys","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:377b09775289da31676bd29266737ed9b39d27a6f4129f50f5442ceb9b4787d2","gaps":[]},
+    {"id":"pi/get-dimension-key-details","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ee4a57e7c24796a80a1ca3b90e0900f6b3bb677a2c3df5b89eace908e8d7ca50","gaps":[]},
+    {"id":"pi/get-performance-analysis-report","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:810618007cbc7d84998fba303de75b2330c0f507cca80d002a76afbd3f3a92ab","gaps":[]},
+    {"id":"pi/get-resource-metadata","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7bb2bd755973dc4294617fd278258908851253a4930c294d24d433a15c7dd455","gaps":[]},
+    {"id":"pi/get-resource-metrics","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d007b1d1c0d21669abfbd1d43f8198942df42f0eda07304a84ffc033d152be89","gaps":[]},
+    {"id":"pi/list-available-resource-dimensions","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:bcf64acbad911ddc5a99dfed3897e9a68b2773e7889880b5e14b3ad137f174f8","gaps":[]},
+    {"id":"pi/list-available-resource-metrics","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:486edb13207f56d005b08d19e6a9a63f6a6be28b52ca80546e704596bab3db13","gaps":[]},
+    {"id":"pi/list-performance-analysis-report-recommendations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:435d047773c4bf7f512c113aafb790fe7ffbeee55b2930803a205c29267315ae","gaps":[]},
+    {"id":"pi/list-performance-analysis-reports","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:937daa92d3e2939c800cde2a30b36d22e5ca4694a6a1fd79651b6024b5d4a019","gaps":[]},
+    {"id":"pi/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:df5071fa5e5a16c50f9faf771ec972b798fd6fe1d3ff3d35c03d671cff699e92","gaps":[]},
+    {"id":"pi/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:3d402e689c9a7dbf86c7ca21361a82befd3495b046d6df04f32216d723cd5136","gaps":[]},
+    {"id":"pi/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f99c14a8dee1ddb57efb7bfe0af6d064f0061f58eadee753b9f2bf398eea73ad","gaps":[]}
+  ]
+}

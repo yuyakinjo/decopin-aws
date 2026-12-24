@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "service": "invoicing",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"invoicing/batch-get-invoice-profile","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0f244740daccba0086d2b09148edde755a013fc2df1eb28c51c18a42861f9263","gaps":[]},
+    {"id":"invoicing/create-invoice-unit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7ae0214dbe0a639064cc384c9f42dbe7cfc24adb207c7a35ee19f045c6898339","gaps":[]},
+    {"id":"invoicing/create-procurement-portal-preference","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8e2a9091e5ee2b84e16d8e3da652a1ca895018095179c2dfbb2451bf70531384","gaps":[]},
+    {"id":"invoicing/delete-invoice-unit","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:300f0bbaffd17a97ffcb87d5d61b99857b13980f6b1857551217ae14e95eafe9","gaps":[]},
+    {"id":"invoicing/delete-procurement-portal-preference","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4f68223374f35f6136360d465dc6e84ea646a6111b1b934b7b71bb5714dabfbf","gaps":[]},
+    {"id":"invoicing/get-einvoice-document","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6de66a06a9e56abefadfe3980553b51aa7904d501cc5369ea84eac9e20caa507","gaps":[]},
+    {"id":"invoicing/get-invoice-pdf","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7570025ec76c18b12e7bb7f6992b9074af5c184e802809e94a206ce1db88b5b4","gaps":[]},
+    {"id":"invoicing/get-invoice-unit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9e2ef2e39b12e816eebe5fe616068072e790425d00d8a056a674cff95360b02b","gaps":[]},
+    {"id":"invoicing/get-procurement-portal-preference","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:26fa8a2a5759b810cb810b9d1df9586e78b45e64fd89a99b6acd65a7556df189","gaps":[]},
+    {"id":"invoicing/list-invoice-summaries","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:710a94d59498c77bf9fe67ac8fbb09432cd50d023ea59463aa08afea86e9dd84","gaps":[]},
+    {"id":"invoicing/list-invoice-units","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:09781333f2f68bde57e0aeb4d471f5901ab3aa14b513240b33d20fc81b9decb7","gaps":[]},
+    {"id":"invoicing/list-procurement-portal-preferences","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:a81e7c8b411e9bcaa285ac35ce4ff415fbc108f026d575eae5c35a0f86d83da6","gaps":[]},
+    {"id":"invoicing/list-procurement-portal-suppliers","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:e6db3659b2f6c148aa846fc9ccc95552d6dedf70f0b8f5de9205c70985e479f3","gaps":[]},
+    {"id":"invoicing/list-procurement-portals","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:9ea74b1d8be4bb0eb5fc0d9291304147d01ad0192e3193a91a0af2e3f22678e8","gaps":[]},
+    {"id":"invoicing/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:391b2cb546c504ccdd0f63d2ea331086037c1f8f6a2cab7c6c459c0c2a5f1caf","gaps":[]},
+    {"id":"invoicing/put-procurement-portal-preference","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f320cd0bffc9a3cbc3a2a526ea13b520107eb5d2786e2cf9242d0418ecba8448","gaps":[]},
+    {"id":"invoicing/send-procurement-portal-validation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:bb36353ddf1d550f3623526af5337aa46a29ee9f7897576d24889203de5b3f30","gaps":[]},
+    {"id":"invoicing/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a99e0d7d2b55370c8e8b82c25d1d90291b71f53a15f93a89ea609817883a6c3","gaps":[]},
+    {"id":"invoicing/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed696937219fe4bdcbabfe9d371cec5e7a905726198b7863cf68032520b6028a","gaps":[]},
+    {"id":"invoicing/update-invoice-unit","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4267050aad5f743836347dbb719ab8d1899db68b00a9ec69d7e912680d1cef88","gaps":[]},
+    {"id":"invoicing/update-procurement-portal-preference-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1cf9c56340ad7fc1306b3016c8a816854ff97627f5a5f45b222e62796249e7ce","gaps":[]},
+    {"id":"invoicing/verify-procurement-portal-validation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ca23a639224762c20002cfafddd7c2fe582baddac1b1ccc00a3ef096c7a611ad","gaps":[]}
+  ]
+}

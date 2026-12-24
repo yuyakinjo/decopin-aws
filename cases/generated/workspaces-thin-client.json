@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "service": "workspaces-thin-client",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"workspaces-thin-client/create-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d5d15250a00668fa6b05753193f431ed6cf7b5307354a5d3b1cc179b9d812f19","gaps":[]},
+    {"id":"workspaces-thin-client/delete-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ed98d7dc630692f71455ab4ba78d5e393b59b30773bd351427181937b7e6e2a7","gaps":[]},
+    {"id":"workspaces-thin-client/delete-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4c4c658f7f69df6d75f9c44b81a9a4d3ea919787a2547ed42e85bf065290442e","gaps":[]},
+    {"id":"workspaces-thin-client/deregister-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:57ab818c4a1e21fb21ef7e41832ed133010d35019f15355d12a8a2f275cba79f","gaps":[]},
+    {"id":"workspaces-thin-client/get-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aa8c3f4711e0cb0534ae85abf9edcee4bf32fe72690dbcc2d6067b06fad459ee","gaps":[]},
+    {"id":"workspaces-thin-client/get-environment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:78b37ed974566d32b80296323681402afba2324ef032a0ef197276812567d9f9","gaps":[]},
+    {"id":"workspaces-thin-client/get-software-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:dbb813ac4b2d12dc797a46e4b3b2ff50a5693acf925925368d915a70e344f7f4","gaps":[]},
+    {"id":"workspaces-thin-client/list-devices","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:3cc86ea505e2a1f520de08ce892baaf1cd689fc5c01ef3378c0d8b8e0fd91681","gaps":[]},
+    {"id":"workspaces-thin-client/list-environments","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:763c8c08b7427c6367874c8af4cb018eacc1c987303c0222f28a49e55ca9b89e","gaps":[]},
+    {"id":"workspaces-thin-client/list-software-sets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:4175f32f5e281dd1b32d341b7466b9c1112c628d40ced16f40a5008011159928","gaps":[]},
+    {"id":"workspaces-thin-client/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:11dceafaf9fdf3018e87e20b7ef30c7d7d826dd3a3a8bbabeff4316b8c5bedca","gaps":[]},
+    {"id":"workspaces-thin-client/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cce36c665e39edb58bb752b3f9dafb5abff06548af30c52f3a1f9f8ed1efdf35","gaps":[]},
+    {"id":"workspaces-thin-client/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:657b380091c98be7399cc40beac2ae2bb7b1f1a81faa138276a16125007ab6d9","gaps":[]},
+    {"id":"workspaces-thin-client/update-device","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0e0631a21a75721ec669372c3e40c3121600554087fc805f1bd8c705f1fcc01f","gaps":[]},
+    {"id":"workspaces-thin-client/update-environment","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:358385275a53a488359a7249e64c233bae4902126497d81b0e94d2997f689da3","gaps":[]},
+    {"id":"workspaces-thin-client/update-software-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aee6d30d5bd22cadd7af5cd4ac7777491f3143c048d79dd08ae24d5633642484","gaps":[]}
+  ]
+}

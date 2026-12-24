@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "service": "serverlessrepo",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"serverlessrepo/create-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:358be760efd79906c8a4aced01e91e9ec4b26ba8ca38acbd8ccadac4d55a25c9","gaps":[]},
+    {"id":"serverlessrepo/create-application-version","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:12dc2f4ac65bfe3aaced60c9a438f7427e7cd8029b95d96288d11acbec72e943","gaps":[]},
+    {"id":"serverlessrepo/create-cloud-formation-change-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:4abff1ba92b6f8c38422e3498b089c1b524e08bb5fe268fdb8934459ebb14866","gaps":[]},
+    {"id":"serverlessrepo/create-cloud-formation-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:97e326d37983c36e4550157b68f739d4464792d91684a792fe80560a870643d4","gaps":[]},
+    {"id":"serverlessrepo/delete-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:57a5cb956b005a89e04e7833ed4d12f111aa6c7a15156d07a55e3730b1a30542","gaps":[]},
+    {"id":"serverlessrepo/get-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3bf2a1c5ada653f11752af3b4ed0b14b5b37618a441425337cb9ce0c5df9ba10","gaps":[]},
+    {"id":"serverlessrepo/get-application-policy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:fb4b19d0dbbcdb4d98efdcc6de548dd2eb1f6d2425f7bfcb3a50c0dbd24c4446","gaps":[]},
+    {"id":"serverlessrepo/get-cloud-formation-template","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:69ea7e13edd3e409f841dca0022f3517831a48e54877eca05345bf9b7e910b85","gaps":[]},
+    {"id":"serverlessrepo/list-application-dependencies","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:dd929f6ef65a357b1f59e4f6fdaddc92dd988832bb79d88d98a8ee542350989e","gaps":[]},
+    {"id":"serverlessrepo/list-application-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","skeleton"],"digest":"sha256:46fec04f7a4b5c706748b9efa6a875ea63d73d4252c7258b99e451f51ea66a20","gaps":[]},
+    {"id":"serverlessrepo/list-applications","cases":["required","full","pages","no-paginate","page-options","input-json","error","skeleton"],"digest":"sha256:6ef4d7c25cb8e4e98609262af51950b6cec05ed20d2519de3183c8556acdd041","gaps":[]},
+    {"id":"serverlessrepo/put-application-policy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e2b842a35d5a514968cc384954ddcd52746cbbfa9bb746ed87b747052c790e31","gaps":[]},
+    {"id":"serverlessrepo/unshare-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5500a7b152460a42b9eb56731dd3a43c160f5ea723141db7164e8274c90a76f2","gaps":[]},
+    {"id":"serverlessrepo/update-application","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3b28d4cadcefc86900c9faf7a863d8f16120002548c8430356baa01a3bf46c82","gaps":[]}
+  ]
+}

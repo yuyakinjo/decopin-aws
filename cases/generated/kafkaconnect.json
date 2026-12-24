@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "kafkaconnect",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"kafkaconnect/create-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:84170ce24ed0f4a591cb08732ad932c9e4543a8c1749041ee519da090077e238","gaps":[]},
+    {"id":"kafkaconnect/create-custom-plugin","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9f7da03bc488a216c25a2acef4b061f53e8aa9bb515b8713f1829a24d1b2cf3e","gaps":[]},
+    {"id":"kafkaconnect/create-worker-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:ea010d0877b28fdd74c5cc2b5238a8c58c1694633d86840cb9947ba4c646212b","gaps":[]},
+    {"id":"kafkaconnect/delete-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9e4a0508039fdd7bc8a55fde1cd5e26646cc8e14aa40ffa254a26e9f164b1f40","gaps":[]},
+    {"id":"kafkaconnect/delete-custom-plugin","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:27fc7877015c014f3e2b2c52cf8e4b290e6ec1234687877b2e4187716ea338a3","gaps":[]},
+    {"id":"kafkaconnect/delete-worker-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:531850589ac009c0e8a1b9b56242958878f17fad8fd930c5cb2ebde4b61e9228","gaps":[]},
+    {"id":"kafkaconnect/describe-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ee8bf4ff013fe84293f4b20a178aecdc7239cf3d542c0492e6783e6da7ae4966","gaps":[]},
+    {"id":"kafkaconnect/describe-connector-operation","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2f08a6745223a30703929fe0d4422c56aeb1499753c545c0442b436d66f7e13c","gaps":[]},
+    {"id":"kafkaconnect/describe-custom-plugin","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4d74fe689b308e988dadc1e09565b34d21536f5b72c3dbd72013adfde1a43438","gaps":[]},
+    {"id":"kafkaconnect/describe-worker-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:93895d5751c49317f3eb0258033cd35bb10cf643f14a81c1db27c9904aa109b1","gaps":[]},
+    {"id":"kafkaconnect/list-connector-operations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:48cd2ab6c4cb942a23377b420ac8782662f642c43cb2cae85958ea74edec7d87","gaps":[]},
+    {"id":"kafkaconnect/list-connectors","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d7015bb7772455de9067e248ab8d5c8c3d2b0abf8d6bb6a7e76809d5476a121b","gaps":[]},
+    {"id":"kafkaconnect/list-custom-plugins","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:563804c05af825723668e735a7bb11295bc1609329f3513030448ae99a167413","gaps":[]},
+    {"id":"kafkaconnect/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4e43cf8417abc17a365c3781e485737feb653b33ae3ce462a18c24962a39c498","gaps":[]},
+    {"id":"kafkaconnect/list-worker-configurations","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:60836e651470a013f292f2ca91624feb9f7917d29d39ead25ad0d3df18bafa76","gaps":[]},
+    {"id":"kafkaconnect/pause-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c8aafa75d1a0616e79569fc33f0837414bac23b3397198a966e8e4f1d4b5f600","gaps":[]},
+    {"id":"kafkaconnect/restart-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9c4e3cdd389e84c7900b550841f8f98b00dacea027379437c3f2d699565fbeff","gaps":[]},
+    {"id":"kafkaconnect/resume-connector","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:aed22c80c7e6cdcf842d6ffed460cda6cf517f20983f71e7aafb1cf78fbe6f18","gaps":[]},
+    {"id":"kafkaconnect/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cd2845e901317e0e375857b7796958cd59a393abe5fb6c884d6405fd0a954f0a","gaps":[]},
+    {"id":"kafkaconnect/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f0e8af5b060d21748cebe48035589f6ba62cc1dacd132947b4ac38a4d657e308","gaps":[]},
+    {"id":"kafkaconnect/update-connector","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1214fc4f3babcf4ac734355e12cb4da0cc856f5b21387d5746402c2f3afe2094","gaps":[]}
+  ]
+}

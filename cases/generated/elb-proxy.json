@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "service": "elb-proxy",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"elb-proxy/associate-certificate","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3bf97aa3bac7bf623f597b213c801ff38c8037428711c8c27f998a344f8f6e76","gaps":[]},
+    {"id":"elb-proxy/create-proxy","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7783fb388be08edf29c1ecff4852d6d5f78c0aea619e7a9cc919105c3193f089","gaps":[]},
+    {"id":"elb-proxy/delete-proxy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c223952e050e3d2648faffc244ec7b40ef728147f49625e91c497efd8f2b04a6","gaps":[]},
+    {"id":"elb-proxy/disassociate-certificate","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:383886539966e3647355b31d242b7a1984e12f0201461c94ccd9980d05014c5c","gaps":[]},
+    {"id":"elb-proxy/get-proxy","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:1775bda9a443a5354e1f6960b13bb53f3390250d68774c0731f6feffa873db76","gaps":[]},
+    {"id":"elb-proxy/get-proxy-attributes","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3e70b56964e1fa87617b53574f138aa62ce8f9500c6c7354a80497eb8dcc120f","gaps":[]},
+    {"id":"elb-proxy/get-proxy-configuration-contents","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:d91651d77950b6c3397a300005c9a4cbf98cc3f86b7ce31e784dd96ca6854a1c","gaps":[]},
+    {"id":"elb-proxy/get-proxy-update","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9d8765ab64d9cfce0f064e6aa0db9291d783f9bb7ef81e44e2de37e29d095f19","gaps":[]},
+    {"id":"elb-proxy/list-certificate-associations","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:f376236c7172dc2f09edb2c3edbcf71cded16e78932b2388674636a50c9e0f36","gaps":[]},
+    {"id":"elb-proxy/list-proxies","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6e878b2970753cb16ad2b91e77c3cac41264125c7cfb358cf3efad5955833977","gaps":[]},
+    {"id":"elb-proxy/list-proxy-updates","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:6d4f4a878ce7c4911e60fa4309ac690409ae22950545a9fb5c83f6dabab7f77a","gaps":[]},
+    {"id":"elb-proxy/list-proxy-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:ae0a940c56b3be84b628ea552b2e87d9622be8cda4e14f1cde76566363e7eeb3","gaps":[]},
+    {"id":"elb-proxy/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8f255507b1febe0184389ae6260e8bcf2680511b34923fe3f28ec74ad35f504e","gaps":[]},
+    {"id":"elb-proxy/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:17a052961acf499299b8e9ea993b67ec9d880bd258b10ceb1df1ec88a663d026","gaps":[]},
+    {"id":"elb-proxy/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ea4c21213af2116c3f1bd9ca3ae406bc278c0e6efe31e3bfc3ff8cc3a49f20aa","gaps":[]},
+    {"id":"elb-proxy/update-proxy-attributes","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:c4b794072e8970234a1f4b7973db2d25099b030d32d34571bb154833a65f7c23","gaps":[]},
+    {"id":"elb-proxy/update-proxy-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f1673de6c1963f50c5e6c6c122368fbefe471f8c3c009eb7b559727177644082","gaps":[]},
+    {"id":"elb-proxy/update-proxy-network-configuration","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:a561e71b1dde9fe951a41bd8183c7b1e755ce0423f6ece4a35a619ad7acb21db","gaps":[]},
+    {"id":"elb-proxy/wait/proxy-active","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:395211fae7bf84426990e9e632fce174831ec636620c3377e2e6b9e5cc4f15a4","gaps":[]},
+    {"id":"elb-proxy/wait/proxy-deleted","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b02cd524ca2198e05eac77eddbd9335afb2cdf86b8c875fdea5f8214471d0c7e","gaps":[]},
+    {"id":"elb-proxy/wait/proxy-update-complete","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:0faba34aff0183fcbd96a3e2c6a8ac1ca50948e88f9aef4ae2d758a6f37d7973","gaps":[]}
+  ]
+}

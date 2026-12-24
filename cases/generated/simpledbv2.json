@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "service": "simpledbv2",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"simpledbv2/get-export","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9dbfabbd6ed96275aec75356d75822714a51e315f752d5adfaed0b8159212af4","gaps":[]},
+    {"id":"simpledbv2/list-exports","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:ca80433885246d63f58a719f9cffaa2192705b444fa35d35ca2f93c3b20bfae3","gaps":[]},
+    {"id":"simpledbv2/start-domain-export","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0d7f66546fd9013ce801e39a0ec0954faea618372b18302c11b8ff29b3979b9f","gaps":[]},
+    {"id":"simpledbv2/wait/export-succeeded","cases":["required","full","input-json","failure","error","missing","skeleton"],"digest":"sha256:071937abb8ccaec9f49199adf5fd7b833643cb8ad655a212ccb6e9f9037d2dd4","gaps":[]}
+  ]
+}

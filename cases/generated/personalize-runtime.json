@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "personalize-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"personalize-runtime/get-action-recommendations","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:11f9e9036331c27305480870537953fe11889a9ecadd43fc1b558393842b9883","gaps":[]},
+    {"id":"personalize-runtime/get-personalized-ranking","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:cb8a1b728dcf67378e3aefd6b70cba705606c5e5fca0e04066354f0c921759c0","gaps":[]},
+    {"id":"personalize-runtime/get-recommendations","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:391c13b0dd1631c6c2518ef81ee47f8e90a52e2e94e11257ac58982172e9be81","gaps":[]}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "service": "iot-jobs-data",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"iot-jobs-data/describe-job-execution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9e6c9c1d8fc710bcd43f16d115ab15bb4f0b5f9ba3bb5ba2ace29bf76f94c9f5","gaps":[]},
+    {"id":"iot-jobs-data/get-pending-job-executions","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:62d7513f5b16fcb342442d9d4866cdd54f0738f7e39051daac71a92530a9f2dd","gaps":[]},
+    {"id":"iot-jobs-data/start-command-execution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b7e925d2c960519f83f8bed172dd696c8e274b856d355d71c1cfb34b03f130b0","gaps":[]},
+    {"id":"iot-jobs-data/start-next-pending-job-execution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:7c26f1490f75d6d62136ce7c69215bc65ce66c9d5f6daf2007f3423673ec943f","gaps":[]},
+    {"id":"iot-jobs-data/update-job-execution","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d2765e3aef63b497653a8dcd26bbfe27f475c0a0d2d5683455c99d32e7b91504","gaps":[]}
+  ]
+}

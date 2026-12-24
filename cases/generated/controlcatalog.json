@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "controlcatalog",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"controlcatalog/get-control","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e7f49f5594fbf08b0515d0b476daed8d00c42654c56b15536244530221bf74f1","gaps":[]},
+    {"id":"controlcatalog/list-common-controls","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d78af769027277aa2760659af46d46c8f72e58fa22cfa681be5cc42649db8241","gaps":[]},
+    {"id":"controlcatalog/list-control-mappings","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e3a8faa8729007efe9b5513902f0660aa34b2500b0874a5360a95a829b87104b","gaps":[]},
+    {"id":"controlcatalog/list-controls","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e47f61d87562a3743bd03afab05732bd1c70e560244c737843a33ab4600f3b77","gaps":[]},
+    {"id":"controlcatalog/list-domains","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:7943d362046b8aaf32f58abe5b4345530fb4e0d9801eb390f710b12dc69bd26a","gaps":[]},
+    {"id":"controlcatalog/list-objectives","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d2e0c4d7fa0349d4ee5e7e5cdaf5e3f518d1fc2c3eead365f4e39bd9baef2240","gaps":[]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "service": "connectscheduling",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"connectscheduling/approve-time-off","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:89ad76474d98b9447ac6e763bd3c844519c6ed9602b3ef6e55f345431670fb4f","gaps":[]},
+    {"id":"connectscheduling/cancel-time-off","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:54bcfa81fefff04ee784feb564845469242195e42895354311438f908c670c85","gaps":[]},
+    {"id":"connectscheduling/create-time-off","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:74126c006a95db0cf66ce1755ba67c8389815fe388d43ad21a3995f58a3dd74b","gaps":[]},
+    {"id":"connectscheduling/get-time-off","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:13a5a3938276b32ca5ba1ec3812ec1c588d843050c9c7f0090be2b00a5f98d2a","gaps":[]},
+    {"id":"connectscheduling/put-time-off-balance","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8f6c8152ff0abab3a92fb9421288227c28ccfeb212d035ffd3323619b0e97146","gaps":[]},
+    {"id":"connectscheduling/reject-time-off","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ac01d69241f683d2056eefc841895ebc78c5b0777e45a6e686dff6de9c78feb9","gaps":[]}
+  ]
+}

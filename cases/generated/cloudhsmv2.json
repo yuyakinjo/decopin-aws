@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "service": "cloudhsmv2",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"cloudhsmv2/copy-backup-to-region","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:d6629dea8adb3f5a8fe7be9db4e0d105f86322ee6730e55a343cb1cd1d5ea732","gaps":[]},
+    {"id":"cloudhsmv2/create-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:f4ace245424dd7e277549a9a39dbc2fca009a07dc762398b3bedee8336dff71f","gaps":[]},
+    {"id":"cloudhsmv2/create-hsm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ec596bcd3a148151d9db20c4fd91dd5da20a9103b25fcbefad691989fcc210e1","gaps":[]},
+    {"id":"cloudhsmv2/delete-backup","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2e3e570ceb0308933e15ede188444bd5af037da0dbb8a8778adcce82186fc0e2","gaps":[]},
+    {"id":"cloudhsmv2/delete-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c94f2f2bc3e265e42e641ba43cbde947550be4889cd94f57c53b5c7dd7210af0","gaps":[]},
+    {"id":"cloudhsmv2/delete-hsm","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:70b793e885a01f6517d5deb3088b81c271b8c1b256c970ddadf3e059f732ffc5","gaps":[]},
+    {"id":"cloudhsmv2/delete-resource-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:9f25a25117607e787c8b3b65a960f060d5ed5a697c2d49d60372f6cee031a8be","gaps":[]},
+    {"id":"cloudhsmv2/describe-backups","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:d7d846910cdbc94698cc284af0f111a898840be639fbc0c7d39693301773b5e7","gaps":[]},
+    {"id":"cloudhsmv2/describe-clusters","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:e3d61a41ae9b47037db4cf3376cc02e44d30ebadd0547ec457896f35444f6528","gaps":[]},
+    {"id":"cloudhsmv2/get-resource-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:b399826f5914e6127fd7d4b73c6e314267f1a1a08e0d472748027a10a718a776","gaps":[]},
+    {"id":"cloudhsmv2/initialize-cluster","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b99c0760a53db819312ff13471852fb105a8754e6c351b988a5a81473fb0bb9b","gaps":[]},
+    {"id":"cloudhsmv2/list-tags","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:946d4e3937bd4f203a645b07ab5bf7d4507e475a7784bbbaa7d576ee3b437547","gaps":[]},
+    {"id":"cloudhsmv2/modify-backup-attributes","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:92cc755f6ce8481f36eabddb2ac25f3c08e9a813eca575cd26f3cb95659126ed","gaps":[]},
+    {"id":"cloudhsmv2/modify-cluster","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:576bfa39c1aa30f5c465f65d96b6b569414d19a0dffdb3e055ad897883a9eff0","gaps":[]},
+    {"id":"cloudhsmv2/put-resource-policy","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:f763372c08d1e718ba76982024aa01de3f8552f03663ba70652165774bf11637","gaps":[]},
+    {"id":"cloudhsmv2/restore-backup","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:478f569b05dc9185b3380bf46f42e7a56b8fd06437e3d8c50574ae6ae9e3995b","gaps":[]},
+    {"id":"cloudhsmv2/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:423457146e3768f297870b84077dd73f23002d0fbd607e1f3fec6294fa5facc8","gaps":[]},
+    {"id":"cloudhsmv2/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3e35ad90055229df5de06f64476085fa79f28116d9eb82ab1046058d366d218c","gaps":[]}
+  ]
+}

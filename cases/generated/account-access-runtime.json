@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "service": "account-access-runtime",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"account-access-runtime/get-role-credentials","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:6418446720c0811040c373e60f6321841e0299ee4cc7612d1510a085d34f73d7","gaps":[{"id":"error","reason":"終了コード 255 で終わる"},{"id":"full","reason":"終了コード 255 で終わる"},{"id":"input-json","reason":"終了コード 255 で終わる"},{"id":"required","reason":"終了コード 255 で終わる"}]},
+    {"id":"account-access-runtime/list-roles","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:5306acdfba1b0580fde7436cdb7721c3c2c55174379babfdd99aee1362016a66","gaps":[{"id":"error","reason":"終了コード 255 で終わる"},{"id":"full","reason":"終了コード 255 で終わる"},{"id":"input-json","reason":"終了コード 255 で終わる"},{"id":"no-paginate","reason":"終了コード 255 で終わる"},{"id":"page-options","reason":"終了コード 255 で終わる"},{"id":"pages","reason":"終了コード 255 で終わる"},{"id":"required","reason":"終了コード 255 で終わる"}]}
+  ]
+}

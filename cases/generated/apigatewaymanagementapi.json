@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "service": "apigatewaymanagementapi",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"apigatewaymanagementapi/delete-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c1315757670cf8341ebe35e699a2da87f595cc828fd053ef35c4beebcdd556b0","gaps":[]},
+    {"id":"apigatewaymanagementapi/get-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:7a9253c232c874513d081827f17dab174c4271e1e6abe929ed5b6fd01d8162b1","gaps":[]},
+    {"id":"apigatewaymanagementapi/post-to-connection","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e1fbf988bdb4c0cd047ee32f0e1f220dbb65e5fe225d5473023655892b94cc42","gaps":[]}
+  ]
+}

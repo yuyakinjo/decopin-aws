@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "service": "grafana",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"grafana/associate-license","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6d4faeda9aebfc566a1c3a66d6c2c94236cbe11fefdd292f67f517a99aa3caa5","gaps":[]},
+    {"id":"grafana/create-workspace","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e81b4910711f8fd68a0a21361aba9ab4847467d8a1a323c44cb304b061d83682","gaps":[]},
+    {"id":"grafana/create-workspace-api-key","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:aebde975bdb0b203eb6fdf1e4e7e3cc6b19ebba4539516d55cbedf7fdb20910e","gaps":[]},
+    {"id":"grafana/create-workspace-service-account","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:6d4e717b080c140cd128f1cb22746738e4a1390a9ddab3d22c7f794951f0a27d","gaps":[]},
+    {"id":"grafana/create-workspace-service-account-token","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e97b481fc84164cbc32e05ac7abe82823c805950c05c123836258914f83255a0","gaps":[]},
+    {"id":"grafana/delete-workspace","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:25c15bbbe55bcf9f3b95fa32e7bb6cfb2f4d0795b7aa2e276174d81ff97542cd","gaps":[]},
+    {"id":"grafana/delete-workspace-api-key","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:4afbfc723ce8b37d6d22ab1c1cc00ac757ecdcc1f66f658eab10bb4f6bd1ad1e","gaps":[]},
+    {"id":"grafana/delete-workspace-service-account","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:25038501ff81ec00d5bc260e999fea19bc49748e05b4d11c0efb1429965efd32","gaps":[]},
+    {"id":"grafana/delete-workspace-service-account-token","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:595c98f3c6e3160756daaa9f0b1caccad68edb7efc266fb4023f5a6895937d39","gaps":[]},
+    {"id":"grafana/describe-workspace","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c6ac451be8205c5964721e8e2241434f419f18103b59eb19ae5062b678f5fc88","gaps":[]},
+    {"id":"grafana/describe-workspace-authentication","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:0755ac6322c6fd161b11764e50e8515a798bd2fbdac93bd4d2bcbb7fafa51d58","gaps":[]},
+    {"id":"grafana/describe-workspace-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2ad9f76c5b3e39062fe9863c218db1102ad04ca4169b911568a6052b57a5b5f0","gaps":[]},
+    {"id":"grafana/disassociate-license","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:8b4cc7ed9a82d29c665c33e9db9b526a34b5692cb5a18252029aca1e181f5ca4","gaps":[]},
+    {"id":"grafana/list-permissions","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:fd159d9a9e151a936d7ecb9b20b4ea8a0ddf3bb59b412e9abb23e027e6f1d0fe","gaps":[]},
+    {"id":"grafana/list-tags-for-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:cc253b0c16db01eda62116f0c0253ca90a1f50cd22227a90f372962bda5ea657","gaps":[]},
+    {"id":"grafana/list-versions","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:6ee7612ef50ea7b07ae6df312110c56a275e3af1c262b6655393bcf78e852bcb","gaps":[]},
+    {"id":"grafana/list-workspace-service-account-tokens","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:d82fb98b7beadce876bb468fbbca47d58f5d3fc832d9c8f451392f62dee48f6a","gaps":[]},
+    {"id":"grafana/list-workspace-service-accounts","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:1378c3eb2ae354b67e61ff42e9374775fe09261daca793fbac8d80678b3d3dcc","gaps":[]},
+    {"id":"grafana/list-workspaces","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:1e5603baa6bf10c502b6d6153182bfc0f0dcf55f824ddc3c4a5a12c16b4051b8","gaps":[]},
+    {"id":"grafana/tag-resource","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:e4fb160ef6bcf3417c0acd6235afc0a13ffa3d6217817d501fb3e4e685fd0988","gaps":[]},
+    {"id":"grafana/untag-resource","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:497b6606084c91a1404f18b744cab50052dd67b7bf542051e7af1a958ac84a59","gaps":[]},
+    {"id":"grafana/update-permissions","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9aeec8e258fb05c10938c929956313b664d88048adfac6397f1ec28ae8b10e74","gaps":[]},
+    {"id":"grafana/update-workspace","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1391217293c0b41883b244cc38d6ded0f23415f5e876d74e4ec04453e7de9b64","gaps":[]},
+    {"id":"grafana/update-workspace-authentication","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1a49dd37ccffb0bd76750f7053c7e6b378bf4093b8c7275366efd65f7ac09405","gaps":[]},
+    {"id":"grafana/update-workspace-configuration","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:24d0ff68e2e04edf968a8579fb72b7ef06a8b8b7feae835466c850c05e74f1d0","gaps":[]}
+  ]
+}

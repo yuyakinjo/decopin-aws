@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "service": "support",
+  "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
+  "commands": [
+    {"id":"support/add-attachments-to-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:184d76ffc484cf8a31e25d42180f332a8f9cc751376d78bc5af9656ab3ef959b","gaps":[]},
+    {"id":"support/add-communication-to-case","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b25fc4c4306f4ff0a8fc414bf41d9f61281aa98bfccef1dd042da03550451a57","gaps":[]},
+    {"id":"support/complete-attachment-upload","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:06923c3e8a908016a719228c60ee8c47e2e5645d93647ed0160f0c8b6b0b2656","gaps":[]},
+    {"id":"support/create-case","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ab8b09556b9680b7addcfc29f2033cead8e435374b8cfc1385c48eba295ed1d2","gaps":[]},
+    {"id":"support/describe-attachment","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:78816d116093e803f4bd4968a5b72a8ff14f891a4c6c9cc010fbaec7f0d088c4","gaps":[]},
+    {"id":"support/describe-attachment-upload-status","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:ead95a73e25ae4683ba889e2bef174ab4c7364f3927ed7a85d29693d89d182ee","gaps":[]},
+    {"id":"support/describe-cases","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:03ed0110335bbd8d5ca17bbcfc10d313d93a8a29daad8b44ac61976943628d02","gaps":[]},
+    {"id":"support/describe-communications","cases":["required","full","pages","no-paginate","page-options","input-json","error","missing","type","skeleton"],"digest":"sha256:560f0ccf94564058f5bfccf32cfa7c9872566568232b37878c9cd686d52f46b2","gaps":[]},
+    {"id":"support/describe-create-case-options","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:2c7f25639e1316a73714069a0aee5da63e9f6e02fd8643942438de8dd6852609","gaps":[]},
+    {"id":"support/describe-services","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:b300474aafa3c7972e80b545530063bc48ed3fd8c078c20850da0147c001d8d2","gaps":[]},
+    {"id":"support/describe-severity-levels","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:35f7164e91f488d6b37066e58cd183058dd6e52fc991590e875c5903206dfdf2","gaps":[]},
+    {"id":"support/describe-supported-languages","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:e6e342670e601a58673dc6d60c5b4dd9233cfd7cf976e4d0331bd1f50df09da3","gaps":[]},
+    {"id":"support/describe-trusted-advisor-check-refresh-statuses","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:851dc2023476469dd6d728a5742af6954606bcb7b3c5c25aa552b8beb610159b","gaps":[]},
+    {"id":"support/describe-trusted-advisor-check-result","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:28d22e6bf1edca89529f39a16594d5101d2f61cb4f21b21350ffe444129a193f","gaps":[]},
+    {"id":"support/describe-trusted-advisor-check-summaries","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:70cc85f8c3f15b8361ae8938c1d1e8b85395f08360635a82f1f20ff610761dd1","gaps":[]},
+    {"id":"support/describe-trusted-advisor-checks","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a42b424af89a3888987dbf3c34eb56826673491e4fe350e0483bae9c89aba514","gaps":[]},
+    {"id":"support/get-attachment-download-link","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:50c95d2e608d3ed019e41251b6cc7844043e94e0741172f71741c5d8ec568949","gaps":[]},
+    {"id":"support/get-attachment-upload-links","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:522581b9106248b73b876f24c33c58522ee0b04030aaca04ecfd04a65ca1fd2f","gaps":[]},
+    {"id":"support/refresh-trusted-advisor-check","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:5f24cdaa48895b640349f5343745acd06909a443e432a7719d0071ab75c76385","gaps":[]},
+    {"id":"support/resolve-case","cases":["required","full","input-json","error","skeleton"],"digest":"sha256:ad1fd0a3c427a0bea5daac89523f9270f209579c27b0a52e6a9fbfe180079dd6","gaps":[]}
+  ]
+}
