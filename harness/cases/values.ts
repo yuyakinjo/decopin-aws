@@ -111,7 +111,7 @@ export class Builder {
     }
   }
 
-  private list(s: Resolved, name: string, stack: string[]): Value {
+  private list(s: Resolved, name: string, stack: string[]): Value | undefined {
     const item = this.model.resolve(s.member!);
     const least = Math.max(1, s.min ?? 0);
     if (isScalar(item)) {
@@ -131,7 +131,8 @@ export class Builder {
       if (v === undefined) break;
       out.push(v);
     }
-    return out;
+    // 再帰を止めたために最小の件数へ届かなければ、値ごと作れなかったことにする
+    return out.length < (s.min ?? 0) ? undefined : out;
   }
 
   private structure(s: Resolved, stack: string[]): Value | undefined {

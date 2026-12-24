@@ -54,8 +54,8 @@
     {"id":"elbv2/set-rule-priorities","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5deb6da64de5ebfb2616bed9168c2b9672b35aa0bdea0da754cf4508903c3de8","gaps":[]},
     {"id":"elbv2/set-security-groups","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:3bb01153cac354e1a800f5c3d45de280924a24a3b88cbfb9a3d53a64e81a1472","gaps":[]},
     {"id":"elbv2/set-subnets","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:9001877e8e7898f82e165ce74935435dbafc95c88bcd7fbfb46879b966c2c0a1","gaps":[]},
-    {"id":"elbv2/wait/load-balancer-available","cases":["required","full","input-json","page-options","error","skeleton"],"digest":"sha256:dd3df97f53205836ccaf97fa9ac14f3dbfd9d6ad041ed81ead200ab560816b85","gaps":[]},
-    {"id":"elbv2/wait/load-balancer-exists","cases":["required","full","input-json","page-options","error","skeleton"],"digest":"sha256:b085edfb458cc7e3090b6537dd4551f25085665c486c23b6e9e8ec021dea9e0b","gaps":[]},
+    {"id":"elbv2/wait/load-balancer-available","cases":["required","full","input-json","page-options","error","skeleton"],"digest":"sha256:15cfb5be3ca7d463b2202b7936f20ca725b9c90dbd85f7df21de0a74cdfbcf87","gaps":[]},
+    {"id":"elbv2/wait/load-balancer-exists","cases":["required","full","input-json","page-options","error","skeleton"],"digest":"sha256:9a51fc4f68e2f4e859a1575690097b5d253c834bd1281036b2d02df12a060181","gaps":[]},
     {"id":"elbv2/wait/load-balancers-deleted","cases":["required","full","input-json","page-options","error","skeleton"],"digest":"sha256:c4ec7276f4242246d27267b7ffbc1b77efd790311b57fe6e46dff82d2df7759e","gaps":[]},
     {"id":"elbv2/wait/target-deregistered","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:2ee1af62ce5865bd6e324244fb736946960d90833b495a20aac98c049538f613","gaps":[]},
     {"id":"elbv2/wait/target-in-service","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:8c164ee5cf6ddf487f001fe1c5aa3905b891cf96543e0ebe89abc07c9e554515","gaps":[]}

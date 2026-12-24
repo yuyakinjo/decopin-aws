@@ -36,7 +36,7 @@
     {"id":"glacier/set-vault-notifications","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:402f4b1f39a0b418ecfe8696af818ca7eb979f138a9f721c75c5cba667fbefcd","gaps":[]},
     {"id":"glacier/upload-archive","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:52ed1245c304de1e34e2b2d004c99206ced8fcf5b6b546fdf4a3a4669b28a891","gaps":[]},
     {"id":"glacier/upload-multipart-part","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:68b79b4329f64b1cccc82c3bfc15d3e1f7985d88382c2098d44f0da5725c1a6c","gaps":[]},
-    {"id":"glacier/wait/vault-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:a3d01cbc94fb8bd9ab6b748c0d1ddf4d1c1043d3e7c055169a1dd25d38651988","gaps":[]},
+    {"id":"glacier/wait/vault-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:f3ce4dbfa23d8fe751bdbb6ca7f504a4b224b4fb9e9a79cebdc06ff316d5cefb","gaps":[]},
     {"id":"glacier/wait/vault-not-exists","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:99a1a8f0729374ee068a36a457d650a1aea59b5765e4980c613c6e1a50fbd2a6","gaps":[]}
   ]
 }

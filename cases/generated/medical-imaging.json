@@ -4,7 +4,7 @@
   "upstream": {"tag":"2.44.7","commit":"90d75044976e161aeddef84d1fb0e71b1265a7af"},
   "commands": [
     {"id":"medical-imaging/copy-image-set","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:1ec130050ef52ca7153775aaefa55b77318e346f6c2bd8cb6a4aeffcb42192d5","gaps":[]},
-    {"id":"medical-imaging/create-datastore","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:b2ac56b017dedc39b5382219708b29d64176658632663efa99c7aecf1f4c122d","gaps":[]},
+    {"id":"medical-imaging/create-datastore","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:52f795241f009c33e9abbfc2916dbdd90458f7da4816d09a28ab7c1b937a7198","gaps":[]},
     {"id":"medical-imaging/delete-datastore","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:c0b43681f4658e95b6083abb7b86888fe2af0666ab3952430c8d7ca022c10aad","gaps":[]},
     {"id":"medical-imaging/delete-image-set","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:b2011540c7e3c069c11c2eb41d72bb3009304acb39a7c2a491647b29dd2f3774","gaps":[]},
     {"id":"medical-imaging/get-datastore","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:38422f3b6153cf88cba56fa449becc3b8f43de5590c6a2138d19ca5a0c9bf54f","gaps":[]},

@@ -258,7 +258,7 @@
     {"id":"glue/reset-job-bookmark","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:286a46d136e51f1ebb7fff8c740125bb59e169cb70a4a2e7a8d51152a01fcff1","gaps":[]},
     {"id":"glue/resume-workflow-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:9439c56d5230a3942cef29e009c930faaf0bb2268d74223910768e8e3827ce97","gaps":[]},
     {"id":"glue/run-statement","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:31c80dc2d7f7482e8777af1f671d2a0da8fcb19f6b0d993860176c59540b6277","gaps":[]},
-    {"id":"glue/search-assets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:127ad273e0d96c1e85123668fd3658a55fcd2d081121a9a426a4ebd5cbe19be2","gaps":[]},
+    {"id":"glue/search-assets","cases":["required","full","pages","no-paginate","page-options","input-json","error","type","skeleton"],"digest":"sha256:5f0141d480c18766d4344dc0857b031ccb55f2c23e6390da06afb330988a7d7e","gaps":[]},
     {"id":"glue/search-tables","cases":["required","full","input-json","error","type","skeleton"],"digest":"sha256:250fc1abf772cde7aedc57d5c7027ceb0a7df48a6a40adce433a6ba4449e67c1","gaps":[]},
     {"id":"glue/start-blueprint-run","cases":["required","full","input-json","error","missing","skeleton"],"digest":"sha256:94b89c86ca6724838516d5f321ca0e845b6bcdaa1d606573d6ca38b0b7ccedae","gaps":[]},
     {"id":"glue/start-column-statistics-task-run","cases":["required","full","input-json","error","missing","type","skeleton"],"digest":"sha256:5e7e210d0bc5ef0abc831d810a397f6c8746da7a04c935f030fd1df3c1fdd6de","gaps":[]},

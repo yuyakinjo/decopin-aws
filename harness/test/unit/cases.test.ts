@@ -51,6 +51,13 @@ describe('値', () => {
     expect(new Builder(model, new Unions()).build({ shape: 'Tree' })).toEqual({ name: 'name', child: { name: 'name' } });
   });
 
+  test('再帰を止めて最小の件数に届かないリストは、空にせず省く', () => {
+    const shapes = { ...SHAPES, Filter: { type: 'structure', members: { name: { shape: 'Text' }, or: { shape: 'Filters' } } },
+      Filters: { type: 'list', member: { shape: 'Filter' }, min: 1 } } as Record<string, Shape>;
+    expect(new Builder(new ServiceModel('demo', {}, shapes), new Unions()).build({ shape: 'Filter' }))
+      .toEqual({ name: 'name', or: [{ name: 'name' }] });
+  });
+
   test('共用体は 1 つずつ、全ての選択肢を使い切る', () => {
     const unions = new Unions();
     const build = () => new Builder(model, unions).build({ shape: 'Choice' }) as Tree;
@@ -86,7 +93,7 @@ describe('ケースの生成', () => {
     expect(cases.map((c) => c.id)).toEqual(
       ['required', 'full', 'pages', 'no-paginate', 'page-options', 'input-json', 'error', 'missing', 'type']);
     expect(get('required').argv).toEqual(['demo', 'list', '--name', 'name']);
-    expect(get('full').argv).toEqual(['demo', 'list', '--name', 'name', '--count', '7']);
+    expect(get('full').argv).toEqual(['demo', 'list', '--name', 'name', '--count', '7', '--no-paginate']);
     expect(get('missing')).toMatchObject({ argv: ['demo', 'list'], responses: [] });
     expect(get('type').argv).toEqual(['demo', 'list', '--name', 'name', '--count', 'abc']);
     expect(get('error').responses[0]).toMatchObject({ status: 403, body: { __type: 'Denied' } });
@@ -95,6 +102,15 @@ describe('ケースの生成', () => {
   test('2 ページ目の応答には続きが無い', () => {
     const tokens = get('pages').responses.map((r) => (r.body as Tree).token);
     expect(tokens).toEqual(['token-1', undefined]);
+  });
+
+  test('1 ページの件数が必須の API では、自動のページングが止まる前提で作る', () => {
+    const required = new ServiceModel('demo', model.operations,
+      { ...SHAPES, ListInput: { ...SHAPES.ListInput!, required: ['name', 'limit'] } }, model.pagination);
+    const own = { ...form, bindings: [...form.bindings, binding('limit', { member: 'limit' })] };
+    const made = generate(command({ arguments: [...command().arguments, argument('limit', true)] }), own, required).cases;
+    const responses = (id: string) => made.find((c) => c.id === id)!.responses.length;
+    expect([responses('full'), responses('pages'), responses('page-options')]).toEqual([1, 1, 0]);
   });
 
   test('同じ入力からは同じケースができる', () => {
@@ -113,6 +129,13 @@ describe('ケースの生成', () => {
     expect(body('failure')).toEqual({ choice: { a: 'BROKEN' } });
   });
 
+  test('waiter のエラーの応答には、待ち続ける条件になるものを選ばない', () => {
+    const waiting = new ServiceModel('demo', model.operations, SHAPES, {}, { Ready: { acceptors: [
+      ...model.waiters.Ready!.acceptors, { matcher: 'error', expected: 'Denied', state: 'retry' }] } });
+    const { cases: made } = generate(command({ kind: 'waiter', id: 'demo/wait/ready' }), { ...form, waiter: 'Ready' }, waiting);
+    expect(made.find((c) => c.id === 'error')!.responses[0]!.body).toMatchObject({ __type: 'AccessDeniedException' });
+  });
+
   test('条件の式を段に分ける', () => {
     expect(parsePath('A.B[].C')).toEqual(['A', 'B', '[]', 'C']);
     expect(parsePath('A[-1].B')).toEqual(['A', '[]', 'B']);
@@ -125,9 +148,10 @@ test.each<[Partial<Outcome>, boolean, string | undefined]>([
   [{ id: 'pages', rc: 0, unused: 1 }, false, '応答が 1 件使われない'],
   [{ id: 'error', rc: 0 }, false, '終了コード 0 で終わる'],
   [{ id: 'error', rc: 255 }, true, undefined],
+  [{ id: 'type', rc: 255, starved: true }, false, '用意した応答が足りない'],
   [{ id: 'full', rc: 'KeyError: x' }, false, '終了コード KeyError: x で終わる'],
 ])('試し実行の判定: %p', (outcome, waiter, expected) => {
-  expect(mismatch({ command: 'demo/list', id: '', rc: 0, requests: 1, unused: 0, stdout: '', stderr: '', ...outcome }, waiter)).toBe(expected);
+  expect(mismatch({ command: 'demo/list', id: '', rc: 0, requests: 1, unused: 0, starved: false, stdout: '', stderr: '', ...outcome }, waiter)).toBe(expected);
 });
 
 describe('目録の検査', async () => {

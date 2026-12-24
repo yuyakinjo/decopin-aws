@@ -13,6 +13,8 @@ export interface Outcome {
   rc: number | string;
   requests: number;
   unused: number;
+  /** 用意した応答より多く通信しようとした */
+  starved: boolean;
   stdout: string;
   stderr: string;
 }
@@ -47,13 +49,15 @@ export async function probe(source: string, commit: string, cases: Case[], jobs 
   return (await Bun.file(file).json()) as Outcome[];
 }
 
-/** ケースが狙いどおりに働いたか。違えば理由を返す。 */
-export function mismatch(o: Outcome, waiter: boolean): string | undefined {
+/** ケースが狙いどおりに働いたか。違えば理由を返す。`silent` は、通信せずに失敗するはずのケース。 */
+export function mismatch(o: Outcome, waiter: boolean, silent = false): string | undefined {
+  // 応答が足りないときも終了コードは 255 になり、意図した失敗と見分けが付かない
+  if (o.starved) return '用意した応答が足りない';
   const expected = o.id === 'missing' ? [252]
     : o.id === 'type' ? [252, 255] // 整数などの型の誤りは、argparse より後で見つかり 255 になる
     : o.id === 'failure' ? [255]
     : o.id === 'error' ? (waiter ? [255, 0] : [254]) // エラーを成功とみなす waiter もある
-    : o.id === 'page-options' && waiter ? [252]
+    : o.id === 'page-options' && silent ? [252]
     : [0];
   if (!expected.includes(o.rc as number)) return `終了コード ${o.rc} で終わる`;
   if (o.unused) return `応答が ${o.unused} 件使われない`;
